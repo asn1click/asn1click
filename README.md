@@ -1,4 +1,6 @@
-# asn1click
+<p align="center"><img src="assets/asn1click-logo.png" alt="asn1click" width="96"></p>
+
+<h1 align="center">asn1click</h1>
 
 **We speak ASN.1.** Decode, encode, generate and debug ASN.1 messages in UPER, XML and JSON, in the browser, from
 an API, or from your AI assistant. The ETSI V2X / C-ITS messages are built in (CAM, DENM, CPM, MAPEM, SPATEM, IVIM,
