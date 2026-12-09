@@ -7,7 +7,7 @@ name = "asn1click"
 version = "0.1.0"
 description = "Decode, encode, generate and debug ASN.1 messages (ETSI V2X built in) with the asn1click API, from Python or the command line."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = "MIT"
 authors = [{ name = "Maximiliano Bottazzi", email = "hello@asn1click.com" }]
 keywords = ["asn1", "asn.1", "uper", "v2x", "c-its", "etsi", "cam", "denm", "its-g5", "decoder"]

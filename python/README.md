@@ -4,7 +4,7 @@ Decode, encode, generate and debug ASN.1 messages from Python or the command lin
 [asn1click](https://asn1click.com) API. The ETSI V2X / C-ITS messages are built in (CAM, DENM, CPM, MAPEM, SPATEM,
 IVIM, SREM, SSEM, VAM): the message type and version are auto-detected from the ITS header.
 
-No dependencies: standard library only, Python 3.9+.
+No dependencies: standard library only, Python 3.10+.
 
 ```bash
 pip install asn1click
