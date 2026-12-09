@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asn1click"
+version = "0.1.0"
+description = "Decode, encode, generate and debug ASN.1 messages (ETSI V2X built in) with the asn1click API, from Python or the command line."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [{ name = "Maximiliano Bottazzi", email = "hello@asn1click.com" }]
+keywords = ["asn1", "asn.1", "uper", "v2x", "c-its", "etsi", "cam", "denm", "its-g5", "decoder"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Telecommunications Industry",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Communications",
+    "Topic :: Software Development :: Libraries",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://asn1click.com"
+Documentation = "https://tools.asn1click.com/doc/api.html"
+Source = "https://github.com/asn1click/asn1click"
+Issues = "https://github.com/asn1click/asn1click/issues"
+
+[project.scripts]
+asn1click = "asn1click.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

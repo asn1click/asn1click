@@ -52,6 +52,23 @@ Base URL: `https://api.asn1click.com`. Full reference: https://tools.asn1click.c
 Examples in [`examples/`](examples/): [curl](examples/curl.sh), [Python](examples/decode.py),
 [JavaScript](examples/decode.mjs).
 
+## Python and command line
+
+[`python/`](python/): a client with no dependencies and an `asn1click` command.
+
+```bash
+pip install asn1click
+asn1click decode 0202000004d200000059ca02160d929e71000000000030d40000000002b6800000028003ff01fff800
+asn1click generate DENM --random --set "stationType=passengerCar"
+asn1click diagnose payload.hex
+```
+
+```python
+import asn1click
+cam = asn1click.decode("0202000004d2…")
+uper = asn1click.encode(cam, ref="CAM")
+```
+
 ## AI assistants (MCP)
 
 asn1click is a remote MCP server, so Claude, ChatGPT, Cursor and other MCP clients can decode, generate, modify and
@@ -67,6 +84,11 @@ Server URL (Streamable HTTP): `https://mcp.asn1click.com/mcp`
 - **Cursor** (`~/.cursor/mcp.json`) and **VS Code** (`.vscode/mcp.json`, key `servers` instead of `mcpServers`):
   ```json
   { "mcpServers": { "asn1click": { "url": "https://mcp.asn1click.com/mcp" } } }
+  ```
+
+- **Claude Code plugin** (the MCP server plus a skill with recipes for decoding, debugging and generating):
+  ```
+  /plugin install asn1click --marketplace asn1click/asn1click
   ```
 
 Things to ask: *"Decode this CAM: uper:0202…"*, *"Generate a DENM for roadworks 300 m ahead and give me the UPER"*,

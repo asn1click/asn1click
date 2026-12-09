@@ -1,0 +1,14 @@
+{
+  "name": "asn1click",
+  "owner": { "name": "asn1click", "email": "hello@asn1click.com" },
+  "metadata": { "description": "asn1click plugins for Claude Code: ASN.1 and ETSI V2X messages." },
+  "plugins": [
+    {
+      "name": "asn1click",
+      "source": "./claude-code",
+      "description": "Decode, encode, generate and debug ASN.1 messages (ETSI V2X built in): the asn1click MCP server plus a skill with recipes.",
+      "homepage": "https://asn1click.com",
+      "category": "development"
+    }
+  ]
+}

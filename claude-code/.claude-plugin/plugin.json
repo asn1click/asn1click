@@ -1,0 +1,24 @@
+{
+  "name": "asn1click",
+  "version": "0.1.0",
+  "description": "Decode, encode, generate and debug ASN.1 messages (ETSI V2X built in): the asn1click MCP server plus a skill with recipes.",
+  "author": {
+    "name": "Maximiliano Bottazzi",
+    "email": "hello@asn1click.com",
+    "url": "https://asn1click.com"
+  },
+  "homepage": "https://asn1click.com",
+  "repository": "https://github.com/asn1click/asn1click",
+  "license": "MIT",
+  "keywords": [
+    "asn1",
+    "uper",
+    "v2x",
+    "c-its",
+    "etsi",
+    "cam",
+    "denm",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://tools.asn1click.com/doc/privacy.html"
+}
