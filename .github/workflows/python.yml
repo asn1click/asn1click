@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths: ["python/**"]
     tags: ["python-v*"]
+  workflow_dispatch:
   pull_request:
     paths: ["python/**"]
 
