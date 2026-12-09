@@ -1,0 +1,21 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageID": 9,
+    "stationID": 3672495873
+  },
+  "srm": {
+    "second": 58191,
+    "requestor": {
+      "id": {
+        "entityID": "ac44b829"
+      },
+      "type": {
+        "role": "specialTransport",
+        "subrole": "requestSubRoleReserved",
+        "request": "requestImportanceLevel13"
+      },
+      "name": "Sed ut perspiciatis u"
+    }
+  }
+}

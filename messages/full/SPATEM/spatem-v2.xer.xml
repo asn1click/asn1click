@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SPATEM>
+    <header>
+        <protocolVersion>2</protocolVersion>
+        <messageID>4</messageID>
+        <stationID>2464630431</stationID>
+    </header>
+    <spat>
+        <timeStamp>14387</timeStamp>
+        <name>Sed ut p</name>
+        <intersections>
+            <IntersectionState>
+                <name>Sed ut p</name>
+                <id>
+                    <region>10587</region>
+                    <id>37136</id>
+                </id>
+                <revision>47</revision>
+                <status>1100010100110111</status>
+                <moy>496650</moy>
+                <timeStamp>54896</timeStamp>
+                <enabledLanes>
+                    <LaneID>43</LaneID>
+                </enabledLanes>
+                <states>
+                    <MovementState>
+                        <movementName>Sed ut p</movementName>
+                        <signalGroup>139</signalGroup>
+                        <state-time-speed>
+                            <MovementEvent>
+                                <eventState><caution-Conflicting-Traffic/></eventState>
+                                <timing>
+                                    <startTime>1376</startTime>
+                                    <minEndTime>32909</minEndTime>
+                                    <maxEndTime>15319</maxEndTime>
+                                    <likelyTime>32128</likelyTime>
+                                    <confidence>0</confidence>
+                                    <nextTime>15222</nextTime>
+                                </timing>
+                                <speeds>
+                                    <AdvisorySpeed>
+                                        <type><ecoDrive/></type>
+                                        <speed>103</speed>
+                                        <confidence><prec5ms/></confidence>
+                                        <distance>3077</distance>
+                                        <class>42</class>
+                                    </AdvisorySpeed>
+                                </speeds>
+                            </MovementEvent>
+                        </state-time-speed>
+                        <maneuverAssistList>
+                            <ConnectionManeuverAssist>
+                                <connectionID>138</connectionID>
+                                <queueLength>9137</queueLength>
+                                <availableStorageLength>9177</availableStorageLength>
+                                <waitOnStop><false/></waitOnStop>
+                                <pedBicycleDetect><true/></pedBicycleDetect>
+                            </ConnectionManeuverAssist>
+                        </maneuverAssistList>
+                    </MovementState>
+                </states>
+                <maneuverAssistList>
+                    <ConnectionManeuverAssist>
+                        <connectionID>124</connectionID>
+                        <queueLength>6531</queueLength>
+                        <availableStorageLength>9955</availableStorageLength>
+                        <waitOnStop><false/></waitOnStop>
+                        <pedBicycleDetect><false/></pedBicycleDetect>
+                    </ConnectionManeuverAssist>
+                </maneuverAssistList>
+            </IntersectionState>
+        </intersections>
+    </spat>
+</SPATEM>

@@ -1,0 +1,17 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageID": 6,
+    "stationID": 0
+  },
+  "ivi": {
+    "mandatory": {
+      "serviceProviderId": {
+        "countryCode": "0000",
+        "providerIdentifier": 0
+      },
+      "iviIdentificationNumber": 1,
+      "iviStatus": 0
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageID": 4,
+    "stationID": 2263518079
+  },
+  "spat": {
+    "timeStamp": 279100,
+    "intersections": [
+      {
+        "id": {
+          "id": 16040
+        },
+        "revision": 6,
+        "status": "D246",
+        "states": [
+          {
+            "signalGroup": 213,
+            "state-time-speed": [
+              {
+                "eventState": "permissive-clearance"
+              },
+              {
+                "eventState": "caution-Conflicting-Traffic",
+                "timing": {
+                  "minEndTime": 11833,
+                  "confidence": 14
+                },
+                "speeds": [
+                  {
+                    "type": "none"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

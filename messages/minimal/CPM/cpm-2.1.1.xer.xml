@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CollectivePerceptionMessage>
+    <its_header>
+        <protocolVersion>2</protocolVersion>
+        <messageId>14</messageId>
+        <stationId>0</stationId>
+    </its_header>
+    <payload>
+        <managementContainer>
+            <referenceTime>0</referenceTime>
+            <referencePosition>
+                <latitude>0</latitude>
+                <longitude>0</longitude>
+                <positionConfidenceEllipse>
+                    <semiMajorConfidence>0</semiMajorConfidence>
+                    <semiMinorConfidence>0</semiMinorConfidence>
+                    <semiMajorOrientation>0</semiMajorOrientation>
+                </positionConfidenceEllipse>
+                <altitude>
+                    <altitudeValue>0</altitudeValue>
+                    <altitudeConfidence><alt-000-01/></altitudeConfidence>
+                </altitude>
+            </referencePosition>
+        </managementContainer>
+        <cpmContainers>
+            <originatingVehicleContainer>
+                <orientationAngle>
+                    <value>0</value>
+                    <confidence>1</confidence>
+                </orientationAngle>
+            </originatingVehicleContainer>
+        </cpmContainers>
+    </payload>
+</CollectivePerceptionMessage>

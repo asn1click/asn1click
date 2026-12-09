@@ -1,0 +1,28 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageID": 4,
+    "stationID": 0
+  },
+  "spat": {
+    "intersections": [
+      {
+        "id": {
+          "id": 0
+        },
+        "revision": 0,
+        "status": "0000",
+        "states": [
+          {
+            "signalGroup": 0,
+            "state-time-speed": [
+              {
+                "eventState": "unavailable"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

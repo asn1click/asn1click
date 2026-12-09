@@ -1,0 +1,6 @@
+{
+  "error": "invalid value while decoding SPATEM.spat.intersections[0].states[0].signalGroup (field starts at bit 324): the encoded index selects no defined value/alternative",
+  "failurePath": "SPATEM.spat.intersections[0].states[0].signalGroup",
+  "failureBit": 324,
+  "payloadBits": 320
+}

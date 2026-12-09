@@ -1,0 +1,45 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageID": 4,
+    "stationID": 4001
+  },
+  "spat": {
+    "intersections": [
+      {
+        "id": {
+          "id": 1234
+        },
+        "revision": 1,
+        "status": "0000",
+        "moy": 493080,
+        "timeStamp": 0,
+        "states": [
+          {
+            "signalGroup": 1,
+            "state-time-speed": [
+              {
+                "eventState": "protected-Movement-Allowed",
+                "timing": {
+                  "minEndTime": 200,
+                  "maxEndTime": 300
+                }
+              }
+            ]
+          },
+          {
+            "signalGroup": 2,
+            "state-time-speed": [
+              {
+                "eventState": "stop-And-Remain",
+                "timing": {
+                  "minEndTime": 250
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

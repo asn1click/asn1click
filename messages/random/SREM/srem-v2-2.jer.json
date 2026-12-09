@@ -1,0 +1,41 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageID": 9,
+    "stationID": 58234325
+  },
+  "srm": {
+    "second": 44606,
+    "requests": [
+      {
+        "request": {
+          "id": {
+            "id": 27770
+          },
+          "requestID": 95,
+          "requestType": "priorityRequest",
+          "inBoundLane": {
+            "approach": 2
+          },
+          "outBoundLane": {
+            "lane": 117
+          }
+        },
+        "minute": 2934
+      }
+    ],
+    "requestor": {
+      "id": {
+        "entityID": "8d6000d9"
+      },
+      "position": {
+        "position": {
+          "lat": 858222795,
+          "long": -897826541
+        }
+      },
+      "name": "Sed ut pers",
+      "transitSchedule": 0
+    }
+  }
+}

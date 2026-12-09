@@ -1,0 +1,59 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageId": 2,
+    "stationId": 0
+  },
+  "cam": {
+    "generationDeltaTime": 0,
+    "camParameters": {
+      "basicContainer": {
+        "stationType": 0,
+        "referencePosition": {
+          "latitude": 0,
+          "longitude": 0,
+          "positionConfidenceEllipse": {
+            "semiMajorAxisLength": 0,
+            "semiMinorAxisLength": 0,
+            "semiMajorAxisOrientation": 0
+          },
+          "altitude": {
+            "altitudeValue": 0,
+            "altitudeConfidence": "alt-000-01"
+          }
+        }
+      },
+      "highFrequencyContainer": {
+        "basicVehicleContainerHighFrequency": {
+          "heading": {
+            "headingValue": 0,
+            "headingConfidence": 1
+          },
+          "speed": {
+            "speedValue": 0,
+            "speedConfidence": 1
+          },
+          "driveDirection": "forward",
+          "vehicleLength": {
+            "vehicleLengthValue": 1,
+            "vehicleLengthConfidenceIndication": "noTrailerPresent"
+          },
+          "vehicleWidth": 1,
+          "longitudinalAcceleration": {
+            "value": 0,
+            "confidence": 0
+          },
+          "curvature": {
+            "curvatureValue": 0,
+            "curvatureConfidence": "onePerMeter-0-00002"
+          },
+          "curvatureCalculationMode": "yawRateUsed",
+          "yawRate": {
+            "yawRateValue": 0,
+            "yawRateConfidence": "degSec-000-01"
+          }
+        }
+      }
+    }
+  }
+}

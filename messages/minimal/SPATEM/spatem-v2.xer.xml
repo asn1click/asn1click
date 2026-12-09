@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SPATEM>
+    <header>
+        <protocolVersion>2</protocolVersion>
+        <messageID>4</messageID>
+        <stationID>0</stationID>
+    </header>
+    <spat>
+        <intersections>
+            <IntersectionState>
+                <id>
+                    <id>0</id>
+                </id>
+                <revision>0</revision>
+                <status>0000000000000000</status>
+                <states>
+                    <MovementState>
+                        <signalGroup>0</signalGroup>
+                        <state-time-speed>
+                            <MovementEvent>
+                                <eventState><unavailable/></eventState>
+                            </MovementEvent>
+                        </state-time-speed>
+                    </MovementState>
+                </states>
+            </IntersectionState>
+        </intersections>
+    </spat>
+</SPATEM>

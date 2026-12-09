@@ -1,0 +1,26 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageID": 10,
+    "stationID": 0
+  },
+  "ssm": {
+    "second": 0,
+    "status": [
+      {
+        "sequenceNumber": 0,
+        "id": {
+          "id": 0
+        },
+        "sigStatus": [
+          {
+            "inboundOn": {
+              "lane": 0
+            },
+            "status": "unknown"
+          }
+        ]
+      }
+    ]
+  }
+}

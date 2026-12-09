@@ -1,0 +1,39 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageID": 10,
+    "stationID": 4001
+  },
+  "ssm": {
+    "timeStamp": 493080,
+    "second": 500,
+    "sequenceNumber": 1,
+    "status": [
+      {
+        "sequenceNumber": 1,
+        "id": {
+          "id": 1234
+        },
+        "sigStatus": [
+          {
+            "requester": {
+              "id": {
+                "stationID": 5001
+              },
+              "request": 1,
+              "sequenceNumber": 1,
+              "role": "publicTransport"
+            },
+            "inboundOn": {
+              "lane": 1
+            },
+            "outboundOn": {
+              "lane": 2
+            },
+            "status": "granted"
+          }
+        ]
+      }
+    ]
+  }
+}

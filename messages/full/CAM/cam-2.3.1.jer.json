@@ -1,0 +1,143 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageId": 2,
+    "stationId": 1771967695
+  },
+  "cam": {
+    "generationDeltaTime": 4119,
+    "camParameters": {
+      "basicContainer": {
+        "stationType": 164,
+        "referencePosition": {
+          "latitude": -491373561,
+          "longitude": -1305826818,
+          "positionConfidenceEllipse": {
+            "semiMajorAxisLength": 505,
+            "semiMinorAxisLength": 492,
+            "semiMajorAxisOrientation": 2194
+          },
+          "altitude": {
+            "altitudeValue": 708374,
+            "altitudeConfidence": "outOfRange"
+          }
+        }
+      },
+      "highFrequencyContainer": {
+        "basicVehicleContainerHighFrequency": {
+          "heading": {
+            "headingValue": 2971,
+            "headingConfidence": 23
+          },
+          "speed": {
+            "speedValue": 5444,
+            "speedConfidence": 82
+          },
+          "driveDirection": "forward",
+          "vehicleLength": {
+            "vehicleLengthValue": 426,
+            "vehicleLengthConfidenceIndication": "trailerPresentWithUnknownLength"
+          },
+          "vehicleWidth": 35,
+          "longitudinalAcceleration": {
+            "value": 36,
+            "confidence": 41
+          },
+          "curvature": {
+            "curvatureValue": -16,
+            "curvatureConfidence": "onePerMeter-0-0005"
+          },
+          "curvatureCalculationMode": "yawRateUsed",
+          "yawRate": {
+            "yawRateValue": 30310,
+            "yawRateConfidence": "unavailable"
+          },
+          "accelerationControl": "84",
+          "lanePosition": 9,
+          "steeringWheelAngle": {
+            "steeringWheelAngleValue": -347,
+            "steeringWheelAngleConfidence": 106
+          },
+          "lateralAcceleration": {
+            "value": 39,
+            "confidence": 95
+          },
+          "verticalAcceleration": {
+            "value": -18,
+            "confidence": 56
+          },
+          "performanceClass": 3,
+          "cenDsrcTollingZone": {
+            "protectedZoneLatitude": 752445091,
+            "protectedZoneLongitude": 1729815894,
+            "cenDsrcTollingZoneId": 74362297
+          }
+        }
+      },
+      "lowFrequencyContainer": {
+        "basicVehicleContainerLowFrequency": {
+          "vehicleRole": "specialTransport",
+          "exteriorLights": "0B",
+          "pathHistory": [
+            {
+              "pathPosition": {
+                "deltaLatitude": -71853,
+                "deltaLongitude": 46629,
+                "deltaAltitude": -12516
+              },
+              "pathDeltaTime": 8462
+            }
+          ]
+        }
+      },
+      "specialVehicleContainer": {
+        "publicTransportContainer": {
+          "embarkationStatus": false,
+          "ptActivation": {
+            "ptActivationType": 194,
+            "ptActivationData": "7d"
+          }
+        }
+      },
+      "extensionContainers": [
+        {
+          "eHorizonLocationSharingContainer": {
+            "segmentAhead": {
+              "deltaPositions": [
+                {
+                  "deltaLatitude": -75921,
+                  "deltaLongitude": 106825
+                }
+              ]
+            },
+            "nodeProbabilities": [
+              94
+            ],
+            "segmentBehind": {
+              "absolutePositions": [
+                {
+                  "latitude": 140154502,
+                  "longitude": 275989297
+                }
+              ]
+            },
+            "laneLevelDetails": [
+              {
+                "laneNumber": 2,
+                "direction": 0,
+                "laneWidth": 99,
+                "connectingLane": 8,
+                "connectingRoadSection": 5
+              }
+            ],
+            "segmentSource": {
+              "usedDetectionInformation": "87C1",
+              "usedStoredInformation": "C8",
+              "confidenceValue": 21
+            }
+          }
+        }
+      ]
+    }
+  }
+}

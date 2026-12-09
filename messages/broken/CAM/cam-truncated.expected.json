@@ -1,0 +1,6 @@
+{
+  "error": "invalid value while decoding CAM.cam.camParameters.highFrequencyContainer.basicVehicleContainerHighFrequency.curvature.curvatureValue (field starts at bit 285): the encoded index selects no defined value/alternative",
+  "failurePath": "CAM.cam.camParameters.highFrequencyContainer.basicVehicleContainerHighFrequency.curvature.curvatureValue",
+  "failureBit": 285,
+  "payloadBits": 288
+}

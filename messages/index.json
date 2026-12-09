@@ -1,0 +1,1194 @@
+[
+  {
+    "case": "minimal",
+    "type": "CAM",
+    "version": "CAM (ETSI EN 302 637-2 v1.4.1)",
+    "ref": "_Cam_v2",
+    "path": "minimal/CAM/cam",
+    "bytes": 41,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "ok",
+      "asn1tools-jer": "ok",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "full",
+    "type": "CAM",
+    "version": "CAM (ETSI EN 302 637-2 v1.4.1)",
+    "ref": "_Cam_v2",
+    "path": "full/CAM/cam",
+    "bytes": 72,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "ok",
+      "asn1tools-jer": "ok",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "CAM",
+    "version": "CAM (ETSI EN 302 637-2 v1.4.1)",
+    "ref": "_Cam_v2",
+    "path": "random/CAM/cam-1",
+    "bytes": 41,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "ok",
+      "asn1tools-jer": "ok",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "CAM",
+    "version": "CAM (ETSI EN 302 637-2 v1.4.1)",
+    "ref": "_Cam_v2",
+    "path": "random/CAM/cam-2",
+    "bytes": 50,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "ok",
+      "asn1tools-jer": "ok",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "CAM",
+    "version": "CAM (ETSI EN 302 637-2 v1.4.1)",
+    "ref": "_Cam_v2",
+    "path": "random/CAM/cam-3",
+    "bytes": 44,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "ok",
+      "asn1tools-jer": "ok",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "broken",
+    "type": "CAM",
+    "version": "CAM (ETSI EN 302 637-2 v1.4.1)",
+    "ref": "_Cam_v2",
+    "path": "broken/CAM/cam-truncated",
+    "bytes": 36,
+    "broken": "truncated",
+    "failurePath": "CAM.cam.camParameters.highFrequencyContainer.basicVehicleContainerHighFrequency.curvature.curvatureValue",
+    "failureBit": 285
+  },
+  {
+    "case": "minimal",
+    "type": "CAM",
+    "version": "CAM 2.3.1 (ETSI TS 103 900)",
+    "ref": "_Cam_v2_3",
+    "path": "minimal/CAM/cam-2.3.1",
+    "bytes": 41,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "full",
+    "type": "CAM",
+    "version": "CAM 2.3.1 (ETSI TS 103 900)",
+    "ref": "_Cam_v2_3",
+    "path": "full/CAM/cam-2.3.1",
+    "bytes": 105,
+    "asn1cDiffers": true,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "CAM",
+    "version": "CAM 2.3.1 (ETSI TS 103 900)",
+    "ref": "_Cam_v2_3",
+    "path": "random/CAM/cam-2.3.1-1",
+    "bytes": 87,
+    "asn1cDiffers": true,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "CAM",
+    "version": "CAM 2.3.1 (ETSI TS 103 900)",
+    "ref": "_Cam_v2_3",
+    "path": "random/CAM/cam-2.3.1-2",
+    "bytes": 63,
+    "asn1cDiffers": true,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "CAM",
+    "version": "CAM 2.3.1 (ETSI TS 103 900)",
+    "ref": "_Cam_v2_3",
+    "path": "random/CAM/cam-2.3.1-3",
+    "bytes": 60,
+    "asn1cDiffers": true,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "realistic",
+    "type": "CAM",
+    "version": "CAM 2.3.1 (ETSI TS 103 900)",
+    "ref": "_Cam_v2_3",
+    "path": "realistic/CAM/cam-2.3.1",
+    "bytes": 43,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    },
+    "description": "A passenger car driving east on Unter den Linden at 50 km/h, 60 m before the intersection, low beams on.",
+    "apl": [
+      "stationId=1001",
+      "stationType=passengerCar",
+      "latitude=52.51700 degree",
+      "longitude=13.38800 degree",
+      "altitude=35 metre",
+      "speed=50 km/h",
+      "heading=90 degree",
+      "driveDirection=forward",
+      "longitudinalAcceleration=0.5 m/s^2",
+      "yawRate=0 degree per second",
+      "vehicleLength=4.6 metre",
+      "vehicleWidth=1.9 metre",
+      "exteriorLights=10000000"
+    ]
+  },
+  {
+    "case": "broken",
+    "type": "CAM",
+    "version": "CAM 2.3.1 (ETSI TS 103 900)",
+    "ref": "_Cam_v2_3",
+    "path": "broken/CAM/cam-2.3.1-truncated",
+    "bytes": 52,
+    "broken": "truncated",
+    "failurePath": "CAM.cam.camParameters.highFrequencyContainer.basicVehicleContainerHighFrequency.cenDsrcTollingZone.protectedZoneLatitude",
+    "failureBit": 387
+  },
+  {
+    "case": "minimal",
+    "type": "CPM",
+    "version": "CPM 2.1.1 (ETSI TS 103 324)",
+    "ref": "_Cpm_v1_1",
+    "path": "minimal/CPM/cpm-2.1.1",
+    "bytes": 32,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "full",
+    "type": "CPM",
+    "version": "CPM 2.1.1 (ETSI TS 103 324)",
+    "ref": "_Cpm_v1_1",
+    "path": "full/CPM/cpm-2.1.1",
+    "bytes": 50,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "CPM",
+    "version": "CPM 2.1.1 (ETSI TS 103 324)",
+    "ref": "_Cpm_v1_1",
+    "path": "random/CPM/cpm-2.1.1-1",
+    "bytes": 31,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "CPM",
+    "version": "CPM 2.1.1 (ETSI TS 103 324)",
+    "ref": "_Cpm_v1_1",
+    "path": "random/CPM/cpm-2.1.1-2",
+    "bytes": 50,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "CPM",
+    "version": "CPM 2.1.1 (ETSI TS 103 324)",
+    "ref": "_Cpm_v1_1",
+    "path": "random/CPM/cpm-2.1.1-3",
+    "bytes": 38,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "realistic",
+    "type": "CPM",
+    "version": "CPM 2.1.1 (ETSI TS 103 324)",
+    "ref": "_Cpm_v1_1",
+    "path": "realistic/CPM/cpm-2.1.1",
+    "bytes": 68,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "differs: CDD 3.1 vs 4.3 (README, difference 4)"
+    },
+    "description": "The car of the CAM, 20 m before the intersection, sees a car stopped 25 m ahead in its lane and a bus 18 m ahead in the lane to its left.",
+    "apl": [
+      "its_header.stationId=1001",
+      "payload.managementContainer.referenceTime=723895205 s",
+      "payload.managementContainer.referencePosition.latitude=52.51702 degree",
+      "payload.managementContainer.referencePosition.longitude=13.38858 degree",
+      "payload.managementContainer.referencePosition.altitude.altitudeValue=35 metre",
+      "payload.cpmContainers[0].originatingVehicleContainer.orientationAngle.value=90 degree",
+      "payload.cpmContainers[1].perceivedObjectContainer.numberOfPerceivedObjects=2",
+      "payload.cpmContainers[1].perceivedObjectContainer.perceivedObjects[0].objectId=1",
+      "payload.cpmContainers[1].perceivedObjectContainer.perceivedObjects[0].measurementDeltaTime=0",
+      "payload.cpmContainers[1].perceivedObjectContainer.perceivedObjects[0].position.xCoordinate.value=25 metre",
+      "payload.cpmContainers[1].perceivedObjectContainer.perceivedObjects[0].position.xCoordinate.confidence=0.5 metre",
+      "payload.cpmContainers[1].perceivedObjectContainer.perceivedObjects[0].position.yCoordinate.value=0 metre",
+      "payload.cpmContainers[1].perceivedObjectContainer.perceivedObjects[0].position.yCoordinate.confidence=0.5 metre",
+      "payload.cpmContainers[1].perceivedObjectContainer.perceivedObjects[0].classification[0].objectClass.vehicleSubClass=passengerCar",
+      "payload.cpmContainers[1].perceivedObjectContainer.perceivedObjects[0].classification[0].confidence=90",
+      "payload.cpmContainers[1].perceivedObjectContainer.perceivedObjects[1].objectId=2",
+      "payload.cpmContainers[1].perceivedObjectContainer.perceivedObjects[1].measurementDeltaTime=0",
+      "payload.cpmContainers[1].perceivedObjectContainer.perceivedObjects[1].position.xCoordinate.value=18 metre",
+      "payload.cpmContainers[1].perceivedObjectContainer.perceivedObjects[1].position.xCoordinate.confidence=0.5 metre",
+      "payload.cpmContainers[1].perceivedObjectContainer.perceivedObjects[1].position.yCoordinate.value=3.5 metre",
+      "payload.cpmContainers[1].perceivedObjectContainer.perceivedObjects[1].position.yCoordinate.confidence=0.5 metre",
+      "payload.cpmContainers[1].perceivedObjectContainer.perceivedObjects[1].classification[0].objectClass.vehicleSubClass=bus",
+      "payload.cpmContainers[1].perceivedObjectContainer.perceivedObjects[1].classification[0].confidence=85"
+    ]
+  },
+  {
+    "case": "broken",
+    "type": "CPM",
+    "version": "CPM 2.1.1 (ETSI TS 103 324)",
+    "ref": "_Cpm_v1_1",
+    "path": "broken/CPM/cpm-2.1.1-truncated",
+    "bytes": 25,
+    "broken": "truncated",
+    "failurePath": "CollectivePerceptionMessage.payload.managementContainer.referencePosition.altitude.altitudeValue",
+    "failureBit": 193
+  },
+  {
+    "case": "minimal",
+    "type": "DENM",
+    "version": "DENM 2.2.1 (ETSI TS 103 831)",
+    "ref": "_Denm_v2_2",
+    "path": "minimal/DENM/denm-2.2.1",
+    "bytes": 43,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "ok",
+      "asn1tools-jer": "ok",
+      "vanetza-asn1c": "no asn1c reference for this version"
+    }
+  },
+  {
+    "case": "full",
+    "type": "DENM",
+    "version": "DENM 2.2.1 (ETSI TS 103 831)",
+    "ref": "_Denm_v2_2",
+    "path": "full/DENM/denm-2.2.1",
+    "bytes": 392,
+    "asn1cDiffers": true,
+    "checks": {
+      "asn1tools-uper": "ok",
+      "asn1tools-jer": "ok",
+      "vanetza-asn1c": "no asn1c reference for this version"
+    }
+  },
+  {
+    "case": "random",
+    "type": "DENM",
+    "version": "DENM 2.2.1 (ETSI TS 103 831)",
+    "ref": "_Denm_v2_2",
+    "path": "random/DENM/denm-2.2.1-1",
+    "bytes": 43,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "ok",
+      "asn1tools-jer": "ok",
+      "vanetza-asn1c": "no asn1c reference for this version"
+    }
+  },
+  {
+    "case": "random",
+    "type": "DENM",
+    "version": "DENM 2.2.1 (ETSI TS 103 831)",
+    "ref": "_Denm_v2_2",
+    "path": "random/DENM/denm-2.2.1-2",
+    "bytes": 43,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "ok",
+      "asn1tools-jer": "ok",
+      "vanetza-asn1c": "no asn1c reference for this version"
+    }
+  },
+  {
+    "case": "random",
+    "type": "DENM",
+    "version": "DENM 2.2.1 (ETSI TS 103 831)",
+    "ref": "_Denm_v2_2",
+    "path": "random/DENM/denm-2.2.1-3",
+    "bytes": 60,
+    "asn1cDiffers": true,
+    "checks": {
+      "asn1tools-uper": "ok",
+      "asn1tools-jer": "ok",
+      "vanetza-asn1c": "no asn1c reference for this version"
+    }
+  },
+  {
+    "case": "broken",
+    "type": "DENM",
+    "version": "DENM 2.2.1 (ETSI TS 103 831)",
+    "ref": "_Denm_v2_2",
+    "path": "broken/DENM/denm-2.2.1-truncated",
+    "bytes": 196,
+    "broken": "truncated",
+    "failurePath": "DENM.denm.alacarte.roadWorks.recommendedPath[0].positionConfidenceEllipse.semiMajorConfidence",
+    "failureBit": 1557
+  },
+  {
+    "case": "minimal",
+    "type": "DENM",
+    "version": "DENM 2.3.1 (ETSI TS 103 831)",
+    "ref": "_Denm_v2_3",
+    "path": "minimal/DENM/denm-2.3.1",
+    "bytes": 43,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "ok",
+      "asn1tools-jer": "ok",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "full",
+    "type": "DENM",
+    "version": "DENM 2.3.1 (ETSI TS 103 831)",
+    "ref": "_Denm_v2_3",
+    "path": "full/DENM/denm-2.3.1",
+    "bytes": 376,
+    "asn1cDiffers": true,
+    "checks": {
+      "asn1tools-uper": "cannot decode: DENM.denm.location.ExtensionAddition.predictedPaths.pathPredicted.pathDeltaTime:",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "DENM",
+    "version": "DENM 2.3.1 (ETSI TS 103 831)",
+    "ref": "_Denm_v2_3",
+    "path": "random/DENM/denm-2.3.1-1",
+    "bytes": 70,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "ok",
+      "asn1tools-jer": "ok",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "DENM",
+    "version": "DENM 2.3.1 (ETSI TS 103 831)",
+    "ref": "_Denm_v2_3",
+    "path": "random/DENM/denm-2.3.1-2",
+    "bytes": 43,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "ok",
+      "asn1tools-jer": "ok",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "DENM",
+    "version": "DENM 2.3.1 (ETSI TS 103 831)",
+    "ref": "_Denm_v2_3",
+    "path": "random/DENM/denm-2.3.1-3",
+    "bytes": 85,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "cannot decode: DENM.denm.location.ExtensionAddition.predictedPaths.pathPredicted.deltaAltitude:",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "realistic",
+    "type": "DENM",
+    "version": "DENM 2.3.1 (ETSI TS 103 831)",
+    "ref": "_Denm_v2_3",
+    "path": "realistic/DENM/denm-2.3.1",
+    "bytes": 45,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "ok",
+      "asn1tools-jer": "ok",
+      "vanetza-asn1c": "ok"
+    },
+    "description": "Road works on Friedrichstrasse just south of the intersection: a lane closed, announced by the road operator's roadside unit, valid for 8 hours.",
+    "apl": [
+      "stationId=2001",
+      "stationType=infrastructure",
+      "latitude=52.51660 degree",
+      "longitude=13.38890 degree",
+      "altitude=35 metre",
+      "detectionTime=723895205 s",
+      "referenceTime=723895205 s",
+      "validityDuration=28800",
+      "denm.situation.eventType.ccAndScc.roadworks3=stationaryLaneClosure",
+      "informationQuality=4"
+    ]
+  },
+  {
+    "case": "broken",
+    "type": "DENM",
+    "version": "DENM 2.3.1 (ETSI TS 103 831)",
+    "ref": "_Denm_v2_3",
+    "path": "broken/DENM/denm-2.3.1-truncated",
+    "bytes": 188,
+    "broken": "truncated",
+    "failurePath": "DENM.denm.alacarte.roadWorks.recommendedPath[0].latitude",
+    "failureBit": 1503
+  },
+  {
+    "case": "minimal",
+    "type": "IVIM",
+    "version": "IVIM v2 (ETSI TS 103 301)",
+    "ref": "_Ivim_v2",
+    "path": "minimal/IVIM/ivim-v2",
+    "bytes": 13,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "full",
+    "type": "IVIM",
+    "version": "IVIM v2 (ETSI TS 103 301)",
+    "ref": "_Ivim_v2",
+    "path": "full/IVIM/ivim-v2",
+    "bytes": 98,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "IVIM",
+    "version": "IVIM v2 (ETSI TS 103 301)",
+    "ref": "_Ivim_v2",
+    "path": "random/IVIM/ivim-v2-1",
+    "bytes": 33,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "IVIM",
+    "version": "IVIM v2 (ETSI TS 103 301)",
+    "ref": "_Ivim_v2",
+    "path": "random/IVIM/ivim-v2-2",
+    "bytes": 27,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "IVIM",
+    "version": "IVIM v2 (ETSI TS 103 301)",
+    "ref": "_Ivim_v2",
+    "path": "random/IVIM/ivim-v2-3",
+    "bytes": 106,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "realistic",
+    "type": "IVIM",
+    "version": "IVIM v2 (ETSI TS 103 301)",
+    "ref": "_Ivim_v2",
+    "path": "realistic/IVIM/ivim-v2",
+    "bytes": 57,
+    "asn1cDiffers": true,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    },
+    "description": "A 30 km/h speed limit on Friedrichstrasse during the road works, valid in a 200 m zone south of the intersection.",
+    "apl": [
+      "header.stationID=2001",
+      "ivi.mandatory.serviceProviderId.countryCode=0010000101",
+      "ivi.mandatory.serviceProviderId.providerIdentifier=1",
+      "ivi.mandatory.iviIdentificationNumber=1",
+      "ivi.mandatory.timeStamp=723895205000",
+      "ivi.mandatory.iviStatus=0",
+      "ivi.optional[0].glc.referencePosition.latitude=52.51660 degree",
+      "ivi.optional[0].glc.referencePosition.longitude=13.38890 degree",
+      "ivi.optional[0].glc.referencePosition.altitude.altitudeValue=35 metre",
+      "ivi.optional[0].glc.parts[0].zoneId=1",
+      "ivi.optional[0].glc.parts[0].zone.segment.line.deltaPositions[0].deltaLatitude=-0.0009 degree",
+      "ivi.optional[0].glc.parts[0].zone.segment.line.deltaPositions[0].deltaLongitude=0 degree",
+      "ivi.optional[0].glc.parts[0].zone.segment.line.deltaPositions[1].deltaLatitude=-0.0009 degree",
+      "ivi.optional[0].glc.parts[0].zone.segment.line.deltaPositions[1].deltaLongitude=0 degree",
+      "ivi.optional[1].giv[0].relevanceZoneIds[0]=1",
+      "ivi.optional[1].giv[0].iviType=0",
+      "ivi.optional[1].giv[0].roadSignCodes[0].code.iso14823.pictogramCode.serviceCategoryCode.trafficSignPictogram=regulatory",
+      "ivi.optional[1].giv[0].roadSignCodes[0].code.iso14823.pictogramCode.pictogramCategoryCode.nature=5",
+      "ivi.optional[1].giv[0].roadSignCodes[0].code.iso14823.pictogramCode.pictogramCategoryCode.serialNumber=57",
+      "ivi.optional[1].giv[0].roadSignCodes[0].code.iso14823.attributes[0].spe.speedLimitMax=30",
+      "ivi.optional[1].giv[0].roadSignCodes[0].code.iso14823.attributes[0].spe.unit=0"
+    ]
+  },
+  {
+    "case": "broken",
+    "type": "IVIM",
+    "version": "IVIM v2 (ETSI TS 103 301)",
+    "ref": "_Ivim_v2",
+    "path": "broken/IVIM/ivim-v2-truncated",
+    "bytes": 49,
+    "broken": "truncated",
+    "failurePath": "IVIM.ivi.optional[0].rcc[0].laneConfiguration[0].validity.month-day.dateRangeEndMonthDay.day",
+    "failureBit": 390
+  },
+  {
+    "case": "minimal",
+    "type": "MAPEM",
+    "version": "MAPEM v2 (ETSI TS 103 301)",
+    "ref": "_Mapem_v2",
+    "path": "minimal/MAPEM/mapem-v2",
+    "bytes": 8,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "full",
+    "type": "MAPEM",
+    "version": "MAPEM v2 (ETSI TS 103 301)",
+    "ref": "_Mapem_v2",
+    "path": "full/MAPEM/mapem-v2",
+    "bytes": 214,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "MAPEM",
+    "version": "MAPEM v2 (ETSI TS 103 301)",
+    "ref": "_Mapem_v2",
+    "path": "random/MAPEM/mapem-v2-1",
+    "bytes": 89,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "MAPEM",
+    "version": "MAPEM v2 (ETSI TS 103 301)",
+    "ref": "_Mapem_v2",
+    "path": "random/MAPEM/mapem-v2-2",
+    "bytes": 9,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "MAPEM",
+    "version": "MAPEM v2 (ETSI TS 103 301)",
+    "ref": "_Mapem_v2",
+    "path": "random/MAPEM/mapem-v2-3",
+    "bytes": 143,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "realistic",
+    "type": "MAPEM",
+    "version": "MAPEM v2 (ETSI TS 103 301)",
+    "ref": "_Mapem_v2",
+    "path": "realistic/MAPEM/mapem-v2",
+    "bytes": 60,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    },
+    "description": "The intersection (id 1234) as its traffic light controller describes it: the eastbound approach lane from the west, which may go straight on signal group 1, and the eastbound exit lane.",
+    "apl": [
+      "header.stationID=4001",
+      "map.timeStamp=493080",
+      "map.msgIssueRevision=1",
+      "map.intersections[0].id.id=1234",
+      "map.intersections[0].revision=1",
+      "map.intersections[0].refPoint.lat=52.51706 degree",
+      "map.intersections[0].refPoint.long=13.38886 degree",
+      "map.intersections[0].laneWidth=325",
+      "map.intersections[0].laneSet[0].laneID=1",
+      "map.intersections[0].laneSet[0].ingressApproach=1",
+      "map.intersections[0].laneSet[0].laneAttributes.directionalUse=10",
+      "map.intersections[0].laneSet[0].laneAttributes.sharedWith=0000000000",
+      "map.intersections[0].laneSet[0].laneAttributes.laneType.vehicle=00000000",
+      "map.intersections[0].laneSet[0].nodeList.nodes[0].delta.node-XY3.x=-1200",
+      "map.intersections[0].laneSet[0].nodeList.nodes[0].delta.node-XY3.y=-160",
+      "map.intersections[0].laneSet[0].nodeList.nodes[1].delta.node-XY4.x=-3000",
+      "map.intersections[0].laneSet[0].nodeList.nodes[1].delta.node-XY4.y=0",
+      "map.intersections[0].laneSet[0].connectsTo[0].connectingLane.lane=2",
+      "map.intersections[0].laneSet[0].connectsTo[0].connectingLane.maneuver=100000000000",
+      "map.intersections[0].laneSet[0].connectsTo[0].signalGroup=1",
+      "map.intersections[0].laneSet[1].laneID=2",
+      "map.intersections[0].laneSet[1].egressApproach=2",
+      "map.intersections[0].laneSet[1].laneAttributes.directionalUse=01",
+      "map.intersections[0].laneSet[1].laneAttributes.sharedWith=0000000000",
+      "map.intersections[0].laneSet[1].laneAttributes.laneType.vehicle=00000000",
+      "map.intersections[0].laneSet[1].nodeList.nodes[0].delta.node-XY3.x=1200",
+      "map.intersections[0].laneSet[1].nodeList.nodes[0].delta.node-XY3.y=-160",
+      "map.intersections[0].laneSet[1].nodeList.nodes[1].delta.node-XY4.x=3000",
+      "map.intersections[0].laneSet[1].nodeList.nodes[1].delta.node-XY4.y=0"
+    ]
+  },
+  {
+    "case": "broken",
+    "type": "MAPEM",
+    "version": "MAPEM v2 (ETSI TS 103 301)",
+    "ref": "_Mapem_v2",
+    "path": "broken/MAPEM/mapem-v2-truncated",
+    "bytes": 107,
+    "broken": "truncated",
+    "failurePath": "MAPEM.map.roadSegments[0].id.region",
+    "failureBit": 845
+  },
+  {
+    "case": "minimal",
+    "type": "SPATEM",
+    "version": "SPATEM v2 (ETSI TS 103 301)",
+    "ref": "_Spatem_v2",
+    "path": "minimal/SPATEM/spatem-v2",
+    "bytes": 17,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "full",
+    "type": "SPATEM",
+    "version": "SPATEM v2 (ETSI TS 103 301)",
+    "ref": "_Spatem_v2",
+    "path": "full/SPATEM/spatem-v2",
+    "bytes": 80,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "SPATEM",
+    "version": "SPATEM v2 (ETSI TS 103 301)",
+    "ref": "_Spatem_v2",
+    "path": "random/SPATEM/spatem-v2-1",
+    "bytes": 128,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "SPATEM",
+    "version": "SPATEM v2 (ETSI TS 103 301)",
+    "ref": "_Spatem_v2",
+    "path": "random/SPATEM/spatem-v2-2",
+    "bytes": 26,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "SPATEM",
+    "version": "SPATEM v2 (ETSI TS 103 301)",
+    "ref": "_Spatem_v2",
+    "path": "random/SPATEM/spatem-v2-3",
+    "bytes": 59,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "realistic",
+    "type": "SPATEM",
+    "version": "SPATEM v2 (ETSI TS 103 301)",
+    "ref": "_Spatem_v2",
+    "path": "realistic/SPATEM/spatem-v2",
+    "bytes": 32,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    },
+    "description": "The same intersection's traffic light at 10:00:00: signal group 1 (eastbound, straight) green until 10:00:20 at the earliest, signal group 2 (the crossing street) red.",
+    "apl": [
+      "header.stationID=4001",
+      "spat.intersections[0].id.id=1234",
+      "spat.intersections[0].revision=1",
+      "spat.intersections[0].status=0000000000000000",
+      "spat.intersections[0].moy=493080",
+      "spat.intersections[0].timeStamp=0",
+      "spat.intersections[0].states[0].signalGroup=1",
+      "spat.intersections[0].states[0].state-time-speed[0].eventState=protected-Movement-Allowed",
+      "spat.intersections[0].states[0].state-time-speed[0].timing.minEndTime=200",
+      "spat.intersections[0].states[0].state-time-speed[0].timing.maxEndTime=300",
+      "spat.intersections[0].states[1].signalGroup=2",
+      "spat.intersections[0].states[1].state-time-speed[0].eventState=stop-And-Remain",
+      "spat.intersections[0].states[1].state-time-speed[0].timing.minEndTime=250"
+    ]
+  },
+  {
+    "case": "broken",
+    "type": "SPATEM",
+    "version": "SPATEM v2 (ETSI TS 103 301)",
+    "ref": "_Spatem_v2",
+    "path": "broken/SPATEM/spatem-v2-truncated",
+    "bytes": 40,
+    "broken": "truncated",
+    "failurePath": "SPATEM.spat.intersections[0].states[0].signalGroup",
+    "failureBit": 324
+  },
+  {
+    "case": "minimal",
+    "type": "SREM",
+    "version": "SREM v2 (ETSI TS 103 301)",
+    "ref": "_Srem_v2",
+    "path": "minimal/SREM/srem-v2",
+    "bytes": 14,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "full",
+    "type": "SREM",
+    "version": "SREM v2 (ETSI TS 103 301)",
+    "ref": "_Srem_v2",
+    "path": "full/SREM/srem-v2",
+    "bytes": 70,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "SREM",
+    "version": "SREM v2 (ETSI TS 103 301)",
+    "ref": "_Srem_v2",
+    "path": "random/SREM/srem-v2-1",
+    "bytes": 36,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "SREM",
+    "version": "SREM v2 (ETSI TS 103 301)",
+    "ref": "_Srem_v2",
+    "path": "random/SREM/srem-v2-2",
+    "bytes": 44,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "SREM",
+    "version": "SREM v2 (ETSI TS 103 301)",
+    "ref": "_Srem_v2",
+    "path": "random/SREM/srem-v2-3",
+    "bytes": 53,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "realistic",
+    "type": "SREM",
+    "version": "SREM v2 (ETSI TS 103 301)",
+    "ref": "_Srem_v2",
+    "path": "realistic/SREM/srem-v2",
+    "bytes": 46,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    },
+    "description": "A bus approaching on lane 1 asks the traffic light of intersection 1234 for priority, to go straight to lane 2 in about 30 seconds.",
+    "apl": [
+      "header.stationID=5001",
+      "srm.timeStamp=493080",
+      "srm.second=0",
+      "srm.sequenceNumber=1",
+      "srm.requests[0].request.id.id=1234",
+      "srm.requests[0].request.requestID=1",
+      "srm.requests[0].request.requestType=priorityRequest",
+      "srm.requests[0].request.inBoundLane.lane=1",
+      "srm.requests[0].request.outBoundLane.lane=2",
+      "srm.requests[0].minute=493080",
+      "srm.requests[0].second=30000",
+      "srm.requests[0].duration=10000",
+      "srm.requestor.id.stationID=5001",
+      "srm.requestor.type.role=publicTransport",
+      "srm.requestor.position.position.lat=52.51698 degree",
+      "srm.requestor.position.position.long=13.38650 degree",
+      "srm.requestor.position.heading=7200",
+      "srm.requestor.position.speed.transmisson=forwardGears",
+      "srm.requestor.position.speed.speed=417"
+    ]
+  },
+  {
+    "case": "broken",
+    "type": "SREM",
+    "version": "SREM v2 (ETSI TS 103 301)",
+    "ref": "_Srem_v2",
+    "path": "broken/SREM/srem-v2-truncated",
+    "bytes": 35,
+    "broken": "truncated",
+    "failurePath": "SREM.srm.requestor.type.iso3883",
+    "failureBit": 282
+  },
+  {
+    "case": "minimal",
+    "type": "SSEM",
+    "version": "SSEM v2 (ETSI TS 103 301)",
+    "ref": "_Ssem_v2",
+    "path": "minimal/SSEM/ssem-v2",
+    "bytes": 16,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "full",
+    "type": "SSEM",
+    "version": "SSEM v2 (ETSI TS 103 301)",
+    "ref": "_Ssem_v2",
+    "path": "full/SSEM/ssem-v2",
+    "bytes": 41,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "SSEM",
+    "version": "SSEM v2 (ETSI TS 103 301)",
+    "ref": "_Ssem_v2",
+    "path": "random/SSEM/ssem-v2-1",
+    "bytes": 29,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "SSEM",
+    "version": "SSEM v2 (ETSI TS 103 301)",
+    "ref": "_Ssem_v2",
+    "path": "random/SSEM/ssem-v2-2",
+    "bytes": 16,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "SSEM",
+    "version": "SSEM v2 (ETSI TS 103 301)",
+    "ref": "_Ssem_v2",
+    "path": "random/SSEM/ssem-v2-3",
+    "bytes": 37,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "realistic",
+    "type": "SSEM",
+    "version": "SSEM v2 (ETSI TS 103 301)",
+    "ref": "_Ssem_v2",
+    "path": "realistic/SSEM/ssem-v2",
+    "bytes": 28,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "not checked",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "ok"
+    },
+    "description": "The traffic light of intersection 1234 answers the bus: priority granted for its request.",
+    "apl": [
+      "header.stationID=4001",
+      "ssm.timeStamp=493080",
+      "ssm.second=500",
+      "ssm.sequenceNumber=1",
+      "ssm.status[0].sequenceNumber=1",
+      "ssm.status[0].id.id=1234",
+      "ssm.status[0].sigStatus[0].requester.id.stationID=5001",
+      "ssm.status[0].sigStatus[0].requester.request=1",
+      "ssm.status[0].sigStatus[0].requester.sequenceNumber=1",
+      "ssm.status[0].sigStatus[0].requester.role=publicTransport",
+      "ssm.status[0].sigStatus[0].inboundOn.lane=1",
+      "ssm.status[0].sigStatus[0].outboundOn.lane=2",
+      "ssm.status[0].sigStatus[0].status=granted"
+    ]
+  },
+  {
+    "case": "broken",
+    "type": "SSEM",
+    "version": "SSEM v2 (ETSI TS 103 301)",
+    "ref": "_Ssem_v2",
+    "path": "broken/SSEM/ssem-v2-truncated",
+    "bytes": 20,
+    "broken": "truncated",
+    "failurePath": "SSEM.ssm.status[0].sigStatus[0].requester.id.stationID",
+    "failureBit": 158
+  },
+  {
+    "case": "minimal",
+    "type": "VAM",
+    "version": "VAM 2.3.1 (ETSI TS 103 300-3)",
+    "ref": "_Vam_v3_1",
+    "path": "minimal/VAM/vam-2.3.1",
+    "bytes": 34,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "ok",
+      "asn1tools-jer": "ok",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "full",
+    "type": "VAM",
+    "version": "VAM 2.3.1 (ETSI TS 103 300-3)",
+    "ref": "_Vam_v3_1",
+    "path": "full/VAM/vam-2.3.1",
+    "bytes": 134,
+    "asn1cDiffers": true,
+    "checks": {
+      "asn1tools-uper": "ok",
+      "asn1tools-jer": "ok",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "VAM",
+    "version": "VAM 2.3.1 (ETSI TS 103 300-3)",
+    "ref": "_Vam_v3_1",
+    "path": "random/VAM/vam-2.3.1-1",
+    "bytes": 41,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "ok",
+      "asn1tools-jer": "ok",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "VAM",
+    "version": "VAM 2.3.1 (ETSI TS 103 300-3)",
+    "ref": "_Vam_v3_1",
+    "path": "random/VAM/vam-2.3.1-2",
+    "bytes": 41,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "ok",
+      "asn1tools-jer": "ok",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "VAM",
+    "version": "VAM 2.3.1 (ETSI TS 103 300-3)",
+    "ref": "_Vam_v3_1",
+    "path": "random/VAM/vam-2.3.1-3",
+    "bytes": 41,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "ok",
+      "asn1tools-jer": "ok",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "realistic",
+    "type": "VAM",
+    "version": "VAM 2.3.1 (ETSI TS 103 300-3)",
+    "ref": "_Vam_v3_1",
+    "path": "realistic/VAM/vam-2.3.1",
+    "bytes": 34,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "ok",
+      "asn1tools-jer": "ok",
+      "vanetza-asn1c": "ok"
+    },
+    "description": "A pedestrian crossing Unter den Linden at the intersection, walking south at 1.4 m/s.",
+    "apl": [
+      "stationId=3001",
+      "stationType=pedestrian",
+      "latitude=52.51712 degree",
+      "longitude=13.38880 degree",
+      "altitude=35 metre",
+      "speed=1.4 m/s",
+      "heading=180 degree"
+    ]
+  },
+  {
+    "case": "broken",
+    "type": "VAM",
+    "version": "VAM 2.3.1 (ETSI TS 103 300-3)",
+    "ref": "_Vam_v3_1",
+    "path": "broken/VAM/vam-2.3.1-truncated",
+    "bytes": 67,
+    "broken": "truncated",
+    "failurePath": "VAM.vam.vamParameters.vruLowFrequencyContainer.exteriorLights.vruSpecific",
+    "failureBit": 537
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "error": "invalid value while decoding CollectivePerceptionMessage.payload.managementContainer.referencePosition.altitude.altitudeValue (field starts at bit 193): the encoded index selects no defined value/alternative",
+  "failurePath": "CollectivePerceptionMessage.payload.managementContainer.referencePosition.altitude.altitudeValue",
+  "failureBit": 193,
+  "payloadBits": 200
+}

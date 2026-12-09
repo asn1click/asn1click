@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SSEM>
+    <header>
+        <protocolVersion>2</protocolVersion>
+        <messageID>10</messageID>
+        <stationID>1055807285</stationID>
+    </header>
+    <ssm>
+        <second>20347</second>
+        <status>
+            <SignalStatus>
+                <sequenceNumber>31</sequenceNumber>
+                <id>
+                    <id>60816</id>
+                </id>
+                <sigStatus>
+                    <SignalStatusPackage>
+                        <inboundOn>
+                            <lane>0</lane>
+                        </inboundOn>
+                        <status><granted/></status>
+                    </SignalStatusPackage>
+                </sigStatus>
+            </SignalStatus>
+        </status>
+    </ssm>
+</SSEM>

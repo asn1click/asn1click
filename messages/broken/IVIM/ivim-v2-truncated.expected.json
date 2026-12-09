@@ -1,0 +1,6 @@
+{
+  "error": "invalid value while decoding IVIM.ivi.optional[0].rcc[0].laneConfiguration[0].validity.month-day.dateRangeEndMonthDay.day (field starts at bit 390): the encoded index selects no defined value/alternative",
+  "failurePath": "IVIM.ivi.optional[0].rcc[0].laneConfiguration[0].validity.month-day.dateRangeEndMonthDay.day",
+  "failureBit": 390,
+  "payloadBits": 392
+}

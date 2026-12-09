@@ -1,0 +1,40 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageId": 1,
+    "stationId": 2001
+  },
+  "denm": {
+    "management": {
+      "actionId": {
+        "originatingStationId": 0,
+        "sequenceNumber": 0
+      },
+      "detectionTime": 723895205000,
+      "referenceTime": 723895205000,
+      "eventPosition": {
+        "latitude": 525166000,
+        "longitude": 133889000,
+        "positionConfidenceEllipse": {
+          "semiMajorConfidence": 0,
+          "semiMinorConfidence": 0,
+          "semiMajorOrientation": 0
+        },
+        "altitude": {
+          "altitudeValue": 3500,
+          "altitudeConfidence": "alt-000-01"
+        }
+      },
+      "validityDuration": 28800,
+      "stationType": 15
+    },
+    "situation": {
+      "informationQuality": 4,
+      "eventType": {
+        "ccAndScc": {
+          "roadworks3": 4
+        }
+      }
+    }
+  }
+}

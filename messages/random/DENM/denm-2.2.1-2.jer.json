@@ -1,0 +1,32 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageId": 1,
+    "stationId": 2534953245
+  },
+  "denm": {
+    "management": {
+      "actionId": {
+        "originatingStationId": 2999603702,
+        "sequenceNumber": 15529
+      },
+      "detectionTime": 1718519869782,
+      "referenceTime": 3114262393944,
+      "eventPosition": {
+        "latitude": 665837376,
+        "longitude": -1426591973,
+        "positionConfidenceEllipse": {
+          "semiMajorConfidence": 19,
+          "semiMinorConfidence": 2985,
+          "semiMajorOrientation": 556
+        },
+        "altitude": {
+          "altitudeValue": 453433,
+          "altitudeConfidence": "alt-200-00"
+        }
+      },
+      "validityDuration": 67946,
+      "stationType": 230
+    }
+  }
+}

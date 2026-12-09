@@ -1,0 +1,6 @@
+{
+  "error": "invalid value while decoding SSEM.ssm.status[0].sigStatus[0].requester.id.stationID (field starts at bit 158): the encoded index selects no defined value/alternative",
+  "failurePath": "SSEM.ssm.status[0].sigStatus[0].requester.id.stationID",
+  "failureBit": 158,
+  "payloadBits": 160
+}

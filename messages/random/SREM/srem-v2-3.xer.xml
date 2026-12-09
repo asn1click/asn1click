@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SREM>
+    <header>
+        <protocolVersion>2</protocolVersion>
+        <messageID>9</messageID>
+        <stationID>3249926515</stationID>
+    </header>
+    <srm>
+        <timeStamp>305245</timeStamp>
+        <second>8308</second>
+        <requestor>
+            <id>
+                <stationID>2781729916</stationID>
+            </id>
+            <position>
+                <position>
+                    <lat>-531405938</lat>
+                    <long>-366674501</long>
+                    <elevation>32725</elevation>
+                </position>
+                <speed>
+                    <transmisson><reserved1/></transmisson>
+                    <speed>2941</speed>
+                </speed>
+            </position>
+            <name>Sed ut perspiciatis und</name>
+            <routeName>Se</routeName>
+        </requestor>
+    </srm>
+</SREM>

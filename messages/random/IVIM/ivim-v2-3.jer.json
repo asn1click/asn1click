@@ -1,0 +1,114 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageID": 6,
+    "stationID": 4076133188
+  },
+  "ivi": {
+    "mandatory": {
+      "serviceProviderId": {
+        "countryCode": "C640",
+        "providerIdentifier": 7610
+      },
+      "iviIdentificationNumber": 13703,
+      "timeStamp": 342262533982,
+      "iviStatus": 5,
+      "connectedDenms": [
+        {
+          "originatingStationID": 2144307988,
+          "sequenceNumber": 19862
+        },
+        {
+          "originatingStationID": 2061503662,
+          "sequenceNumber": 56302
+        },
+        {
+          "originatingStationID": 957150935,
+          "sequenceNumber": 40327
+        }
+      ]
+    },
+    "optional": [
+      {
+        "glc": {
+          "referencePosition": {
+            "latitude": 774817557,
+            "longitude": -1778581409,
+            "positionConfidenceEllipse": {
+              "semiMajorConfidence": 2335,
+              "semiMinorConfidence": 151,
+              "semiMajorOrientation": 174
+            },
+            "altitude": {
+              "altitudeValue": 517907,
+              "altitudeConfidence": "alt-100-00"
+            }
+          },
+          "referencePositionTime": 2600216946799,
+          "referencePositionHeading": {
+            "headingValue": 933,
+            "headingConfidence": 41
+          },
+          "parts": [
+            {
+              "zoneId": 18,
+              "zoneHeading": 1057
+            }
+          ]
+        }
+      },
+      {
+        "mlc": {
+          "reference": {
+            "roadsegment": {
+              "region": 55672,
+              "id": 1756
+            }
+          },
+          "parts": [
+            {
+              "zoneId": 29,
+              "laneIds": [
+                123
+              ]
+            },
+            {
+              "zoneId": 4
+            }
+          ]
+        }
+      },
+      {
+        "glc": {
+          "referencePosition": {
+            "latitude": 484626785,
+            "longitude": 119843863,
+            "positionConfidenceEllipse": {
+              "semiMajorConfidence": 129,
+              "semiMinorConfidence": 1511,
+              "semiMajorOrientation": 1392
+            },
+            "altitude": {
+              "altitudeValue": 741093,
+              "altitudeConfidence": "alt-000-01"
+            }
+          },
+          "referencePositionTime": 1053841877389,
+          "parts": [
+            {
+              "zoneId": 4,
+              "zoneHeading": 2946,
+              "zone": {
+                "computedSegment": {
+                  "zoneId": 9,
+                  "laneNumber": 11,
+                  "laneWidth": 485
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

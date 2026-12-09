@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SREM>
+    <header>
+        <protocolVersion>2</protocolVersion>
+        <messageID>9</messageID>
+        <stationID>2507978291</stationID>
+    </header>
+    <srm>
+        <timeStamp>339066</timeStamp>
+        <second>37160</second>
+        <sequenceNumber>21</sequenceNumber>
+        <requests>
+            <SignalRequestPackage>
+                <request>
+                    <id>
+                        <region>56671</region>
+                        <id>48037</id>
+                    </id>
+                    <requestID>54</requestID>
+                    <requestType><priorityCancellation/></requestType>
+                    <inBoundLane>
+                        <approach>9</approach>
+                    </inBoundLane>
+                    <outBoundLane>
+                        <connection>34</connection>
+                    </outBoundLane>
+                </request>
+                <minute>193616</minute>
+                <second>20995</second>
+                <duration>15940</duration>
+            </SignalRequestPackage>
+        </requests>
+        <requestor>
+            <id>
+                <entityID>aa0f10b1</entityID>
+            </id>
+            <type>
+                <role><publicTransport/></role>
+                <subrole><requestSubRole11/></subrole>
+                <request><requestImportanceLevel1/></request>
+                <iso3883>136</iso3883>
+                <hpmsType><axleCnt3/></hpmsType>
+            </type>
+            <position>
+                <position>
+                    <lat>828839634</lat>
+                    <long>-1298731341</long>
+                    <elevation>4342</elevation>
+                </position>
+                <heading>4460</heading>
+                <speed>
+                    <transmisson><unavailable/></transmisson>
+                    <speed>2210</speed>
+                </speed>
+            </position>
+            <name>Sed ut p</name>
+            <routeName>Sed ut p</routeName>
+            <transitStatus>11010000</transitStatus>
+            <transitOccupancy><occupancyEmpty/></transitOccupancy>
+            <transitSchedule>76</transitSchedule>
+        </requestor>
+    </srm>
+</SREM>

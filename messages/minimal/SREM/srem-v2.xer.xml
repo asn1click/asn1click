@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SREM>
+    <header>
+        <protocolVersion>2</protocolVersion>
+        <messageID>9</messageID>
+        <stationID>0</stationID>
+    </header>
+    <srm>
+        <second>0</second>
+        <requestor>
+            <id>
+                <entityID>00000000</entityID>
+            </id>
+        </requestor>
+    </srm>
+</SREM>

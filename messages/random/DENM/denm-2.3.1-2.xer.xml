@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DENM>
+    <header>
+        <protocolVersion>2</protocolVersion>
+        <messageId>1</messageId>
+        <stationId>2600600351</stationId>
+    </header>
+    <denm>
+        <management>
+            <actionId>
+                <originatingStationId>3467234331</originatingStationId>
+                <sequenceNumber>57593</sequenceNumber>
+            </actionId>
+            <detectionTime>2935017978111</detectionTime>
+            <referenceTime>847615031676</referenceTime>
+            <termination><isNegation/></termination>
+            <eventPosition>
+                <latitude>163203759</latitude>
+                <longitude>1550569576</longitude>
+                <positionConfidenceEllipse>
+                    <semiMajorConfidence>3759</semiMajorConfidence>
+                    <semiMinorConfidence>3110</semiMinorConfidence>
+                    <semiMajorOrientation>3541</semiMajorOrientation>
+                </positionConfidenceEllipse>
+                <altitude>
+                    <altitudeValue>-10177</altitudeValue>
+                    <altitudeConfidence><outOfRange/></altitudeConfidence>
+                </altitude>
+            </eventPosition>
+            <awarenessDistance><over10km/></awarenessDistance>
+            <validityDuration>85165</validityDuration>
+            <stationType>54</stationType>
+        </management>
+    </denm>
+</DENM>

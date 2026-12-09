@@ -1,0 +1,51 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageID": 9,
+    "stationID": 5001
+  },
+  "srm": {
+    "timeStamp": 493080,
+    "second": 0,
+    "sequenceNumber": 1,
+    "requests": [
+      {
+        "request": {
+          "id": {
+            "id": 1234
+          },
+          "requestID": 1,
+          "requestType": "priorityRequest",
+          "inBoundLane": {
+            "lane": 1
+          },
+          "outBoundLane": {
+            "lane": 2
+          }
+        },
+        "minute": 493080,
+        "second": 30000,
+        "duration": 10000
+      }
+    ],
+    "requestor": {
+      "id": {
+        "stationID": 5001
+      },
+      "type": {
+        "role": "publicTransport"
+      },
+      "position": {
+        "position": {
+          "lat": 525169800,
+          "long": 133865000
+        },
+        "heading": 7200,
+        "speed": {
+          "transmisson": "forwardGears",
+          "speed": 417
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageID": 5,
+    "stationID": 543006162
+  },
+  "map": {
+    "timeStamp": 194192,
+    "msgIssueRevision": 0,
+    "layerType": "roadwaySectionData",
+    "roadSegments": [
+      {
+        "id": {
+          "id": 2578
+        },
+        "revision": 29,
+        "refPoint": {
+          "lat": 211157113,
+          "long": -497382072
+        },
+        "speedLimits": [
+          {
+            "type": "maxSpeedInSchoolZone",
+            "speed": 2895
+          }
+        ],
+        "roadLaneSet": [
+          {
+            "laneID": 207,
+            "name": "Sed ut p",
+            "laneAttributes": {
+              "directionalUse": "80",
+              "sharedWith": "0480",
+              "laneType": {
+                "parking": "5C5A"
+              }
+            },
+            "maneuvers": "D480",
+            "nodeList": {
+              "nodes": [
+                {
+                  "delta": {
+                    "node-XY6": {
+                      "x": -9903,
+                      "y": -1537
+                    }
+                  }
+                },
+                {
+                  "delta": {
+                    "node-XY1": {
+                      "x": -232,
+                      "y": 414
+                    }
+                  }
+                },
+                {
+                  "delta": {
+                    "node-LatLon": {
+                      "lon": -623765559,
+                      "lat": -799473142
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "laneID": 236,
+            "ingressApproach": 2,
+            "egressApproach": 12,
+            "laneAttributes": {
+              "directionalUse": "80",
+              "sharedWith": "4D80",
+              "laneType": {
+                "bikeLane": "709C"
+              }
+            },
+            "nodeList": {
+              "computed": {
+                "referenceLaneId": 187,
+                "offsetXaxis": {
+                  "large": -23589
+                },
+                "offsetYaxis": {
+                  "small": 721
+                },
+                "scaleXaxis": -1483
+              }
+            }
+          },
+          {
+            "laneID": 126,
+            "name": "Sed ut",
+            "laneAttributes": {
+              "directionalUse": "00",
+              "sharedWith": "A7C0",
+              "laneType": {
+                "crosswalk": "D264"
+              }
+            },
+            "nodeList": {
+              "computed": {
+                "referenceLaneId": 234,
+                "offsetXaxis": {
+                  "small": -424
+                },
+                "offsetYaxis": {
+                  "large": 12800
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "name": "Sed ut per",
+        "id": {
+          "id": 23837
+        },
+        "revision": 13,
+        "refPoint": {
+          "lat": 596600852,
+          "long": 63224444
+        },
+        "roadLaneSet": [
+          {
+            "laneID": 165,
+            "ingressApproach": 7,
+            "laneAttributes": {
+              "directionalUse": "00",
+              "sharedWith": "EC80",
+              "laneType": {
+                "vehicle": "0D"
+              }
+            },
+            "nodeList": {
+              "nodes": [
+                {
+                  "delta": {
+                    "node-XY3": {
+                      "x": 411,
+                      "y": -186
+                    }
+                  }
+                },
+                {
+                  "delta": {
+                    "node-LatLon": {
+                      "lon": 386360175,
+                      "lat": -693536156
+                    }
+                  }
+                },
+                {
+                  "delta": {
+                    "node-XY3": {
+                      "x": 1162,
+                      "y": -799
+                    }
+                  }
+                },
+                {
+                  "delta": {
+                    "node-XY3": {
+                      "x": -1364,
+                      "y": 523
+                    }
+                  },
+                  "attributes": {
+                    "disabled": [
+                      "costToPark"
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

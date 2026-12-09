@@ -1,0 +1,35 @@
+{
+  "its_header": {
+    "protocolVersion": 2,
+    "messageId": 14,
+    "stationId": 0
+  },
+  "payload": {
+    "managementContainer": {
+      "referenceTime": 0,
+      "referencePosition": {
+        "latitude": 0,
+        "longitude": 0,
+        "positionConfidenceEllipse": {
+          "semiMajorConfidence": 0,
+          "semiMinorConfidence": 0,
+          "semiMajorOrientation": 0
+        },
+        "altitude": {
+          "altitudeValue": 0,
+          "altitudeConfidence": "alt-000-01"
+        }
+      }
+    },
+    "cpmContainers": [
+      {
+        "originatingVehicleContainer": {
+          "orientationAngle": {
+            "value": 0,
+            "confidence": 1
+          }
+        }
+      }
+    ]
+  }
+}

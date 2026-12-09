@@ -1,0 +1,50 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageID": 10,
+    "stationID": 2257702233
+  },
+  "ssm": {
+    "timeStamp": 335616,
+    "second": 19196,
+    "sequenceNumber": 16,
+    "status": [
+      {
+        "sequenceNumber": 78,
+        "id": {
+          "region": 36924,
+          "id": 46119
+        },
+        "sigStatus": [
+          {
+            "requester": {
+              "id": {
+                "stationID": 1333118300
+              },
+              "request": 148,
+              "sequenceNumber": 15,
+              "role": "transit",
+              "typeData": {
+                "role": "none-unknown",
+                "subrole": "requestSubRole7",
+                "request": "requestImportanceLevel4",
+                "iso3883": 195,
+                "hpmsType": "bus"
+              }
+            },
+            "inboundOn": {
+              "connection": 231
+            },
+            "outboundOn": {
+              "connection": 54
+            },
+            "minute": 63244,
+            "second": 39429,
+            "duration": 33237,
+            "status": "unknown"
+          }
+        ]
+      }
+    ]
+  }
+}

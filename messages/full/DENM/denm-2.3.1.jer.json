@@ -1,0 +1,488 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageId": 1,
+    "stationId": 618116337
+  },
+  "denm": {
+    "management": {
+      "actionId": {
+        "originatingStationId": 3348239461,
+        "sequenceNumber": 48214
+      },
+      "detectionTime": 3007722049574,
+      "referenceTime": 2812653907324,
+      "termination": "isCancellation",
+      "eventPosition": {
+        "latitude": 613850748,
+        "longitude": 337598193,
+        "positionConfidenceEllipse": {
+          "semiMajorConfidence": 1271,
+          "semiMinorConfidence": 3240,
+          "semiMajorOrientation": 2307
+        },
+        "altitude": {
+          "altitudeValue": 596624,
+          "altitudeConfidence": "alt-005-00"
+        }
+      },
+      "awarenessDistance": "over10km",
+      "trafficDirection": "allTrafficDirections",
+      "validityDuration": 68597,
+      "transmissionInterval": 8224,
+      "stationType": 169
+    },
+    "situation": {
+      "informationQuality": 1,
+      "eventType": {
+        "ccAndScc": {
+          "reserved0": 72
+        }
+      },
+      "linkedCause": {
+        "ccAndScc": {
+          "reserved48": 22
+        }
+      },
+      "eventZone": [
+        {
+          "eventPosition": {
+            "deltaLatitude": 31588,
+            "deltaLongitude": -102714,
+            "deltaAltitude": -5928
+          },
+          "eventDeltaTime": 59831,
+          "informationQuality": 2
+        }
+      ],
+      "linkedDenms": [
+        {
+          "originatingStationId": 724021439,
+          "sequenceNumber": 52520
+        }
+      ],
+      "eventEnd": 2204,
+      "eventEndFactor": "tenth",
+      "perceivedEvent": false
+    },
+    "location": {
+      "eventSpeed": {
+        "speedValue": 1850,
+        "speedConfidence": 100
+      },
+      "eventPositionHeading": {
+        "value": 127,
+        "confidence": 35
+      },
+      "detectionZonesToEventPosition": [
+        [
+          {
+            "pathPosition": {
+              "deltaLatitude": -63004,
+              "deltaLongitude": -84962,
+              "deltaAltitude": 9633
+            },
+            "pathDeltaTime": 45204
+          }
+        ]
+      ],
+      "roadType": "nonUrban-NoStructuralSeparationToOppositeLanes",
+      "lanePositions": [
+        {
+          "lanePositionBased": {
+            "simplelanePosition": 7
+          },
+          "mapBased": {
+            "mapReference": {
+              "roadsegment": {
+                "region": 47216,
+                "id": 40773
+              }
+            },
+            "laneId": 133,
+            "connectionId": 192,
+            "longitudinalLanePosition": {
+              "longitudinalLanePositionValue": 23552,
+              "longitudinalLanePositionConfidence": 976
+            }
+          },
+          "confidence": {
+            "usedDetectionInformation": "7E28",
+            "usedStoredInformation": "B2",
+            "confidenceValue": 20
+          }
+        }
+      ],
+      "occupiedLanes": {
+        "lanePositionBased": [
+          {
+            "trafficIslandPosition": {
+              "oneSide": {
+                "transversalPosition": 12,
+                "laneType": 14,
+                "direction": 0
+              },
+              "otherSide": {
+                "transversalPosition": 13,
+                "laneType": 17,
+                "direction": 0
+              }
+            }
+          }
+        ],
+        "mapBased": [
+          {
+            "mapReference": {
+              "intersection": {
+                "region": 63916,
+                "id": 34791
+              }
+            },
+            "laneId": 202,
+            "connectionId": 171,
+            "longitudinalLanePosition": {
+              "longitudinalLanePositionValue": 1110,
+              "longitudinalLanePositionConfidence": 256
+            }
+          }
+        ],
+        "confidence": {
+          "usedDetectionInformation": "29BE",
+          "usedStoredInformation": "89",
+          "confidenceValue": 3
+        }
+      },
+      "linkedIvims": [
+        {
+          "serviceProviderId": {
+            "countryCode": "7F80",
+            "providerIdentifier": 8974
+          },
+          "iviIdentificationNumber": 14283
+        }
+      ],
+      "linkedMapems": [
+        {
+          "intersection": {
+            "region": 32321,
+            "id": 40777
+          }
+        }
+      ],
+      "detectionZonesToSpecifiedEventPoint": [
+        {
+          "pointOfEventZone": 17,
+          "path": [
+            {
+              "pathPosition": {
+                "deltaLatitude": -108519,
+                "deltaLongitude": 72204,
+                "deltaAltitude": -11246
+              },
+              "pathDeltaTime": 7543
+            }
+          ]
+        }
+      ],
+      "predictedPaths": [
+        {
+          "pathPredicted": [
+            {
+              "deltaLatitude": 103295,
+              "deltaLongitude": 9050,
+              "horizontalPositionConfidence": {
+                "semiMajorConfidence": 1170,
+                "semiMinorConfidence": 2174,
+                "semiMajorOrientation": 3121
+              },
+              "deltaAltitude": -5784,
+              "altitudeConfidence": "unavailable",
+              "pathDeltaTime": {
+                "deltaTimeHighPrecision": 50
+              },
+              "symmetricAreaOffset": 110,
+              "asymmetricAreaOffset": 224
+            }
+          ],
+          "usageIndication": "navigation",
+          "confidenceLevel": 23
+        }
+      ]
+    },
+    "alacarte": {
+      "lanePosition": 3,
+      "impactReduction": {
+        "heightLonCarrLeft": 41,
+        "heightLonCarrRight": 9,
+        "posLonCarrLeft": 88,
+        "posLonCarrRight": 43,
+        "positionOfPillars": [
+          2
+        ],
+        "posCentMass": 31,
+        "wheelBaseVehicle": 119,
+        "turningRadius": 93,
+        "posFrontAx": 11,
+        "positionOfOccupants": "EBAEF0",
+        "vehicleMass": 679,
+        "requestResponseIndication": "request"
+      },
+      "externalTemperature": 21,
+      "roadWorks": {
+        "lightBarSirenInUse": "80",
+        "closedLanes": {
+          "innerhardShoulderStatus": "closed",
+          "outerhardShoulderStatus": "availableForDriving",
+          "drivingLaneStatus": {
+            "value": "F7",
+            "length": 8
+          }
+        },
+        "restriction": [
+          105
+        ],
+        "speedLimit": 221,
+        "incidentIndication": {
+          "ccAndScc": {
+            "signalViolation98": 232
+          }
+        },
+        "recommendedPath": [
+          {
+            "latitude": 289967502,
+            "longitude": -1292724638,
+            "positionConfidenceEllipse": {
+              "semiMajorConfidence": 3373,
+              "semiMinorConfidence": 3810,
+              "semiMajorOrientation": 2727
+            },
+            "altitude": {
+              "altitudeValue": 69500,
+              "altitudeConfidence": "alt-020-00"
+            }
+          }
+        ],
+        "startingPointSpeedLimit": {
+          "deltaLatitude": 8340,
+          "deltaLongitude": -42001,
+          "deltaAltitude": 4681
+        },
+        "trafficFlowRule": "noPassingForTrucks",
+        "referenceDenms": [
+          {
+            "originatingStationId": 3982303727,
+            "sequenceNumber": 36292
+          }
+        ]
+      },
+      "positioningSolution": "dGNSSplusDR",
+      "stationaryVehicle": {
+        "stationarySince": "equalOrGreater15Minutes",
+        "stationaryCause": {
+          "ccAndScc": {
+            "reserved29": 147
+          }
+        },
+        "carryingDangerousGoods": {
+          "dangerousGoodsType": "infectiousSubstances",
+          "unNumber": 8719,
+          "elevatedTemperature": false,
+          "tunnelsRestricted": false,
+          "limitedQuantity": false,
+          "emergencyActionCode": "Sed ut p",
+          "phoneNumber": "89304275",
+          "companyName": "Sed ut p"
+        },
+        "numberOfOccupants": 123,
+        "vehicleIdentification": {
+          "wMInumber": "Sed",
+          "vDS": "Sed ut"
+        },
+        "energyStorageType": "48"
+      },
+      "roadConfiguration": {
+        "roadConfigurationConfidence": {
+          "usedDetectionInformation": "0B0A",
+          "usedStoredInformation": "9B",
+          "confidenceValue": 69
+        },
+        "roadConfigurationSectionList": [
+          {
+            "roadSectionDefinition": {
+              "startingPointSection": {
+                "latitude": -75035925,
+                "longitude": 1794718144,
+                "altitude": -8205
+              },
+              "lengthOfSection": 3342,
+              "endingPointSection": {
+                "latitude": 891359590,
+                "longitude": 532779177,
+                "altitude": 213299
+              },
+              "connectedPaths": [
+                7
+              ],
+              "includedPaths": [
+                1
+              ],
+              "isEventZoneIncluded": true,
+              "isEventZoneConnected": true
+            },
+            "roadType": "nonUrban-WithStructuralSeparationToOppositeLanes",
+            "laneConfiguration": [
+              {
+                "laneNumber": 2,
+                "direction": 1,
+                "laneWidth": 463,
+                "connectingLane": 2,
+                "connectingRoadSection": 7
+              }
+            ],
+            "mapemConfiguration": [
+              {
+                "mapReference": {
+                  "roadsegment": {
+                    "region": 6014,
+                    "id": 62701
+                  }
+                },
+                "laneIds": [
+                  207
+                ],
+                "connectionIds": [
+                  128
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "preCrash": {
+        "perceivedPreCrashObject": {
+          "objectId": 26199,
+          "measurementDeltaTime": -578,
+          "position": {
+            "xCoordinate": {
+              "value": -90254,
+              "confidence": 180
+            },
+            "yCoordinate": {
+              "value": -123744,
+              "confidence": 2087
+            },
+            "zCoordinate": {
+              "value": -9606,
+              "confidence": 1254
+            }
+          },
+          "velocity": {
+            "polarVelocity": {
+              "velocityMagnitude": {
+                "speedValue": 8481,
+                "speedConfidence": 2
+              },
+              "velocityDirection": {
+                "value": 39,
+                "confidence": 124
+              },
+              "zVelocity": {
+                "value": -9944,
+                "confidence": 51
+              }
+            }
+          },
+          "acceleration": {
+            "polarAcceleration": {
+              "accelerationMagnitude": {
+                "accelerationMagnitudeValue": 111,
+                "accelerationConfidence": 49
+              },
+              "accelerationDirection": {
+                "value": 2532,
+                "confidence": 89
+              },
+              "zAcceleration": {
+                "value": -93,
+                "confidence": 8
+              }
+            }
+          },
+          "angles": {
+            "zAngle": {
+              "value": 1672,
+              "confidence": 41
+            },
+            "yAngle": {
+              "value": 450,
+              "confidence": 96
+            },
+            "xAngle": {
+              "value": 2892,
+              "confidence": 26
+            }
+          },
+          "zAngularVelocity": {
+            "value": -192,
+            "confidence": "degSec-01"
+          },
+          "lowerTriangularCorrelationMatrices": [
+            {
+              "componentsIncludedIntheMatrix": "03E0",
+              "matrix": [
+                [
+                  -93
+                ]
+              ]
+            }
+          ],
+          "objectDimensionZ": {
+            "value": 225,
+            "confidence": 1
+          },
+          "objectDimensionY": {
+            "value": 12,
+            "confidence": 22
+          },
+          "objectDimensionX": {
+            "value": 192,
+            "confidence": 3
+          },
+          "objectAge": 801,
+          "objectPerceptionQuality": 5,
+          "sensorIdList": [
+            51
+          ],
+          "classification": [
+            {
+              "objectClass": {
+                "vruSubClass": {
+                  "motorcyclist": 5
+                }
+              },
+              "confidence": 46
+            }
+          ],
+          "mapPosition": {
+            "mapReference": {
+              "roadsegment": {
+                "region": 40690,
+                "id": 33177
+              }
+            },
+            "laneId": 71,
+            "connectionId": 69,
+            "longitudinalLanePosition": {
+              "longitudinalLanePositionValue": 15021,
+              "longitudinalLanePositionConfidence": 486
+            }
+          }
+        },
+        "objectStationId": 2839593297,
+        "timeToCollision": 8627,
+        "impactSection": "front",
+        "estimatedBrakingDistance": 1857
+      }
+    }
+  }
+}

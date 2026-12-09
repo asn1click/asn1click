@@ -1,0 +1,24 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageID": 6,
+    "stationID": 4070399285
+  },
+  "ivi": {
+    "mandatory": {
+      "serviceProviderId": {
+        "countryCode": "B280",
+        "providerIdentifier": 14626
+      },
+      "iviIdentificationNumber": 11857,
+      "timeStamp": 125059904944,
+      "iviStatus": 3,
+      "connectedDenms": [
+        {
+          "originatingStationID": 3100666789,
+          "sequenceNumber": 25306
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageID": 5,
+    "stationID": 2067455765
+  },
+  "map": {
+    "msgIssueRevision": 109,
+    "layerID": 61
+  }
+}

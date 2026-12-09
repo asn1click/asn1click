@@ -1,0 +1,73 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageID": 4,
+    "stationID": 2464630431
+  },
+  "spat": {
+    "timeStamp": 14387,
+    "name": "Sed ut p",
+    "intersections": [
+      {
+        "name": "Sed ut p",
+        "id": {
+          "region": 10587,
+          "id": 37136
+        },
+        "revision": 47,
+        "status": "C537",
+        "moy": 496650,
+        "timeStamp": 54896,
+        "enabledLanes": [
+          43
+        ],
+        "states": [
+          {
+            "movementName": "Sed ut p",
+            "signalGroup": 139,
+            "state-time-speed": [
+              {
+                "eventState": "caution-Conflicting-Traffic",
+                "timing": {
+                  "startTime": 1376,
+                  "minEndTime": 32909,
+                  "maxEndTime": 15319,
+                  "likelyTime": 32128,
+                  "confidence": 0,
+                  "nextTime": 15222
+                },
+                "speeds": [
+                  {
+                    "type": "ecoDrive",
+                    "speed": 103,
+                    "confidence": "prec5ms",
+                    "distance": 3077,
+                    "class": 42
+                  }
+                ]
+              }
+            ],
+            "maneuverAssistList": [
+              {
+                "connectionID": 138,
+                "queueLength": 9137,
+                "availableStorageLength": 9177,
+                "waitOnStop": false,
+                "pedBicycleDetect": true
+              }
+            ]
+          }
+        ],
+        "maneuverAssistList": [
+          {
+            "connectionID": 124,
+            "queueLength": 6531,
+            "availableStorageLength": 9955,
+            "waitOnStop": false,
+            "pedBicycleDetect": false
+          }
+        ]
+      }
+    ]
+  }
+}

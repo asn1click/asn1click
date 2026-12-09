@@ -1,0 +1,61 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageID": 10,
+    "stationID": 2686783494
+  },
+  "ssm": {
+    "second": 63588,
+    "status": [
+      {
+        "sequenceNumber": 83,
+        "id": {
+          "id": 32682
+        },
+        "sigStatus": [
+          {
+            "requester": {
+              "id": {
+                "entityID": "a98c5a6d"
+              },
+              "request": 135,
+              "sequenceNumber": 44,
+              "role": "motorcycle"
+            },
+            "inboundOn": {
+              "lane": 98
+            },
+            "status": "watchOtherTraffic"
+          }
+        ]
+      },
+      {
+        "sequenceNumber": 55,
+        "id": {
+          "id": 56182
+        },
+        "sigStatus": [
+          {
+            "inboundOn": {
+              "approach": 5
+            },
+            "minute": 263199,
+            "status": "granted"
+          },
+          {
+            "inboundOn": {
+              "approach": 2
+            },
+            "status": "granted"
+          },
+          {
+            "inboundOn": {
+              "connection": 24
+            },
+            "status": "watchOtherTraffic"
+          }
+        ]
+      }
+    ]
+  }
+}

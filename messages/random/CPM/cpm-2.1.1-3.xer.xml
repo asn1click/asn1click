@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CollectivePerceptionMessage>
+    <its_header>
+        <protocolVersion>2</protocolVersion>
+        <messageId>14</messageId>
+        <stationId>1398369700</stationId>
+    </its_header>
+    <payload>
+        <managementContainer>
+            <referenceTime>3440952316203</referenceTime>
+            <referencePosition>
+                <latitude>-12629748</latitude>
+                <longitude>-692350153</longitude>
+                <positionConfidenceEllipse>
+                    <semiMajorConfidence>1926</semiMajorConfidence>
+                    <semiMinorConfidence>1753</semiMinorConfidence>
+                    <semiMajorOrientation>788</semiMajorOrientation>
+                </positionConfidenceEllipse>
+                <altitude>
+                    <altitudeValue>-60444</altitudeValue>
+                    <altitudeConfidence><alt-000-02/></altitudeConfidence>
+                </altitude>
+            </referencePosition>
+        </managementContainer>
+        <cpmContainers>
+            <originatingVehicleContainer>
+                <orientationAngle>
+                    <value>2597</value>
+                    <confidence>108</confidence>
+                </orientationAngle>
+                <trailerDataSet>
+                    <TrailerData>
+                        <refPointId>34</refPointId>
+                        <hitchPointOffset>46</hitchPointOffset>
+                        <hitchAngle>
+                            <value>3278</value>
+                            <confidence>104</confidence>
+                        </hitchAngle>
+                    </TrailerData>
+                </trailerDataSet>
+            </originatingVehicleContainer>
+        </cpmContainers>
+    </payload>
+</CollectivePerceptionMessage>

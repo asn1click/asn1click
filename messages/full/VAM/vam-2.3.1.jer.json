@@ -1,0 +1,195 @@
+{
+  "header": {
+    "protocolVersion": 3,
+    "messageId": 16,
+    "stationId": 4121756011
+  },
+  "vam": {
+    "generationDeltaTime": 54498,
+    "vamParameters": {
+      "basicContainer": {
+        "stationType": 161,
+        "referencePosition": {
+          "latitude": -121500009,
+          "longitude": -1203722370,
+          "positionConfidenceEllipse": {
+            "semiMajorAxisLength": 3833,
+            "semiMinorAxisLength": 1353,
+            "semiMajorAxisOrientation": 3333
+          },
+          "altitude": {
+            "altitudeValue": 284423,
+            "altitudeConfidence": "alt-000-20"
+          }
+        }
+      },
+      "vruHighFrequencyContainer": {
+        "heading": {
+          "value": 1959,
+          "confidence": 31
+        },
+        "speed": {
+          "speedValue": 10168,
+          "speedConfidence": 114
+        },
+        "longitudinalAcceleration": {
+          "longitudinalAccelerationValue": 59,
+          "longitudinalAccelerationConfidence": 100
+        },
+        "curvature": {
+          "curvatureValue": -989,
+          "curvatureConfidence": "onePerMeter-0-00002"
+        },
+        "curvatureCalculationMode": "yawRateUsed",
+        "yawRate": {
+          "yawRateValue": 12069,
+          "yawRateConfidence": "degSec-000-05"
+        },
+        "lateralAcceleration": {
+          "lateralAccelerationValue": -96,
+          "lateralAccelerationConfidence": 76
+        },
+        "verticalAcceleration": {
+          "verticalAccelerationValue": -57,
+          "verticalAccelerationConfidence": 38
+        },
+        "vruLanePosition": {
+          "lanePositionBased": {
+            "simplelanePosition": 1
+          },
+          "mapBased": {
+            "mapReference": {
+              "intersection": {
+                "region": 8890,
+                "id": 6419
+              }
+            },
+            "laneId": 208,
+            "connectionId": 91,
+            "longitudinalLanePosition": {
+              "longitudinalLanePositionValue": 9472,
+              "longitudinalLanePositionConfidence": 825
+            }
+          },
+          "confidence": {
+            "usedDetectionInformation": "3CEF",
+            "usedStoredInformation": "C2",
+            "confidenceValue": 100
+          }
+        },
+        "environment": 7,
+        "movementControl": 14,
+        "orientation": {
+          "value": 1462,
+          "confidence": 48
+        },
+        "rollAngle": {
+          "value": 1212,
+          "confidence": 41
+        },
+        "deviceUsage": 14
+      },
+      "vruLowFrequencyContainer": {
+        "profileAndSubprofile": {
+          "animal": 5
+        },
+        "sizeClass": 13,
+        "exteriorLights": {
+          "vehicular": "80",
+          "vruSpecific": "40"
+        }
+      },
+      "vruClusterInformationContainer": {
+        "vruClusterInformation": {
+          "clusterId": 92,
+          "clusterBoundingBoxShape": {
+            "elliptical": {
+              "shapeReferencePoint": {
+                "xCoordinate": -29389,
+                "yCoordinate": -5020,
+                "zCoordinate": 18879
+              },
+              "semiMajorAxisLength": 302,
+              "semiMinorAxisLength": 3904,
+              "orientation": 3599,
+              "height": 3212
+            }
+          },
+          "clusterCardinalitySize": 147,
+          "clusterProfiles": "10"
+        }
+      },
+      "vruClusterOperationContainer": {
+        "clusterJoinInfo": {
+          "clusterId": 54,
+          "joinTime": 197
+        },
+        "clusterLeaveInfo": {
+          "clusterId": 236,
+          "clusterLeaveReason": 9
+        },
+        "clusterBreakupInfo": {
+          "clusterBreakupReason": 8,
+          "breakupTime": 75
+        },
+        "clusterIdChangeTimeInfo": 114
+      },
+      "vruMotionPredictionContainer": {
+        "pathHistory": [
+          {
+            "pathPosition": {
+              "deltaLatitude": 22397,
+              "deltaLongitude": 5017,
+              "deltaAltitude": -7376
+            },
+            "pathDeltaTime": 27711
+          }
+        ],
+        "pathPrediction": [
+          {
+            "deltaLatitude": 115895,
+            "deltaLongitude": 118334,
+            "horizontalPositionConfidence": {
+              "semiMajorConfidence": 1681,
+              "semiMinorConfidence": 761,
+              "semiMajorOrientation": 999
+            },
+            "deltaAltitude": 574,
+            "altitudeConfidence": "alt-000-01",
+            "pathDeltaTime": {
+              "deltaTimeBigRange": 1
+            },
+            "symmetricAreaOffset": 408,
+            "asymmetricAreaOffset": 239
+          }
+        ],
+        "safeDistance": [
+          {
+            "subjectStation": 1118414479,
+            "safeDistanceIndicator": true,
+            "timeToCollision": 59
+          }
+        ],
+        "trajectoryInterceptionIndication": [
+          {
+            "subjectStation": 3288855291,
+            "trajectoryInterceptionProbability": 53,
+            "trajectoryInterceptionConfidence": 1
+          }
+        ],
+        "accelerationChangeIndication": {
+          "accelOrDecel": "decelerate",
+          "actionDeltaTime": 97
+        },
+        "headingChangeIndication": {
+          "direction": "left",
+          "actionDeltaTime": 81
+        },
+        "stabilityChangeIndication": {
+          "lossProbability": 20,
+          "actionDeltaTime": 4
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SREM>
+    <header>
+        <protocolVersion>2</protocolVersion>
+        <messageID>9</messageID>
+        <stationID>3672495873</stationID>
+    </header>
+    <srm>
+        <second>58191</second>
+        <requestor>
+            <id>
+                <entityID>ac44b829</entityID>
+            </id>
+            <type>
+                <role><specialTransport/></role>
+                <subrole><requestSubRoleReserved/></subrole>
+                <request><requestImportanceLevel13/></request>
+            </type>
+            <name>Sed ut perspiciatis u</name>
+        </requestor>
+    </srm>
+</SREM>

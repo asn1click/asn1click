@@ -10,7 +10,8 @@ SREM, SSEM, VAM), or upload your own ASN.1 files.
 - **Website:** https://asn1click.com
 - **Docs:** https://tools.asn1click.com/doc/
 
-This repository holds the public side of asn1click: examples, client configuration and the **issue tracker**.
+This repository holds the public side of asn1click: examples, a set of V2X test messages, client configuration and
+the **issue tracker**.
 The service itself is hosted; its code is not in this repository.
 
 ## What it does
@@ -37,6 +38,12 @@ curl -X POST "https://api.asn1click.com/convert" \
 ```
 
 The answer is the CAM as JSON. The `X-Resolved-Message` response header says which version was used.
+
+## V2X test messages
+
+[`messages/`](messages/): encoded ETSI messages for testing decoders and V2X stacks. Every type and version
+(CAM, DENM, CPM, VAM, MAPEM, SPATEM, SREM, SSEM, IVIM), minimal, full, random, a realistic scene at a Berlin
+intersection, and broken on purpose; each in UPER, JER and XER, checked against asn1tools and Vanetza.
 
 ## API
 

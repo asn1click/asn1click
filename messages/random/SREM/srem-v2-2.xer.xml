@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SREM>
+    <header>
+        <protocolVersion>2</protocolVersion>
+        <messageID>9</messageID>
+        <stationID>58234325</stationID>
+    </header>
+    <srm>
+        <second>44606</second>
+        <requests>
+            <SignalRequestPackage>
+                <request>
+                    <id>
+                        <id>27770</id>
+                    </id>
+                    <requestID>95</requestID>
+                    <requestType><priorityRequest/></requestType>
+                    <inBoundLane>
+                        <approach>2</approach>
+                    </inBoundLane>
+                    <outBoundLane>
+                        <lane>117</lane>
+                    </outBoundLane>
+                </request>
+                <minute>2934</minute>
+            </SignalRequestPackage>
+        </requests>
+        <requestor>
+            <id>
+                <entityID>8d6000d9</entityID>
+            </id>
+            <position>
+                <position>
+                    <lat>858222795</lat>
+                    <long>-897826541</long>
+                </position>
+            </position>
+            <name>Sed ut pers</name>
+            <transitSchedule>0</transitSchedule>
+        </requestor>
+    </srm>
+</SREM>

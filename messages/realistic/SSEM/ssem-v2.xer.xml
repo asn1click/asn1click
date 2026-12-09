@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SSEM>
+    <header>
+        <protocolVersion>2</protocolVersion>
+        <messageID>10</messageID>
+        <stationID>4001</stationID>
+    </header>
+    <ssm>
+        <timeStamp>493080</timeStamp>
+        <second>500</second>
+        <sequenceNumber>1</sequenceNumber>
+        <status>
+            <SignalStatus>
+                <sequenceNumber>1</sequenceNumber>
+                <id>
+                    <id>1234</id>
+                </id>
+                <sigStatus>
+                    <SignalStatusPackage>
+                        <requester>
+                            <id>
+                                <stationID>5001</stationID>
+                            </id>
+                            <request>1</request>
+                            <sequenceNumber>1</sequenceNumber>
+                            <role><publicTransport/></role>
+                        </requester>
+                        <inboundOn>
+                            <lane>1</lane>
+                        </inboundOn>
+                        <outboundOn>
+                            <lane>2</lane>
+                        </outboundOn>
+                        <status><granted/></status>
+                    </SignalStatusPackage>
+                </sigStatus>
+            </SignalStatus>
+        </status>
+    </ssm>
+</SSEM>

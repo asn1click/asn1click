@@ -1,0 +1,86 @@
+{
+  "its_header": {
+    "protocolVersion": 2,
+    "messageId": 14,
+    "stationId": 1001
+  },
+  "payload": {
+    "managementContainer": {
+      "referenceTime": 723895205000,
+      "referencePosition": {
+        "latitude": 525170200,
+        "longitude": 133885800,
+        "positionConfidenceEllipse": {
+          "semiMajorConfidence": 0,
+          "semiMinorConfidence": 0,
+          "semiMajorOrientation": 0
+        },
+        "altitude": {
+          "altitudeValue": 3500,
+          "altitudeConfidence": "alt-000-01"
+        }
+      }
+    },
+    "cpmContainers": [
+      {
+        "originatingVehicleContainer": {
+          "orientationAngle": {
+            "value": 900,
+            "confidence": 1
+          }
+        }
+      },
+      {
+        "perceivedObjectContainer": {
+          "numberOfPerceivedObjects": 2,
+          "perceivedObjects": [
+            {
+              "objectId": 1,
+              "measurementDeltaTime": 0,
+              "position": {
+                "xCoordinate": {
+                  "value": 2500,
+                  "confidence": 50
+                },
+                "yCoordinate": {
+                  "value": 0,
+                  "confidence": 50
+                }
+              },
+              "classification": [
+                {
+                  "objectClass": {
+                    "vehicleSubClass": 5
+                  },
+                  "confidence": 90
+                }
+              ]
+            },
+            {
+              "objectId": 2,
+              "measurementDeltaTime": 0,
+              "position": {
+                "xCoordinate": {
+                  "value": 1800,
+                  "confidence": 50
+                },
+                "yCoordinate": {
+                  "value": 350,
+                  "confidence": 50
+                }
+              },
+              "classification": [
+                {
+                  "objectClass": {
+                    "vehicleSubClass": 6
+                  },
+                  "confidence": 85
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

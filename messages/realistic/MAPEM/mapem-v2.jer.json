@@ -1,0 +1,97 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageID": 5,
+    "stationID": 4001
+  },
+  "map": {
+    "timeStamp": 493080,
+    "msgIssueRevision": 1,
+    "intersections": [
+      {
+        "id": {
+          "id": 1234
+        },
+        "revision": 1,
+        "refPoint": {
+          "lat": 525170600,
+          "long": 133888600
+        },
+        "laneWidth": 325,
+        "laneSet": [
+          {
+            "laneID": 1,
+            "ingressApproach": 1,
+            "laneAttributes": {
+              "directionalUse": "80",
+              "sharedWith": "0000",
+              "laneType": {
+                "vehicle": "00"
+              }
+            },
+            "nodeList": {
+              "nodes": [
+                {
+                  "delta": {
+                    "node-XY3": {
+                      "x": -1200,
+                      "y": -160
+                    }
+                  }
+                },
+                {
+                  "delta": {
+                    "node-XY4": {
+                      "x": -3000,
+                      "y": 0
+                    }
+                  }
+                }
+              ]
+            },
+            "connectsTo": [
+              {
+                "connectingLane": {
+                  "lane": 2,
+                  "maneuver": "8000"
+                },
+                "signalGroup": 1
+              }
+            ]
+          },
+          {
+            "laneID": 2,
+            "egressApproach": 2,
+            "laneAttributes": {
+              "directionalUse": "40",
+              "sharedWith": "0000",
+              "laneType": {
+                "vehicle": "00"
+              }
+            },
+            "nodeList": {
+              "nodes": [
+                {
+                  "delta": {
+                    "node-XY3": {
+                      "x": 1200,
+                      "y": -160
+                    }
+                  }
+                },
+                {
+                  "delta": {
+                    "node-XY4": {
+                      "x": 3000,
+                      "y": 0
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

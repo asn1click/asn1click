@@ -1,0 +1,93 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageID": 6,
+    "stationID": 2001
+  },
+  "ivi": {
+    "mandatory": {
+      "serviceProviderId": {
+        "countryCode": "2140",
+        "providerIdentifier": 1
+      },
+      "iviIdentificationNumber": 1,
+      "timeStamp": 723895205000,
+      "iviStatus": 0
+    },
+    "optional": [
+      {
+        "glc": {
+          "referencePosition": {
+            "latitude": 525166000,
+            "longitude": 133889000,
+            "positionConfidenceEllipse": {
+              "semiMajorConfidence": 0,
+              "semiMinorConfidence": 0,
+              "semiMajorOrientation": 0
+            },
+            "altitude": {
+              "altitudeValue": 3500,
+              "altitudeConfidence": "alt-000-01"
+            }
+          },
+          "parts": [
+            {
+              "zoneId": 1,
+              "zone": {
+                "segment": {
+                  "line": {
+                    "deltaPositions": [
+                      {
+                        "deltaLatitude": -9000,
+                        "deltaLongitude": 0
+                      },
+                      {
+                        "deltaLatitude": -9000,
+                        "deltaLongitude": 0
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "giv": [
+          {
+            "relevanceZoneIds": [
+              1
+            ],
+            "iviType": 0,
+            "roadSignCodes": [
+              {
+                "code": {
+                  "iso14823": {
+                    "pictogramCode": {
+                      "serviceCategoryCode": {
+                        "trafficSignPictogram": "regulatory"
+                      },
+                      "pictogramCategoryCode": {
+                        "nature": 5,
+                        "serialNumber": 57
+                      }
+                    },
+                    "attributes": [
+                      {
+                        "spe": {
+                          "speedLimitMax": 30,
+                          "unit": 0
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageID": 9,
+    "stationID": 0
+  },
+  "srm": {
+    "second": 0,
+    "requestor": {
+      "id": {
+        "entityID": "00000000"
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "header": {
+    "protocolVersion": 3,
+    "messageId": 16,
+    "stationId": 4230193428
+  },
+  "vam": {
+    "generationDeltaTime": 54218,
+    "vamParameters": {
+      "basicContainer": {
+        "stationType": 89,
+        "referencePosition": {
+          "latitude": 718412636,
+          "longitude": 998806614,
+          "positionConfidenceEllipse": {
+            "semiMajorAxisLength": 1124,
+            "semiMinorAxisLength": 3349,
+            "semiMajorAxisOrientation": 1874
+          },
+          "altitude": {
+            "altitudeValue": 280023,
+            "altitudeConfidence": "alt-000-02"
+          }
+        }
+      },
+      "vruHighFrequencyContainer": {
+        "heading": {
+          "value": 2562,
+          "confidence": 98
+        },
+        "speed": {
+          "speedValue": 3071,
+          "speedConfidence": 65
+        },
+        "longitudinalAcceleration": {
+          "longitudinalAccelerationValue": -155,
+          "longitudinalAccelerationConfidence": 45
+        },
+        "yawRate": {
+          "yawRateValue": -14175,
+          "yawRateConfidence": "unavailable"
+        },
+        "orientation": {
+          "value": 2952,
+          "confidence": 106
+        },
+        "rollAngle": {
+          "value": 1171,
+          "confidence": 31
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SSEM>
+    <header>
+        <protocolVersion>2</protocolVersion>
+        <messageID>10</messageID>
+        <stationID>1782149344</stationID>
+    </header>
+    <ssm>
+        <second>3804</second>
+        <status>
+            <SignalStatus>
+                <sequenceNumber>67</sequenceNumber>
+                <id>
+                    <region>25845</region>
+                    <id>38792</id>
+                </id>
+                <sigStatus>
+                    <SignalStatusPackage>
+                        <inboundOn>
+                            <connection>89</connection>
+                        </inboundOn>
+                        <second>10084</second>
+                        <status><maxPresence/></status>
+                    </SignalStatusPackage>
+                    <SignalStatusPackage>
+                        <inboundOn>
+                            <approach>7</approach>
+                        </inboundOn>
+                        <second>65270</second>
+                        <duration>61507</duration>
+                        <status><requested/></status>
+                    </SignalStatusPackage>
+                    <SignalStatusPackage>
+                        <inboundOn>
+                            <lane>186</lane>
+                        </inboundOn>
+                        <status><maxPresence/></status>
+                    </SignalStatusPackage>
+                </sigStatus>
+            </SignalStatus>
+        </status>
+    </ssm>
+</SSEM>

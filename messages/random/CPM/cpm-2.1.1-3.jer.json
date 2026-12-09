@@ -1,0 +1,45 @@
+{
+  "its_header": {
+    "protocolVersion": 2,
+    "messageId": 14,
+    "stationId": 1398369700
+  },
+  "payload": {
+    "managementContainer": {
+      "referenceTime": 3440952316203,
+      "referencePosition": {
+        "latitude": -12629748,
+        "longitude": -692350153,
+        "positionConfidenceEllipse": {
+          "semiMajorConfidence": 1926,
+          "semiMinorConfidence": 1753,
+          "semiMajorOrientation": 788
+        },
+        "altitude": {
+          "altitudeValue": -60444,
+          "altitudeConfidence": "alt-000-02"
+        }
+      }
+    },
+    "cpmContainers": [
+      {
+        "originatingVehicleContainer": {
+          "orientationAngle": {
+            "value": 2597,
+            "confidence": 108
+          },
+          "trailerDataSet": [
+            {
+              "refPointId": 34,
+              "hitchPointOffset": 46,
+              "hitchAngle": {
+                "value": 3278,
+                "confidence": 104
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

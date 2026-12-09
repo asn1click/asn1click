@@ -1,0 +1,6 @@
+{
+  "error": "invalid value while decoding VAM.vam.vamParameters.vruLowFrequencyContainer.exteriorLights.vruSpecific (field starts at bit 536): the encoded index selects no defined value/alternative",
+  "failurePath": "VAM.vam.vamParameters.vruLowFrequencyContainer.exteriorLights.vruSpecific",
+  "failureBit": 537,
+  "payloadBits": 536
+}

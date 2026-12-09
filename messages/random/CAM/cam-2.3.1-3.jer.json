@@ -1,0 +1,87 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageId": 2,
+    "stationId": 3565431716
+  },
+  "cam": {
+    "generationDeltaTime": 17801,
+    "camParameters": {
+      "basicContainer": {
+        "stationType": 116,
+        "referencePosition": {
+          "latitude": -223774731,
+          "longitude": -645150211,
+          "positionConfidenceEllipse": {
+            "semiMajorAxisLength": 798,
+            "semiMinorAxisLength": 2895,
+            "semiMajorAxisOrientation": 1489
+          },
+          "altitude": {
+            "altitudeValue": 247095,
+            "altitudeConfidence": "outOfRange"
+          }
+        }
+      },
+      "highFrequencyContainer": {
+        "basicVehicleContainerHighFrequency": {
+          "heading": {
+            "headingValue": 1321,
+            "headingConfidence": 36
+          },
+          "speed": {
+            "speedValue": 1439,
+            "speedConfidence": 75
+          },
+          "driveDirection": "unavailable",
+          "vehicleLength": {
+            "vehicleLengthValue": 247,
+            "vehicleLengthConfidenceIndication": "trailerPresenceIsUnknown"
+          },
+          "vehicleWidth": 1,
+          "longitudinalAcceleration": {
+            "value": 0,
+            "confidence": 101
+          },
+          "curvature": {
+            "curvatureValue": 905,
+            "curvatureConfidence": "onePerMeter-0-00002"
+          },
+          "curvatureCalculationMode": "yawRateNotUsed",
+          "yawRate": {
+            "yawRateValue": 8648,
+            "yawRateConfidence": "degSec-000-05"
+          },
+          "steeringWheelAngle": {
+            "steeringWheelAngleValue": 19,
+            "steeringWheelAngleConfidence": 122
+          },
+          "lateralAcceleration": {
+            "value": -34,
+            "confidence": 100
+          }
+        }
+      },
+      "extensionContainers": [
+        {
+          "pathPredictionContainer": {
+            "pathPredictedList": [
+              {
+                "pathPredicted": [
+                  {
+                    "deltaLatitude": 37269,
+                    "deltaLongitude": 128410,
+                    "deltaAltitude": 5020,
+                    "altitudeConfidence": "unavailable"
+                  }
+                ],
+                "usageIndication": "noIndication",
+                "confidenceLevel": 61
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageID": 5,
+    "stationID": 2164937281
+  },
+  "map": {
+    "timeStamp": 430553,
+    "msgIssueRevision": 121,
+    "layerType": "parkingAreaData",
+    "layerID": 26,
+    "intersections": [
+      {
+        "name": "Sed ut p",
+        "id": {
+          "region": 25799,
+          "id": 20444
+        },
+        "revision": 13,
+        "refPoint": {
+          "lat": -603835941,
+          "long": -1524689628,
+          "elevation": 58362
+        },
+        "laneWidth": 30154,
+        "speedLimits": [
+          {
+            "type": "vehiclesWithTrailersNightMaxSpeed",
+            "speed": 3750
+          }
+        ],
+        "laneSet": [
+          {
+            "laneID": 233,
+            "name": "Sed ut p",
+            "ingressApproach": 11,
+            "egressApproach": 6,
+            "laneAttributes": {
+              "directionalUse": "00",
+              "sharedWith": "FD00",
+              "laneType": {
+                "crosswalk": "99B8"
+              }
+            },
+            "maneuvers": "5E60",
+            "nodeList": {
+              "nodes": [
+                {
+                  "delta": {
+                    "node-XY5": {
+                      "x": 1769,
+                      "y": -2216
+                    }
+                  },
+                  "attributes": {
+                    "localNode": [
+                      "downstreamStartNode"
+                    ],
+                    "disabled": [
+                      "taperToCenterLine"
+                    ],
+                    "enabled": [
+                      "doNotBlock"
+                    ],
+                    "data": [
+                      {
+                        "pathEndPointAngle": 0
+                      }
+                    ],
+                    "dWidth": -53,
+                    "dElevation": 480
+                  }
+                },
+                {
+                  "delta": {
+                    "node-XY1": {
+                      "x": 167,
+                      "y": -503
+                    }
+                  },
+                  "attributes": {
+                    "localNode": [
+                      "curbPresentAtStepOff"
+                    ],
+                    "disabled": [
+                      "taperToRight"
+                    ],
+                    "enabled": [
+                      "midBlockCurbPresent"
+                    ],
+                    "data": [
+                      {
+                        "laneCrownPointRight": 75
+                      }
+                    ],
+                    "dWidth": 70,
+                    "dElevation": -368
+                  }
+                }
+              ]
+            },
+            "connectsTo": [
+              {
+                "connectingLane": {
+                  "lane": 251,
+                  "maneuver": "7250"
+                },
+                "remoteIntersection": {
+                  "region": 21521,
+                  "id": 58577
+                },
+                "signalGroup": 139,
+                "userClass": 230,
+                "connectionID": 223
+              }
+            ],
+            "overlays": [
+              70
+            ]
+          }
+        ]
+      }
+    ],
+    "roadSegments": [
+      {
+        "name": "Sed ut p",
+        "id": {
+          "region": 24701,
+          "id": 15575
+        },
+        "revision": 0,
+        "refPoint": {
+          "lat": 793112133,
+          "long": -257184317,
+          "elevation": 37138
+        },
+        "laneWidth": 26852,
+        "speedLimits": [
+          {
+            "type": "maxSpeedInConstructionZone",
+            "speed": 7946
+          }
+        ],
+        "roadLaneSet": [
+          {
+            "laneID": 115,
+            "name": "Sed ut p",
+            "ingressApproach": 7,
+            "egressApproach": 0,
+            "laneAttributes": {
+              "directionalUse": "80",
+              "sharedWith": "5C80",
+              "laneType": {
+                "crosswalk": "9A33"
+              }
+            },
+            "maneuvers": "20B0",
+            "nodeList": {
+              "nodes": [
+                {
+                  "delta": {
+                    "node-XY1": {
+                      "x": -170,
+                      "y": 19
+                    }
+                  },
+                  "attributes": {
+                    "localNode": [
+                      "reserved"
+                    ],
+                    "disabled": [
+                      "bikeBoxInFront"
+                    ],
+                    "enabled": [
+                      "turnOutPointOnRight"
+                    ],
+                    "data": [
+                      {
+                        "laneCrownPointRight": 80
+                      }
+                    ],
+                    "dWidth": -156,
+                    "dElevation": 181
+                  }
+                },
+                {
+                  "delta": {
+                    "node-XY6": {
+                      "x": 8209,
+                      "y": 14769
+                    }
+                  },
+                  "attributes": {
+                    "localNode": [
+                      "stopLine"
+                    ],
+                    "disabled": [
+                      "parallelParking"
+                    ],
+                    "enabled": [
+                      "taperToCenterLine"
+                    ],
+                    "data": [
+                      {
+                        "laneCrownPointRight": 106
+                      }
+                    ],
+                    "dWidth": -490,
+                    "dElevation": -368
+                  }
+                }
+              ]
+            },
+            "connectsTo": [
+              {
+                "connectingLane": {
+                  "lane": 141,
+                  "maneuver": "E6E0"
+                },
+                "remoteIntersection": {
+                  "region": 24341,
+                  "id": 4302
+                },
+                "signalGroup": 8,
+                "userClass": 84,
+                "connectionID": 16
+              }
+            ],
+            "overlays": [
+              197
+            ]
+          }
+        ]
+      }
+    ],
+    "dataParameters": {
+      "processMethod": "Sed ut p",
+      "processAgency": "Sed ut p",
+      "lastCheckedDate": "Sed ut p",
+      "geoidUsed": "Sed ut p"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SPATEM>
+    <header>
+        <protocolVersion>2</protocolVersion>
+        <messageID>4</messageID>
+        <stationID>4239821590</stationID>
+    </header>
+    <spat>
+        <timeStamp>59556</timeStamp>
+        <intersections>
+            <IntersectionState>
+                <name>Sed ut perspiciatis</name>
+                <id>
+                    <id>12224</id>
+                </id>
+                <revision>87</revision>
+                <status>1100010110100101</status>
+                <timeStamp>48400</timeStamp>
+                <states>
+                    <MovementState>
+                        <movementName>Sed ut perspiciat</movementName>
+                        <signalGroup>27</signalGroup>
+                        <state-time-speed>
+                            <MovementEvent>
+                                <eventState><caution-Conflicting-Traffic/></eventState>
+                                <timing>
+                                    <minEndTime>22815</minEndTime>
+                                </timing>
+                                <speeds>
+                                    <AdvisorySpeed>
+                                        <type><transit/></type>
+                                    </AdvisorySpeed>
+                                </speeds>
+                            </MovementEvent>
+                        </state-time-speed>
+                    </MovementState>
+                </states>
+            </IntersectionState>
+        </intersections>
+    </spat>
+</SPATEM>

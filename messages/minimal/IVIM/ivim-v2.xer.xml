@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<IVIM>
+    <header>
+        <protocolVersion>2</protocolVersion>
+        <messageID>6</messageID>
+        <stationID>0</stationID>
+    </header>
+    <ivi>
+        <mandatory>
+            <serviceProviderId>
+                <countryCode>0000000000</countryCode>
+                <providerIdentifier>0</providerIdentifier>
+            </serviceProviderId>
+            <iviIdentificationNumber>1</iviIdentificationNumber>
+            <iviStatus>0</iviStatus>
+        </mandatory>
+    </ivi>
+</IVIM>

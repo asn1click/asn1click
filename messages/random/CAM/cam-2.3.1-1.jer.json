@@ -1,0 +1,142 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageId": 2,
+    "stationId": 3572428975
+  },
+  "cam": {
+    "generationDeltaTime": 43675,
+    "camParameters": {
+      "basicContainer": {
+        "stationType": 207,
+        "referencePosition": {
+          "latitude": -261207941,
+          "longitude": 382663167,
+          "positionConfidenceEllipse": {
+            "semiMajorAxisLength": 438,
+            "semiMinorAxisLength": 3494,
+            "semiMajorAxisOrientation": 2896
+          },
+          "altitude": {
+            "altitudeValue": 207397,
+            "altitudeConfidence": "alt-000-50"
+          }
+        }
+      },
+      "highFrequencyContainer": {
+        "basicVehicleContainerHighFrequency": {
+          "heading": {
+            "headingValue": 3352,
+            "headingConfidence": 85
+          },
+          "speed": {
+            "speedValue": 13679,
+            "speedConfidence": 4
+          },
+          "driveDirection": "forward",
+          "vehicleLength": {
+            "vehicleLengthValue": 262,
+            "vehicleLengthConfidenceIndication": "trailerPresentWithUnknownLength"
+          },
+          "vehicleWidth": 43,
+          "longitudinalAcceleration": {
+            "value": 71,
+            "confidence": 52
+          },
+          "curvature": {
+            "curvatureValue": -241,
+            "curvatureConfidence": "unavailable"
+          },
+          "curvatureCalculationMode": "yawRateUsed",
+          "yawRate": {
+            "yawRateValue": 1338,
+            "yawRateConfidence": "unavailable"
+          }
+        }
+      },
+      "lowFrequencyContainer": {
+        "basicVehicleContainerLowFrequency": {
+          "vehicleRole": "rfu2",
+          "exteriorLights": "AD",
+          "pathHistory": [
+            {
+              "pathPosition": {
+                "deltaLatitude": 111504,
+                "deltaLongitude": -5002,
+                "deltaAltitude": 1046
+              }
+            }
+          ]
+        }
+      },
+      "specialVehicleContainer": {
+        "rescueContainer": {
+          "lightBarSirenInUse": "80"
+        }
+      },
+      "extensionContainers": [
+        {
+          "generalizedLanePositionsContainer": {
+            "generalizedLanePositions": [
+              {
+                "lanePositionBased": {
+                  "trafficIslandPosition": {
+                    "oneSide": {
+                      "transversalPosition": 4,
+                      "laneType": 1,
+                      "direction": 0
+                    },
+                    "otherSide": {
+                      "transversalPosition": 4,
+                      "laneType": 10,
+                      "direction": 1
+                    }
+                  }
+                },
+                "confidence": {
+                  "usedDetectionInformation": "4AAF",
+                  "usedStoredInformation": "B1"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "twoWheelerContainer": {
+            "orientation": {
+              "value": 3017,
+              "confidence": 32
+            }
+          }
+        },
+        {
+          "pathPredictionContainer": {
+            "pathPredictedList": [
+              {
+                "pathPredicted": [
+                  {
+                    "deltaLatitude": 65420,
+                    "deltaLongitude": 71625,
+                    "horizontalPositionConfidence": {
+                      "semiMajorConfidence": 3081,
+                      "semiMinorConfidence": 132,
+                      "semiMajorOrientation": 3326
+                    },
+                    "deltaAltitude": 2117,
+                    "altitudeConfidence": "alt-020-00",
+                    "pathDeltaTime": {
+                      "deltaTimeHighPrecision": 82
+                    },
+                    "symmetricAreaOffset": 405
+                  }
+                ],
+                "usageIndication": "specialUse",
+                "confidenceLevel": 93
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

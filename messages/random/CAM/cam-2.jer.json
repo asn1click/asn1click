@@ -1,0 +1,68 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageID": 2,
+    "stationID": 1006634995
+  },
+  "cam": {
+    "generationDeltaTime": 15118,
+    "camParameters": {
+      "basicContainer": {
+        "stationType": 148,
+        "referencePosition": {
+          "latitude": 748018075,
+          "longitude": 557486302,
+          "positionConfidenceEllipse": {
+            "semiMajorConfidence": 2358,
+            "semiMinorConfidence": 3862,
+            "semiMajorOrientation": 74
+          },
+          "altitude": {
+            "altitudeValue": 372690,
+            "altitudeConfidence": "alt-000-02"
+          }
+        }
+      },
+      "highFrequencyContainer": {
+        "basicVehicleContainerHighFrequency": {
+          "heading": {
+            "headingValue": 2984,
+            "headingConfidence": 90
+          },
+          "speed": {
+            "speedValue": 8303,
+            "speedConfidence": 78
+          },
+          "driveDirection": "forward",
+          "vehicleLength": {
+            "vehicleLengthValue": 485,
+            "vehicleLengthConfidenceIndication": "trailerPresentWithKnownLength"
+          },
+          "vehicleWidth": 38,
+          "longitudinalAcceleration": {
+            "longitudinalAccelerationValue": -85,
+            "longitudinalAccelerationConfidence": 30
+          },
+          "curvature": {
+            "curvatureValue": -747,
+            "curvatureConfidence": "onePerMeter-0-0005"
+          },
+          "curvatureCalculationMode": "yawRateNotUsed",
+          "yawRate": {
+            "yawRateValue": 3334,
+            "yawRateConfidence": "unavailable"
+          },
+          "cenDsrcTollingZone": {
+            "protectedZoneLatitude": -894938084,
+            "protectedZoneLongitude": -73957390
+          }
+        }
+      },
+      "specialVehicleContainer": {
+        "emergencyContainer": {
+          "lightBarSirenInUse": "00"
+        }
+      }
+    }
+  }
+}

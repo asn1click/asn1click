@@ -1,0 +1,83 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageId": 1,
+    "stationId": 634174483
+  },
+  "denm": {
+    "management": {
+      "actionId": {
+        "originatingStationId": 1875303795,
+        "sequenceNumber": 4245
+      },
+      "detectionTime": 2781361223628,
+      "referenceTime": 2264857388597,
+      "eventPosition": {
+        "latitude": -562403422,
+        "longitude": 621602872,
+        "positionConfidenceEllipse": {
+          "semiMajorConfidence": 3830,
+          "semiMinorConfidence": 717,
+          "semiMajorOrientation": 676
+        },
+        "altitude": {
+          "altitudeValue": 142846,
+          "altitudeConfidence": "alt-000-20"
+        }
+      },
+      "validityDuration": 31343,
+      "stationType": 36
+    },
+    "location": {
+      "detectionZonesToEventPosition": [
+        [],
+        [
+          {
+            "pathPosition": {
+              "deltaLatitude": -37385,
+              "deltaLongitude": -14108,
+              "deltaAltitude": 8670
+            }
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 72374,
+              "deltaLongitude": -12167,
+              "deltaAltitude": 2715
+            }
+          }
+        ],
+        []
+      ],
+      "roadType": "urban-WithStructuralSeparationToOppositeLanes",
+      "linkedMapems": [
+        {
+          "intersection": {
+            "id": 30004
+          }
+        }
+      ],
+      "predictedPaths": [
+        {
+          "pathPredicted": [
+            {
+              "deltaLatitude": 84606,
+              "deltaLongitude": 39181,
+              "deltaAltitude": 1538,
+              "altitudeConfidence": "alt-200-00"
+            },
+            {
+              "deltaLatitude": -49973,
+              "deltaLongitude": -109082,
+              "deltaAltitude": -1102,
+              "altitudeConfidence": "alt-000-50"
+            }
+          ],
+          "usageIndication": "railroad",
+          "confidenceLevel": 2
+        }
+      ]
+    },
+    "alacarte": {}
+  }
+}

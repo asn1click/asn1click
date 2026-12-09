@@ -1,0 +1,64 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageId": 1,
+    "stationId": 3349413226
+  },
+  "denm": {
+    "management": {
+      "actionId": {
+        "originatingStationId": 1392109677,
+        "sequenceNumber": 51796
+      },
+      "detectionTime": 883387793645,
+      "referenceTime": 2885606250614,
+      "eventPosition": {
+        "latitude": -773601102,
+        "longitude": -854522390,
+        "positionConfidenceEllipse": {
+          "semiMajorConfidence": 1300,
+          "semiMinorConfidence": 3908,
+          "semiMajorOrientation": 2129
+        },
+        "altitude": {
+          "altitudeValue": 340978,
+          "altitudeConfidence": "alt-002-00"
+        }
+      },
+      "trafficDirection": "sameAsReferenceDirection-upstreamOfReferencePosition",
+      "validityDuration": 64880,
+      "stationType": 67
+    },
+    "situation": {
+      "informationQuality": 4,
+      "eventType": {
+        "ccAndScc": {
+          "reserved126": 250
+        }
+      },
+      "eventZone": [
+        {
+          "eventPosition": {
+            "deltaLatitude": 98568,
+            "deltaLongitude": -4035,
+            "deltaAltitude": 6444
+          },
+          "informationQuality": 0
+        }
+      ],
+      "linkedDenms": [
+        {
+          "originatingStationId": 2658396612,
+          "sequenceNumber": 4906
+        },
+        {
+          "originatingStationId": 3489930058,
+          "sequenceNumber": 42770
+        }
+      ]
+    },
+    "alacarte": {
+      "positioningSolution": "dGNSSplusDR"
+    }
+  }
+}

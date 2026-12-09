@@ -1,0 +1,62 @@
+{
+  "its_header": {
+    "protocolVersion": 2,
+    "messageId": 14,
+    "stationId": 1113297158
+  },
+  "payload": {
+    "managementContainer": {
+      "referenceTime": 3938868012069,
+      "referencePosition": {
+        "latitude": -71360576,
+        "longitude": 1698582681,
+        "positionConfidenceEllipse": {
+          "semiMajorConfidence": 220,
+          "semiMinorConfidence": 1801,
+          "semiMajorOrientation": 2253
+        },
+        "altitude": {
+          "altitudeValue": 546578,
+          "altitudeConfidence": "alt-000-10"
+        }
+      },
+      "messageRateRange": {
+        "messageRateMin": {
+          "mantissa": 13,
+          "exponent": -2
+        },
+        "messageRateMax": {
+          "mantissa": 15,
+          "exponent": -2
+        }
+      }
+    },
+    "cpmContainers": [
+      {
+        "perceptionRegionContainer": [
+          {
+            "measurementDeltaTime": 439,
+            "perceptionRegionConfidence": 8,
+            "perceptionRegionShape": {
+              "elliptical": {
+                "shapeReferencePoint": {
+                  "xCoordinate": 1257,
+                  "yCoordinate": -23997
+                },
+                "semiMajorAxisLength": 1369,
+                "semiMinorAxisLength": 2480,
+                "height": 95
+              }
+            },
+            "shadowingApplies": false,
+            "sensorIdList": [
+              178
+            ],
+            "numberOfPerceivedObjects": 200,
+            "perceivedObjectIds": []
+          }
+        ]
+      }
+    ]
+  }
+}

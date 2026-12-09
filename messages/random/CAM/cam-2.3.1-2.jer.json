@@ -1,0 +1,64 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageId": 2,
+    "stationId": 63013728
+  },
+  "cam": {
+    "generationDeltaTime": 1199,
+    "camParameters": {
+      "basicContainer": {
+        "stationType": 250,
+        "referencePosition": {
+          "latitude": -99637173,
+          "longitude": -1130641409,
+          "positionConfidenceEllipse": {
+            "semiMajorAxisLength": 1492,
+            "semiMinorAxisLength": 651,
+            "semiMajorAxisOrientation": 649
+          },
+          "altitude": {
+            "altitudeValue": 742792,
+            "altitudeConfidence": "unavailable"
+          }
+        }
+      },
+      "highFrequencyContainer": {
+        "rsuContainerHighFrequency": {
+          "protectedCommunicationZonesRSU": [
+            {
+              "protectedZoneType": "temporaryCenDsrcTolling",
+              "expiryTime": 633737914610,
+              "protectedZoneLatitude": -329911701,
+              "protectedZoneLongitude": -1650100350,
+              "protectedZoneRadius": 141,
+              "protectedZoneId": 13875951
+            },
+            {
+              "protectedZoneType": "permanentCenDsrcTolling",
+              "protectedZoneLatitude": 48263833,
+              "protectedZoneLongitude": -1569924097
+            }
+          ]
+        }
+      },
+      "lowFrequencyContainer": {
+        "basicVehicleContainerLowFrequency": {
+          "vehicleRole": "specialTransport",
+          "exteriorLights": "38",
+          "pathHistory": []
+        }
+      },
+      "specialVehicleContainer": {
+        "safetyCarContainer": {
+          "lightBarSirenInUse": "00"
+        }
+      },
+      "extensionContainers": [
+        {
+          "twoWheelerContainer": {}
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MAPEM>
+    <header>
+        <protocolVersion>2</protocolVersion>
+        <messageID>5</messageID>
+        <stationID>0</stationID>
+    </header>
+    <map>
+        <msgIssueRevision>0</msgIssueRevision>
+    </map>
+</MAPEM>

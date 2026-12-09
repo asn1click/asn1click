@@ -1,0 +1,118 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageID": 5,
+    "stationID": 2095791849
+  },
+  "map": {
+    "msgIssueRevision": 65,
+    "intersections": [
+      {
+        "id": {
+          "id": 11922
+        },
+        "revision": 53,
+        "refPoint": {
+          "lat": 608251939,
+          "long": -328666172
+        },
+        "speedLimits": [
+          {
+            "type": "maxSpeedInConstructionZone",
+            "speed": 2335
+          }
+        ],
+        "laneSet": [
+          {
+            "laneID": 121,
+            "egressApproach": 8,
+            "laneAttributes": {
+              "directionalUse": "C0",
+              "sharedWith": "1600",
+              "laneType": {
+                "parking": "8939"
+              }
+            },
+            "nodeList": {
+              "nodes": [
+                {
+                  "delta": {
+                    "node-XY4": {
+                      "x": -575,
+                      "y": 290
+                    }
+                  },
+                  "attributes": {
+                    "localNode": [
+                      "hydrantPresent"
+                    ],
+                    "dElevation": -286
+                  }
+                },
+                {
+                  "delta": {
+                    "node-XY3": {
+                      "x": 152,
+                      "y": 355
+                    }
+                  },
+                  "attributes": {
+                    "localNode": [
+                      "reserved"
+                    ],
+                    "dWidth": -317
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "laneID": 253,
+            "name": "Sed ut perspiciatis",
+            "laneAttributes": {
+              "directionalUse": "00",
+              "sharedWith": "8FC0",
+              "laneType": {
+                "bikeLane": "4F0F"
+              }
+            },
+            "nodeList": {
+              "computed": {
+                "referenceLaneId": 168,
+                "offsetXaxis": {
+                  "small": 1993
+                },
+                "offsetYaxis": {
+                  "small": 764
+                }
+              }
+            }
+          },
+          {
+            "laneID": 206,
+            "egressApproach": 7,
+            "laneAttributes": {
+              "directionalUse": "C0",
+              "sharedWith": "5E00",
+              "laneType": {
+                "striping": "97F0"
+              }
+            },
+            "nodeList": {
+              "computed": {
+                "referenceLaneId": 138,
+                "offsetXaxis": {
+                  "large": -2846
+                },
+                "offsetYaxis": {
+                  "small": -138
+                },
+                "scaleXaxis": 236
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

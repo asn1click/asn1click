@@ -1,0 +1,29 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageID": 9,
+    "stationID": 3249926515
+  },
+  "srm": {
+    "timeStamp": 305245,
+    "second": 8308,
+    "requestor": {
+      "id": {
+        "stationID": 2781729916
+      },
+      "position": {
+        "position": {
+          "lat": -531405938,
+          "long": -366674501,
+          "elevation": 32725
+        },
+        "speed": {
+          "transmisson": "reserved1",
+          "speed": 2941
+        }
+      },
+      "name": "Sed ut perspiciatis und",
+      "routeName": "Se"
+    }
+  }
+}

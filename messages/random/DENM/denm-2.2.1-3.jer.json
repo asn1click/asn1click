@@ -1,0 +1,66 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageId": 1,
+    "stationId": 1935903199
+  },
+  "denm": {
+    "management": {
+      "actionId": {
+        "originatingStationId": 1688291072,
+        "sequenceNumber": 63710
+      },
+      "detectionTime": 2241764956675,
+      "referenceTime": 541276883558,
+      "eventPosition": {
+        "latitude": -280540008,
+        "longitude": -1463954533,
+        "positionConfidenceEllipse": {
+          "semiMajorConfidence": 1344,
+          "semiMinorConfidence": 1646,
+          "semiMajorOrientation": 2889
+        },
+        "altitude": {
+          "altitudeValue": 445242,
+          "altitudeConfidence": "unavailable"
+        }
+      },
+      "trafficDirection": "allTrafficDirections",
+      "validityDuration": 3219,
+      "stationType": 189
+    },
+    "location": {
+      "detectionZonesToEventPosition": [
+        []
+      ],
+      "roadType": "urban-NoStructuralSeparationToOppositeLanes",
+      "lanePositions": [
+        {
+          "lanePositionBased": {
+            "detailedlanePosition": {
+              "transversalPosition": 10,
+              "laneType": 6,
+              "direction": 2
+            }
+          },
+          "confidence": {
+            "usedDetectionInformation": "22F0",
+            "usedStoredInformation": {
+              "value": "40",
+              "length": 2
+            }
+          }
+        }
+      ],
+      "linkedIvims": [
+        {
+          "serviceProviderId": {
+            "countryCode": "D340",
+            "providerIdentifier": 2018
+          },
+          "iviIdentificationNumber": 10080
+        }
+      ]
+    }
+  }
+}

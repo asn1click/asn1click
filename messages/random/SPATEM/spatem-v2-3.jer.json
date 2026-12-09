@@ -1,0 +1,40 @@
+{
+  "header": {
+    "protocolVersion": 2,
+    "messageID": 4,
+    "stationID": 4239821590
+  },
+  "spat": {
+    "timeStamp": 59556,
+    "intersections": [
+      {
+        "name": "Sed ut perspiciatis",
+        "id": {
+          "id": 12224
+        },
+        "revision": 87,
+        "status": "C5A5",
+        "timeStamp": 48400,
+        "states": [
+          {
+            "movementName": "Sed ut perspiciat",
+            "signalGroup": 27,
+            "state-time-speed": [
+              {
+                "eventState": "caution-Conflicting-Traffic",
+                "timing": {
+                  "minEndTime": 22815
+                },
+                "speeds": [
+                  {
+                    "type": "transit"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

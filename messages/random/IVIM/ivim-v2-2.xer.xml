@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<IVIM>
+    <header>
+        <protocolVersion>2</protocolVersion>
+        <messageID>6</messageID>
+        <stationID>4070399285</stationID>
+    </header>
+    <ivi>
+        <mandatory>
+            <serviceProviderId>
+                <countryCode>1011001010</countryCode>
+                <providerIdentifier>14626</providerIdentifier>
+            </serviceProviderId>
+            <iviIdentificationNumber>11857</iviIdentificationNumber>
+            <timeStamp>125059904944</timeStamp>
+            <iviStatus>3</iviStatus>
+            <connectedDenms>
+                <ActionID>
+                    <originatingStationID>3100666789</originatingStationID>
+                    <sequenceNumber>25306</sequenceNumber>
+                </ActionID>
+            </connectedDenms>
+        </mandatory>
+    </ivi>
+</IVIM>
