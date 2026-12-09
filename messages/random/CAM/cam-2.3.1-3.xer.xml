@@ -3,83 +3,43 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageId>2</messageId>
-        <stationId>3565431716</stationId>
+        <stationId>512962005</stationId>
     </header>
     <cam>
-        <generationDeltaTime>17801</generationDeltaTime>
+        <generationDeltaTime>57943</generationDeltaTime>
         <camParameters>
             <basicContainer>
-                <stationType>116</stationType>
+                <stationType>229</stationType>
                 <referencePosition>
-                    <latitude>-223774731</latitude>
-                    <longitude>-645150211</longitude>
+                    <latitude>-737518472</latitude>
+                    <longitude>-331190267</longitude>
                     <positionConfidenceEllipse>
-                        <semiMajorAxisLength>798</semiMajorAxisLength>
-                        <semiMinorAxisLength>2895</semiMinorAxisLength>
-                        <semiMajorAxisOrientation>1489</semiMajorAxisOrientation>
+                        <semiMajorAxisLength>2119</semiMajorAxisLength>
+                        <semiMinorAxisLength>1406</semiMinorAxisLength>
+                        <semiMajorAxisOrientation>2844</semiMajorAxisOrientation>
                     </positionConfidenceEllipse>
                     <altitude>
-                        <altitudeValue>247095</altitudeValue>
-                        <altitudeConfidence><outOfRange/></altitudeConfidence>
+                        <altitudeValue>53163</altitudeValue>
+                        <altitudeConfidence><alt-001-00/></altitudeConfidence>
                     </altitude>
                 </referencePosition>
             </basicContainer>
             <highFrequencyContainer>
-                <basicVehicleContainerHighFrequency>
-                    <heading>
-                        <headingValue>1321</headingValue>
-                        <headingConfidence>36</headingConfidence>
-                    </heading>
-                    <speed>
-                        <speedValue>1439</speedValue>
-                        <speedConfidence>75</speedConfidence>
-                    </speed>
-                    <driveDirection><unavailable/></driveDirection>
-                    <vehicleLength>
-                        <vehicleLengthValue>247</vehicleLengthValue>
-                        <vehicleLengthConfidenceIndication><trailerPresenceIsUnknown/></vehicleLengthConfidenceIndication>
-                    </vehicleLength>
-                    <vehicleWidth>1</vehicleWidth>
-                    <longitudinalAcceleration>
-                        <value>0</value>
-                        <confidence>101</confidence>
-                    </longitudinalAcceleration>
-                    <curvature>
-                        <curvatureValue>905</curvatureValue>
-                        <curvatureConfidence><onePerMeter-0-00002/></curvatureConfidence>
-                    </curvature>
-                    <curvatureCalculationMode><yawRateNotUsed/></curvatureCalculationMode>
-                    <yawRate>
-                        <yawRateValue>8648</yawRateValue>
-                        <yawRateConfidence><degSec-000-05/></yawRateConfidence>
-                    </yawRate>
-                    <steeringWheelAngle>
-                        <steeringWheelAngleValue>19</steeringWheelAngleValue>
-                        <steeringWheelAngleConfidence>122</steeringWheelAngleConfidence>
-                    </steeringWheelAngle>
-                    <lateralAcceleration>
-                        <value>-34</value>
-                        <confidence>100</confidence>
-                    </lateralAcceleration>
-                </basicVehicleContainerHighFrequency>
+                <rsuContainerHighFrequency>
+                    <protectedCommunicationZonesRSU>
+                        <ProtectedCommunicationZone>
+                            <protectedZoneType><temporaryCenDsrcTolling/></protectedZoneType>
+                            <expiryTime>2980035098707</expiryTime>
+                            <protectedZoneLatitude>532793266</protectedZoneLatitude>
+                            <protectedZoneLongitude>-292132169</protectedZoneLongitude>
+                        </ProtectedCommunicationZone>
+                    </protectedCommunicationZonesRSU>
+                </rsuContainerHighFrequency>
             </highFrequencyContainer>
             <extensionContainers>
-                <pathPredictionContainer>
-                    <pathPredictedList>
-                        <PathPredicted2>
-                            <pathPredicted>
-                                <PathPointPredicted>
-                                    <deltaLatitude>37269</deltaLatitude>
-                                    <deltaLongitude>128410</deltaLongitude>
-                                    <deltaAltitude>5020</deltaAltitude>
-                                    <altitudeConfidence><unavailable/></altitudeConfidence>
-                                </PathPointPredicted>
-                            </pathPredicted>
-                            <usageIndication><noIndication/></usageIndication>
-                            <confidenceLevel>61</confidenceLevel>
-                        </PathPredicted2>
-                    </pathPredictedList>
-                </pathPredictionContainer>
+                <veryLowFrequencyContainer>
+                    <wiperStatus>3</wiperStatus>
+                </veryLowFrequencyContainer>
             </extensionContainers>
         </camParameters>
     </cam>

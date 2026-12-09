@@ -2,65 +2,33 @@
   "header": {
     "protocolVersion": 2,
     "messageID": 2,
-    "stationID": 1006634995
+    "stationID": 341157400
   },
   "cam": {
-    "generationDeltaTime": 15118,
+    "generationDeltaTime": 40681,
     "camParameters": {
       "basicContainer": {
-        "stationType": 148,
+        "stationType": 186,
         "referencePosition": {
-          "latitude": 748018075,
-          "longitude": 557486302,
+          "latitude": 710056655,
+          "longitude": -1277391659,
           "positionConfidenceEllipse": {
-            "semiMajorConfidence": 2358,
-            "semiMinorConfidence": 3862,
-            "semiMajorOrientation": 74
+            "semiMajorConfidence": 25,
+            "semiMinorConfidence": 1953,
+            "semiMajorOrientation": 1626
           },
           "altitude": {
-            "altitudeValue": 372690,
-            "altitudeConfidence": "alt-000-02"
+            "altitudeValue": 638117,
+            "altitudeConfidence": "alt-050-00"
           }
         }
       },
       "highFrequencyContainer": {
-        "basicVehicleContainerHighFrequency": {
-          "heading": {
-            "headingValue": 2984,
-            "headingConfidence": 90
-          },
-          "speed": {
-            "speedValue": 8303,
-            "speedConfidence": 78
-          },
-          "driveDirection": "forward",
-          "vehicleLength": {
-            "vehicleLengthValue": 485,
-            "vehicleLengthConfidenceIndication": "trailerPresentWithKnownLength"
-          },
-          "vehicleWidth": 38,
-          "longitudinalAcceleration": {
-            "longitudinalAccelerationValue": -85,
-            "longitudinalAccelerationConfidence": 30
-          },
-          "curvature": {
-            "curvatureValue": -747,
-            "curvatureConfidence": "onePerMeter-0-0005"
-          },
-          "curvatureCalculationMode": "yawRateNotUsed",
-          "yawRate": {
-            "yawRateValue": 3334,
-            "yawRateConfidence": "unavailable"
-          },
-          "cenDsrcTollingZone": {
-            "protectedZoneLatitude": -894938084,
-            "protectedZoneLongitude": -73957390
-          }
-        }
+        "rsuContainerHighFrequency": {}
       },
       "specialVehicleContainer": {
-        "emergencyContainer": {
-          "lightBarSirenInUse": "00"
+        "safetyCarContainer": {
+          "lightBarSirenInUse": "C0"
         }
       }
     }

@@ -2,32 +2,39 @@
   "header": {
     "protocolVersion": 2,
     "messageId": 1,
-    "stationId": 2562523144
+    "stationId": 2369472739
   },
   "denm": {
     "management": {
       "actionId": {
-        "originatingStationId": 3443459796,
-        "sequenceNumber": 64989
+        "originatingStationId": 995605057,
+        "sequenceNumber": 63093
       },
-      "detectionTime": 1194127329174,
-      "referenceTime": 2655148904175,
+      "detectionTime": 3287144097231,
+      "referenceTime": 3360679074124,
       "eventPosition": {
-        "latitude": 183234211,
-        "longitude": 1418332868,
+        "latitude": -67264354,
+        "longitude": 1776361663,
         "positionConfidenceEllipse": {
-          "semiMajorConfidence": 1831,
-          "semiMinorConfidence": 3903,
-          "semiMajorOrientation": 3275
+          "semiMajorConfidence": 3749,
+          "semiMinorConfidence": 1759,
+          "semiMajorOrientation": 141
         },
         "altitude": {
-          "altitudeValue": 582792,
-          "altitudeConfidence": "alt-000-10"
+          "altitudeValue": 150522,
+          "altitudeConfidence": "alt-005-00"
         }
       },
-      "trafficDirection": "upstreamTraffic",
-      "validityDuration": 83325,
-      "stationType": 179
+      "validityDuration": 3977,
+      "stationType": 74
+    },
+    "situation": {
+      "informationQuality": 1,
+      "eventType": {
+        "ccAndScc": {
+          "hazardousLocation-DangerousCurve96": 95
+        }
+      }
     }
   }
 }

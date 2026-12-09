@@ -3,20 +3,20 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageID>9</messageID>
-        <stationID>3672495873</stationID>
+        <stationID>575120948</stationID>
     </header>
     <srm>
-        <second>58191</second>
+        <second>56956</second>
         <requestor>
             <id>
-                <entityID>ac44b829</entityID>
+                <stationID>2635780014</stationID>
             </id>
             <type>
-                <role><specialTransport/></role>
-                <subrole><requestSubRoleReserved/></subrole>
-                <request><requestImportanceLevel13/></request>
+                <role><basicVehicle/></role>
+                <hpmsType><none/></hpmsType>
             </type>
-            <name>Sed ut perspiciatis u</name>
+            <transitStatus>00001010</transitStatus>
+            <transitOccupancy><occupancyNearlyFull/></transitOccupancy>
         </requestor>
     </srm>
 </SREM>

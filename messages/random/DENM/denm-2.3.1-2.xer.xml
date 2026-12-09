@@ -3,33 +3,80 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageId>1</messageId>
-        <stationId>2600600351</stationId>
+        <stationId>1016773052</stationId>
     </header>
     <denm>
         <management>
             <actionId>
-                <originatingStationId>3467234331</originatingStationId>
-                <sequenceNumber>57593</sequenceNumber>
+                <originatingStationId>3628352162</originatingStationId>
+                <sequenceNumber>7813</sequenceNumber>
             </actionId>
-            <detectionTime>2935017978111</detectionTime>
-            <referenceTime>847615031676</referenceTime>
-            <termination><isNegation/></termination>
+            <detectionTime>765164211264</detectionTime>
+            <referenceTime>106904148129</referenceTime>
             <eventPosition>
-                <latitude>163203759</latitude>
-                <longitude>1550569576</longitude>
+                <latitude>95441879</latitude>
+                <longitude>-1401092518</longitude>
                 <positionConfidenceEllipse>
-                    <semiMajorConfidence>3759</semiMajorConfidence>
-                    <semiMinorConfidence>3110</semiMinorConfidence>
-                    <semiMajorOrientation>3541</semiMajorOrientation>
+                    <semiMajorConfidence>1629</semiMajorConfidence>
+                    <semiMinorConfidence>289</semiMinorConfidence>
+                    <semiMajorOrientation>2940</semiMajorOrientation>
                 </positionConfidenceEllipse>
                 <altitude>
-                    <altitudeValue>-10177</altitudeValue>
-                    <altitudeConfidence><outOfRange/></altitudeConfidence>
+                    <altitudeValue>-19926</altitudeValue>
+                    <altitudeConfidence><alt-050-00/></altitudeConfidence>
                 </altitude>
             </eventPosition>
-            <awarenessDistance><over10km/></awarenessDistance>
-            <validityDuration>85165</validityDuration>
-            <stationType>54</stationType>
+            <validityDuration>29299</validityDuration>
+            <transmissionInterval>8019</transmissionInterval>
+            <stationType>237</stationType>
         </management>
+        <alacarte>
+            <roadConfiguration>
+                <roadConfigurationConfidence>
+                    <usedDetectionInformation>0111110000111100</usedDetectionInformation>
+                    <usedStoredInformation>10111101</usedStoredInformation>
+                </roadConfigurationConfidence>
+                <roadConfigurationSectionList>
+                    <RoadConfigurationSection>
+                        <roadSectionDefinition>
+                            <startingPointSection>
+                                <latitude>206694713</latitude>
+                                <longitude>-647063209</longitude>
+                                <altitude>733274</altitude>
+                            </startingPointSection>
+                            <lengthOfSection>11896</lengthOfSection>
+                            <connectedPaths>
+                                <PathId>4</PathId>
+                            </connectedPaths>
+                            <includedPaths>
+                                <PathId>11</PathId>
+                            </includedPaths>
+                            <isEventZoneIncluded><true/></isEventZoneIncluded>
+                            <isEventZoneConnected><false/></isEventZoneConnected>
+                        </roadSectionDefinition>
+                        <laneConfiguration>
+                            <BasicLaneInformation>
+                                <laneNumber>1</laneNumber>
+                                <direction>0</direction>
+                                <laneWidth>415</laneWidth>
+                            </BasicLaneInformation>
+                            <BasicLaneInformation>
+                                <laneNumber>1</laneNumber>
+                                <direction>2</direction>
+                            </BasicLaneInformation>
+                            <BasicLaneInformation>
+                                <laneNumber>8</laneNumber>
+                                <direction>1</direction>
+                                <laneWidth>46</laneWidth>
+                            </BasicLaneInformation>
+                        </laneConfiguration>
+                        <mapemConfiguration>
+                            <MapemElementReference>
+                            </MapemElementReference>
+                        </mapemConfiguration>
+                    </RoadConfigurationSection>
+                </roadConfigurationSectionList>
+            </roadConfiguration>
+        </alacarte>
     </denm>
 </DENM>

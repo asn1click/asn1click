@@ -2,132 +2,43 @@
   "header": {
     "protocolVersion": 2,
     "messageID": 4,
-    "stationID": 3409504612
+    "stationID": 3200318023
   },
   "spat": {
-    "timeStamp": 436798,
+    "timeStamp": 183328,
+    "name": "Sed ut perspiciat",
     "intersections": [
       {
-        "name": "Sed ut perspiciati",
         "id": {
-          "id": 45665
+          "region": 62819,
+          "id": 60524
         },
-        "revision": 120,
-        "status": "0546",
-        "enabledLanes": [
-          133,
-          48
-        ],
+        "revision": 126,
+        "status": "4EE5",
         "states": [
           {
-            "signalGroup": 253,
+            "signalGroup": 116,
             "state-time-speed": [
               {
-                "eventState": "permissive-Movement-Allowed"
-              }
-            ]
-          },
-          {
-            "movementName": "Sed ut perspicia",
-            "signalGroup": 33,
-            "state-time-speed": [
-              {
-                "eventState": "caution-Conflicting-Traffic"
-              }
-            ]
-          },
-          {
-            "signalGroup": 248,
-            "state-time-speed": [
-              {
-                "eventState": "permissive-Movement-Allowed",
-                "timing": {
-                  "startTime": 15445,
-                  "minEndTime": 28152,
-                  "maxEndTime": 26201
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": {
-          "id": 34409
-        },
-        "revision": 64,
-        "status": "C08E",
-        "enabledLanes": [
-          164,
-          129
-        ],
-        "states": [
-          {
-            "signalGroup": 99,
-            "state-time-speed": [
-              {
-                "eventState": "caution-Conflicting-Traffic",
-                "timing": {
-                  "minEndTime": 20305,
-                  "likelyTime": 121
-                }
-              }
-            ]
-          },
-          {
-            "movementName": "Se",
-            "signalGroup": 9,
-            "state-time-speed": [
-              {
-                "eventState": "caution-Conflicting-Traffic"
-              }
-            ]
-          },
-          {
-            "signalGroup": 208,
-            "state-time-speed": [
-              {
-                "eventState": "stop-And-Remain",
+                "eventState": "dark",
                 "speeds": [
                   {
-                    "type": "ecoDrive",
-                    "speed": 470,
-                    "distance": 8775
+                    "type": "greenwave"
+                  },
+                  {
+                    "type": "greenwave",
+                    "distance": 4112
+                  },
+                  {
+                    "type": "greenwave",
+                    "class": 213
                   }
                 ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": {
-          "id": 52107
-        },
-        "revision": 78,
-        "status": "126B",
-        "states": [
-          {
-            "signalGroup": 221,
-            "state-time-speed": [
+              },
               {
-                "eventState": "stop-And-Remain"
+                "eventState": "protected-Movement-Allowed"
               }
             ]
-          },
-          {
-            "movementName": "Sed ut perspiciati",
-            "signalGroup": 87,
-            "state-time-speed": [
-              {
-                "eventState": "stop-And-Remain"
-              }
-            ]
-          }
-        ],
-        "maneuverAssistList": [
-          {
-            "connectionID": 41
           }
         ]
       }

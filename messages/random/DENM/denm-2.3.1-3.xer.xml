@@ -3,81 +3,58 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageId>1</messageId>
-        <stationId>634174483</stationId>
+        <stationId>3910830640</stationId>
     </header>
     <denm>
         <management>
             <actionId>
-                <originatingStationId>1875303795</originatingStationId>
-                <sequenceNumber>4245</sequenceNumber>
+                <originatingStationId>25191901</originatingStationId>
+                <sequenceNumber>22489</sequenceNumber>
             </actionId>
-            <detectionTime>2781361223628</detectionTime>
-            <referenceTime>2264857388597</referenceTime>
+            <detectionTime>3961968185083</detectionTime>
+            <referenceTime>856255999927</referenceTime>
+            <termination><isNegation/></termination>
             <eventPosition>
-                <latitude>-562403422</latitude>
-                <longitude>621602872</longitude>
+                <latitude>593087650</latitude>
+                <longitude>-1415152710</longitude>
                 <positionConfidenceEllipse>
-                    <semiMajorConfidence>3830</semiMajorConfidence>
-                    <semiMinorConfidence>717</semiMinorConfidence>
-                    <semiMajorOrientation>676</semiMajorOrientation>
+                    <semiMajorConfidence>3595</semiMajorConfidence>
+                    <semiMinorConfidence>932</semiMinorConfidence>
+                    <semiMajorOrientation>2474</semiMajorOrientation>
                 </positionConfidenceEllipse>
                 <altitude>
-                    <altitudeValue>142846</altitudeValue>
-                    <altitudeConfidence><alt-000-20/></altitudeConfidence>
+                    <altitudeValue>494734</altitudeValue>
+                    <altitudeConfidence><alt-050-00/></altitudeConfidence>
                 </altitude>
             </eventPosition>
-            <validityDuration>31343</validityDuration>
-            <stationType>36</stationType>
+            <awarenessDistance><lessThan10km/></awarenessDistance>
+            <validityDuration>84239</validityDuration>
+            <stationType>30</stationType>
         </management>
         <location>
+            <eventPositionHeading>
+                <value>584</value>
+                <confidence>10</confidence>
+            </eventPositionHeading>
             <detectionZonesToEventPosition>
                 <Path></Path>
-                <Path>
-                    <PathPoint>
-                        <pathPosition>
-                            <deltaLatitude>-37385</deltaLatitude>
-                            <deltaLongitude>-14108</deltaLongitude>
-                            <deltaAltitude>8670</deltaAltitude>
-                        </pathPosition>
-                    </PathPoint>
-                    <PathPoint>
-                        <pathPosition>
-                            <deltaLatitude>72374</deltaLatitude>
-                            <deltaLongitude>-12167</deltaLongitude>
-                            <deltaAltitude>2715</deltaAltitude>
-                        </pathPosition>
-                    </PathPoint>
-                </Path>
-                <Path></Path>
             </detectionZonesToEventPosition>
-            <roadType><urban-WithStructuralSeparationToOppositeLanes/></roadType>
+            <lanePositions>
+                <GeneralizedLanePosition>
+                    <lanePositionBased>
+                        <simpleLaneType>11</simpleLaneType>
+                    </lanePositionBased>
+                    <confidence>
+                        <usedDetectionInformation>0000011101101101</usedDetectionInformation>
+                        <usedStoredInformation>00000101</usedStoredInformation>
+                    </confidence>
+                </GeneralizedLanePosition>
+            </lanePositions>
             <linkedMapems>
                 <intersection>
-                    <id>30004</id>
+                    <id>52371</id>
                 </intersection>
             </linkedMapems>
-            <predictedPaths>
-                <PathPredicted2>
-                    <pathPredicted>
-                        <PathPointPredicted>
-                            <deltaLatitude>84606</deltaLatitude>
-                            <deltaLongitude>39181</deltaLongitude>
-                            <deltaAltitude>1538</deltaAltitude>
-                            <altitudeConfidence><alt-200-00/></altitudeConfidence>
-                        </PathPointPredicted>
-                        <PathPointPredicted>
-                            <deltaLatitude>-49973</deltaLatitude>
-                            <deltaLongitude>-109082</deltaLongitude>
-                            <deltaAltitude>-1102</deltaAltitude>
-                            <altitudeConfidence><alt-000-50/></altitudeConfidence>
-                        </PathPointPredicted>
-                    </pathPredicted>
-                    <usageIndication><railroad/></usageIndication>
-                    <confidenceLevel>2</confidenceLevel>
-                </PathPredicted2>
-            </predictedPaths>
         </location>
-        <alacarte>
-        </alacarte>
     </denm>
 </DENM>

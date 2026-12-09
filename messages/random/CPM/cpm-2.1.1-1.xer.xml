@@ -3,32 +3,33 @@
     <its_header>
         <protocolVersion>2</protocolVersion>
         <messageId>14</messageId>
-        <stationId>1078217987</stationId>
+        <stationId>3834094261</stationId>
     </its_header>
     <payload>
         <managementContainer>
-            <referenceTime>569057787472</referenceTime>
+            <referenceTime>3928777261393</referenceTime>
             <referencePosition>
-                <latitude>236842418</latitude>
-                <longitude>1715482415</longitude>
+                <latitude>-338675037</latitude>
+                <longitude>-912122097</longitude>
                 <positionConfidenceEllipse>
-                    <semiMajorConfidence>3072</semiMajorConfidence>
-                    <semiMinorConfidence>2224</semiMinorConfidence>
-                    <semiMajorOrientation>3182</semiMajorOrientation>
+                    <semiMajorConfidence>1950</semiMajorConfidence>
+                    <semiMinorConfidence>4044</semiMinorConfidence>
+                    <semiMajorOrientation>1276</semiMajorOrientation>
                 </positionConfidenceEllipse>
                 <altitude>
-                    <altitudeValue>93492</altitudeValue>
-                    <altitudeConfidence><alt-020-00/></altitudeConfidence>
+                    <altitudeValue>505884</altitudeValue>
+                    <altitudeConfidence><alt-010-00/></altitudeConfidence>
                 </altitude>
             </referencePosition>
-            <segmentationInfo>
-                <totalMsgNo>4</totalMsgNo>
-                <thisMsgNo>5</thisMsgNo>
-            </segmentationInfo>
         </managementContainer>
         <cpmContainers>
-            <originatingRsuContainer>
-            </originatingRsuContainer>
+            <sensorInformationContainer>
+                <SensorInformation>
+                    <sensorId>3</sensorId>
+                    <sensorType>30</sensorType>
+                    <shadowingApplies><true/></shadowingApplies>
+                </SensorInformation>
+            </sensorInformationContainer>
         </cpmContainers>
     </payload>
 </CollectivePerceptionMessage>

@@ -2,175 +2,105 @@
   "header": {
     "protocolVersion": 2,
     "messageID": 5,
-    "stationID": 543006162
+    "stationID": 650456473
   },
   "map": {
-    "timeStamp": 194192,
-    "msgIssueRevision": 0,
-    "layerType": "roadwaySectionData",
+    "msgIssueRevision": 116,
+    "layerID": 69,
     "roadSegments": [
       {
         "id": {
-          "id": 2578
+          "id": 54092
         },
-        "revision": 29,
+        "revision": 43,
         "refPoint": {
-          "lat": 211157113,
-          "long": -497382072
+          "lat": 700885878,
+          "long": 118645216
         },
+        "laneWidth": 20404,
         "speedLimits": [
           {
-            "type": "maxSpeedInSchoolZone",
-            "speed": 2895
+            "type": "truckMaxSpeed",
+            "speed": 3266
           }
         ],
         "roadLaneSet": [
           {
-            "laneID": 207,
-            "name": "Sed ut p",
+            "laneID": 78,
+            "egressApproach": 14,
             "laneAttributes": {
-              "directionalUse": "80",
-              "sharedWith": "0480",
+              "directionalUse": "C0",
+              "sharedWith": "0FC0",
               "laneType": {
-                "parking": "5C5A"
-              }
-            },
-            "maneuvers": "D480",
-            "nodeList": {
-              "nodes": [
-                {
-                  "delta": {
-                    "node-XY6": {
-                      "x": -9903,
-                      "y": -1537
-                    }
-                  }
-                },
-                {
-                  "delta": {
-                    "node-XY1": {
-                      "x": -232,
-                      "y": 414
-                    }
-                  }
-                },
-                {
-                  "delta": {
-                    "node-LatLon": {
-                      "lon": -623765559,
-                      "lat": -799473142
-                    }
-                  }
-                }
-              ]
-            }
-          },
-          {
-            "laneID": 236,
-            "ingressApproach": 2,
-            "egressApproach": 12,
-            "laneAttributes": {
-              "directionalUse": "80",
-              "sharedWith": "4D80",
-              "laneType": {
-                "bikeLane": "709C"
+                "striping": "1B7B"
               }
             },
             "nodeList": {
               "computed": {
-                "referenceLaneId": 187,
+                "referenceLaneId": 64,
                 "offsetXaxis": {
-                  "large": -23589
+                  "large": 4053
                 },
                 "offsetYaxis": {
-                  "small": 721
+                  "large": -613
                 },
-                "scaleXaxis": -1483
-              }
-            }
-          },
-          {
-            "laneID": 126,
-            "name": "Sed ut",
-            "laneAttributes": {
-              "directionalUse": "00",
-              "sharedWith": "A7C0",
-              "laneType": {
-                "crosswalk": "D264"
-              }
-            },
-            "nodeList": {
-              "computed": {
-                "referenceLaneId": 234,
-                "offsetXaxis": {
-                  "small": -424
-                },
-                "offsetYaxis": {
-                  "large": 12800
-                }
+                "scaleXaxis": -800
               }
             }
           }
         ]
       },
       {
-        "name": "Sed ut per",
         "id": {
-          "id": 23837
+          "id": 48266
         },
-        "revision": 13,
+        "revision": 126,
         "refPoint": {
-          "lat": 596600852,
-          "long": 63224444
+          "lat": 55425910,
+          "long": 237013984,
+          "elevation": 14546
         },
         "roadLaneSet": [
           {
-            "laneID": 165,
-            "ingressApproach": 7,
+            "laneID": 90,
+            "name": "Sed ut perspiciatis un",
+            "ingressApproach": 1,
             "laneAttributes": {
-              "directionalUse": "00",
-              "sharedWith": "EC80",
+              "directionalUse": "C0",
+              "sharedWith": "9840",
               "laneType": {
-                "vehicle": "0D"
+                "median": "13B2"
               }
             },
             "nodeList": {
               "nodes": [
                 {
                   "delta": {
-                    "node-XY3": {
-                      "x": 411,
-                      "y": -186
+                    "node-XY1": {
+                      "x": 355,
+                      "y": 160
+                    }
+                  },
+                  "attributes": {
+                    "localNode": [
+                      "closedToTraffic"
+                    ]
+                  }
+                },
+                {
+                  "delta": {
+                    "node-XY6": {
+                      "x": 24875,
+                      "y": -26182
                     }
                   }
                 },
                 {
                   "delta": {
                     "node-LatLon": {
-                      "lon": 386360175,
-                      "lat": -693536156
+                      "lon": -1417519413,
+                      "lat": -3917195
                     }
-                  }
-                },
-                {
-                  "delta": {
-                    "node-XY3": {
-                      "x": 1162,
-                      "y": -799
-                    }
-                  }
-                },
-                {
-                  "delta": {
-                    "node-XY3": {
-                      "x": -1364,
-                      "y": 523
-                    }
-                  },
-                  "attributes": {
-                    "disabled": [
-                      "costToPark"
-                    ]
                   }
                 }
               ]

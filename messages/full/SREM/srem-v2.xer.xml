@@ -3,61 +3,61 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageID>9</messageID>
-        <stationID>2507978291</stationID>
+        <stationID>3069516157</stationID>
     </header>
     <srm>
-        <timeStamp>339066</timeStamp>
-        <second>37160</second>
-        <sequenceNumber>21</sequenceNumber>
+        <timeStamp>43200</timeStamp>
+        <second>54205</second>
+        <sequenceNumber>52</sequenceNumber>
         <requests>
             <SignalRequestPackage>
                 <request>
                     <id>
-                        <region>56671</region>
-                        <id>48037</id>
+                        <region>52465</region>
+                        <id>16212</id>
                     </id>
-                    <requestID>54</requestID>
-                    <requestType><priorityCancellation/></requestType>
+                    <requestID>236</requestID>
+                    <requestType><priorityRequestUpdate/></requestType>
                     <inBoundLane>
-                        <approach>9</approach>
+                        <lane>230</lane>
                     </inBoundLane>
                     <outBoundLane>
-                        <connection>34</connection>
+                        <connection>48</connection>
                     </outBoundLane>
                 </request>
-                <minute>193616</minute>
-                <second>20995</second>
-                <duration>15940</duration>
+                <minute>525944</minute>
+                <second>20212</second>
+                <duration>64982</duration>
             </SignalRequestPackage>
         </requests>
         <requestor>
             <id>
-                <entityID>aa0f10b1</entityID>
+                <stationID>2013264387</stationID>
             </id>
             <type>
-                <role><publicTransport/></role>
-                <subrole><requestSubRole11/></subrole>
-                <request><requestImportanceLevel1/></request>
-                <iso3883>136</iso3883>
-                <hpmsType><axleCnt3/></hpmsType>
+                <role><roadRescue/></role>
+                <subrole><requestSubRole9/></subrole>
+                <request><requestImportanceLevel6/></request>
+                <iso3883>96</iso3883>
+                <hpmsType><axleCnt6MultiTrailer/></hpmsType>
             </type>
             <position>
                 <position>
-                    <lat>828839634</lat>
-                    <long>-1298731341</long>
-                    <elevation>4342</elevation>
+                    <lat>-266430119</lat>
+                    <long>-861216130</long>
+                    <elevation>60445</elevation>
                 </position>
-                <heading>4460</heading>
+                <heading>17729</heading>
                 <speed>
-                    <transmisson><unavailable/></transmisson>
-                    <speed>2210</speed>
+                    <transmisson><reserved2/></transmisson>
+                    <speed>5782</speed>
                 </speed>
             </position>
             <name>Sed ut p</name>
             <routeName>Sed ut p</routeName>
-            <transitStatus>11010000</transitStatus>
-            <transitOccupancy><occupancyEmpty/></transitOccupancy>
-            <transitSchedule>76</transitSchedule>
+            <transitStatus>11111011</transitStatus>
+            <transitOccupancy><occupancyVeryLow/></transitOccupancy>
+            <transitSchedule>-46</transitSchedule>
         </requestor>
     </srm>
 </SREM>

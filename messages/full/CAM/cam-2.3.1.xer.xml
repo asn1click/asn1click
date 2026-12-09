@@ -3,139 +3,96 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageId>2</messageId>
-        <stationId>1771967695</stationId>
+        <stationId>1064885027</stationId>
     </header>
     <cam>
-        <generationDeltaTime>4119</generationDeltaTime>
+        <generationDeltaTime>14666</generationDeltaTime>
         <camParameters>
             <basicContainer>
-                <stationType>164</stationType>
+                <stationType>40</stationType>
                 <referencePosition>
-                    <latitude>-491373561</latitude>
-                    <longitude>-1305826818</longitude>
+                    <latitude>394307350</latitude>
+                    <longitude>-389686161</longitude>
                     <positionConfidenceEllipse>
-                        <semiMajorAxisLength>505</semiMajorAxisLength>
-                        <semiMinorAxisLength>492</semiMinorAxisLength>
-                        <semiMajorAxisOrientation>2194</semiMajorAxisOrientation>
+                        <semiMajorAxisLength>3925</semiMajorAxisLength>
+                        <semiMinorAxisLength>2912</semiMinorAxisLength>
+                        <semiMajorAxisOrientation>3432</semiMajorAxisOrientation>
                     </positionConfidenceEllipse>
                     <altitude>
-                        <altitudeValue>708374</altitudeValue>
-                        <altitudeConfidence><outOfRange/></altitudeConfidence>
+                        <altitudeValue>227927</altitudeValue>
+                        <altitudeConfidence><alt-000-05/></altitudeConfidence>
                     </altitude>
                 </referencePosition>
             </basicContainer>
             <highFrequencyContainer>
-                <basicVehicleContainerHighFrequency>
-                    <heading>
-                        <headingValue>2971</headingValue>
-                        <headingConfidence>23</headingConfidence>
-                    </heading>
-                    <speed>
-                        <speedValue>5444</speedValue>
-                        <speedConfidence>82</speedConfidence>
-                    </speed>
-                    <driveDirection><forward/></driveDirection>
-                    <vehicleLength>
-                        <vehicleLengthValue>426</vehicleLengthValue>
-                        <vehicleLengthConfidenceIndication><trailerPresentWithUnknownLength/></vehicleLengthConfidenceIndication>
-                    </vehicleLength>
-                    <vehicleWidth>35</vehicleWidth>
-                    <longitudinalAcceleration>
-                        <value>36</value>
-                        <confidence>41</confidence>
-                    </longitudinalAcceleration>
-                    <curvature>
-                        <curvatureValue>-16</curvatureValue>
-                        <curvatureConfidence><onePerMeter-0-0005/></curvatureConfidence>
-                    </curvature>
-                    <curvatureCalculationMode><yawRateUsed/></curvatureCalculationMode>
-                    <yawRate>
-                        <yawRateValue>30310</yawRateValue>
-                        <yawRateConfidence><unavailable/></yawRateConfidence>
-                    </yawRate>
-                    <accelerationControl>1000010</accelerationControl>
-                    <lanePosition>9</lanePosition>
-                    <steeringWheelAngle>
-                        <steeringWheelAngleValue>-347</steeringWheelAngleValue>
-                        <steeringWheelAngleConfidence>106</steeringWheelAngleConfidence>
-                    </steeringWheelAngle>
-                    <lateralAcceleration>
-                        <value>39</value>
-                        <confidence>95</confidence>
-                    </lateralAcceleration>
-                    <verticalAcceleration>
-                        <value>-18</value>
-                        <confidence>56</confidence>
-                    </verticalAcceleration>
-                    <performanceClass>3</performanceClass>
-                    <cenDsrcTollingZone>
-                        <protectedZoneLatitude>752445091</protectedZoneLatitude>
-                        <protectedZoneLongitude>1729815894</protectedZoneLongitude>
-                        <cenDsrcTollingZoneId>74362297</cenDsrcTollingZoneId>
-                    </cenDsrcTollingZone>
-                </basicVehicleContainerHighFrequency>
+                <rsuContainerHighFrequency>
+                    <protectedCommunicationZonesRSU>
+                        <ProtectedCommunicationZone>
+                            <protectedZoneType><temporaryCenDsrcTolling/></protectedZoneType>
+                            <expiryTime>4152749556110</expiryTime>
+                            <protectedZoneLatitude>-781882076</protectedZoneLatitude>
+                            <protectedZoneLongitude>-230093317</protectedZoneLongitude>
+                            <protectedZoneRadius>123</protectedZoneRadius>
+                            <protectedZoneId>68853591</protectedZoneId>
+                        </ProtectedCommunicationZone>
+                    </protectedCommunicationZonesRSU>
+                </rsuContainerHighFrequency>
             </highFrequencyContainer>
             <lowFrequencyContainer>
                 <basicVehicleContainerLowFrequency>
-                    <vehicleRole><specialTransport/></vehicleRole>
-                    <exteriorLights>00001011</exteriorLights>
+                    <vehicleRole><publicTransport/></vehicleRole>
+                    <exteriorLights>01011001</exteriorLights>
                     <pathHistory>
                         <PathPoint>
                             <pathPosition>
-                                <deltaLatitude>-71853</deltaLatitude>
-                                <deltaLongitude>46629</deltaLongitude>
-                                <deltaAltitude>-12516</deltaAltitude>
+                                <deltaLatitude>21137</deltaLatitude>
+                                <deltaLongitude>61090</deltaLongitude>
+                                <deltaAltitude>-11629</deltaAltitude>
                             </pathPosition>
-                            <pathDeltaTime>8462</pathDeltaTime>
+                            <pathDeltaTime>36116</pathDeltaTime>
                         </PathPoint>
                     </pathHistory>
                 </basicVehicleContainerLowFrequency>
             </lowFrequencyContainer>
             <specialVehicleContainer>
-                <publicTransportContainer>
-                    <embarkationStatus><false/></embarkationStatus>
-                    <ptActivation>
-                        <ptActivationType>194</ptActivationType>
-                        <ptActivationData>7d</ptActivationData>
-                    </ptActivation>
-                </publicTransportContainer>
+                <safetyCarContainer>
+                    <lightBarSirenInUse>01</lightBarSirenInUse>
+                    <incidentIndication>
+                        <ccAndScc>
+                            <reserved86>116</reserved86>
+                        </ccAndScc>
+                    </incidentIndication>
+                    <trafficRule><noPassing/></trafficRule>
+                    <speedLimit>37</speedLimit>
+                </safetyCarContainer>
             </specialVehicleContainer>
             <extensionContainers>
-                <eHorizonLocationSharingContainer>
-                    <segmentAhead>
-                        <deltaPositions>
-                            <DeltaPosition>
-                                <deltaLatitude>-75921</deltaLatitude>
-                                <deltaLongitude>106825</deltaLongitude>
-                            </DeltaPosition>
-                        </deltaPositions>
-                    </segmentAhead>
-                    <nodeProbabilities>
-                        <ConfidenceLevel>94</ConfidenceLevel>
-                    </nodeProbabilities>
-                    <segmentBehind>
-                        <absolutePositions>
-                            <GeoPositionWoAltitude>
-                                <latitude>140154502</latitude>
-                                <longitude>275989297</longitude>
-                            </GeoPositionWoAltitude>
-                        </absolutePositions>
-                    </segmentBehind>
-                    <laneLevelDetails>
-                        <BasicLaneInformation>
-                            <laneNumber>2</laneNumber>
-                            <direction>0</direction>
-                            <laneWidth>99</laneWidth>
-                            <connectingLane>8</connectingLane>
-                            <connectingRoadSection>5</connectingRoadSection>
-                        </BasicLaneInformation>
-                    </laneLevelDetails>
-                    <segmentSource>
-                        <usedDetectionInformation>1000011111000001</usedDetectionInformation>
-                        <usedStoredInformation>11001000</usedStoredInformation>
-                        <confidenceValue>21</confidenceValue>
-                    </segmentSource>
-                </eHorizonLocationSharingContainer>
+                <pathPredictionContainer>
+                    <pathPredictedList>
+                        <PathPredicted2>
+                            <pathPredicted>
+                                <PathPointPredicted>
+                                    <deltaLatitude>-110649</deltaLatitude>
+                                    <deltaLongitude>-119254</deltaLongitude>
+                                    <horizontalPositionConfidence>
+                                        <semiMajorConfidence>3462</semiMajorConfidence>
+                                        <semiMinorConfidence>1629</semiMinorConfidence>
+                                        <semiMajorOrientation>3567</semiMajorOrientation>
+                                    </horizontalPositionConfidence>
+                                    <deltaAltitude>-11583</deltaAltitude>
+                                    <altitudeConfidence><alt-005-00/></altitudeConfidence>
+                                    <pathDeltaTime>
+                                        <deltaTimeMidRange>15816</deltaTimeMidRange>
+                                    </pathDeltaTime>
+                                    <symmetricAreaOffset>506</symmetricAreaOffset>
+                                    <asymmetricAreaOffset>211</asymmetricAreaOffset>
+                                </PathPointPredicted>
+                            </pathPredicted>
+                            <usageIndication><restrictedRoute/></usageIndication>
+                            <confidenceLevel>88</confidenceLevel>
+                        </PathPredicted2>
+                    </pathPredictedList>
+                </pathPredictionContainer>
             </extensionContainers>
         </camParameters>
     </cam>

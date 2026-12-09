@@ -1,6 +1,6 @@
 {
-  "error": "invalid value while decoding DENM.denm.alacarte.roadWorks.recommendedPath[0].latitude (field starts at bit 1503): the encoded index selects no defined value/alternative",
-  "failurePath": "DENM.denm.alacarte.roadWorks.recommendedPath[0].latitude",
-  "failureBit": 1503,
-  "payloadBits": 1504
+  "error": "invalid value while decoding DENM.denm.alacarte.roadWorks.incidentIndication.ccAndScc (field starts at bit 1513): the encoded index selects no defined value/alternative",
+  "failurePath": "DENM.denm.alacarte.roadWorks.incidentIndication.ccAndScc",
+  "failureBit": 1521,
+  "payloadBits": 1520
 }

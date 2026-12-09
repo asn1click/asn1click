@@ -2,63 +2,54 @@
   "header": {
     "protocolVersion": 2,
     "messageID": 2,
-    "stationID": 746988522
+    "stationID": 4052718860
   },
   "cam": {
-    "generationDeltaTime": 42877,
+    "generationDeltaTime": 61426,
     "camParameters": {
       "basicContainer": {
-        "stationType": 230,
+        "stationType": 10,
         "referencePosition": {
-          "latitude": 542901890,
-          "longitude": 1578829554,
+          "latitude": -285868198,
+          "longitude": 853264161,
           "positionConfidenceEllipse": {
-            "semiMajorConfidence": 1141,
-            "semiMinorConfidence": 618,
-            "semiMajorOrientation": 131
+            "semiMajorConfidence": 3157,
+            "semiMinorConfidence": 1548,
+            "semiMajorOrientation": 1134
           },
           "altitude": {
-            "altitudeValue": -56140,
-            "altitudeConfidence": "alt-000-01"
+            "altitudeValue": 115220,
+            "altitudeConfidence": "alt-000-20"
           }
         }
       },
       "highFrequencyContainer": {
-        "basicVehicleContainerHighFrequency": {
-          "heading": {
-            "headingValue": 642,
-            "headingConfidence": 67
-          },
-          "speed": {
-            "speedValue": 9461,
-            "speedConfidence": 115
-          },
-          "driveDirection": "unavailable",
-          "vehicleLength": {
-            "vehicleLengthValue": 939,
-            "vehicleLengthConfidenceIndication": "trailerPresentWithKnownLength"
-          },
-          "vehicleWidth": 50,
-          "longitudinalAcceleration": {
-            "longitudinalAccelerationValue": 43,
-            "longitudinalAccelerationConfidence": 5
-          },
-          "curvature": {
-            "curvatureValue": -794,
-            "curvatureConfidence": "onePerMeter-0-0005"
-          },
-          "curvatureCalculationMode": "yawRateNotUsed",
-          "yawRate": {
-            "yawRateValue": 23838,
-            "yawRateConfidence": "unavailable"
-          },
-          "lanePosition": 4
+        "rsuContainerHighFrequency": {
+          "protectedCommunicationZonesRSU": [
+            {
+              "protectedZoneType": "permanentCenDsrcTolling",
+              "expiryTime": 2637668204926,
+              "protectedZoneLatitude": 596701129,
+              "protectedZoneLongitude": 12037450
+            },
+            {
+              "protectedZoneType": "permanentCenDsrcTolling",
+              "expiryTime": 480061294024,
+              "protectedZoneLatitude": -65532893,
+              "protectedZoneLongitude": 540619040
+            },
+            {
+              "protectedZoneType": "temporaryCenDsrcTolling",
+              "protectedZoneLatitude": -129392163,
+              "protectedZoneLongitude": 1023926044
+            }
+          ]
         }
       },
       "lowFrequencyContainer": {
         "basicVehicleContainerLowFrequency": {
           "vehicleRole": "reserved2",
-          "exteriorLights": "1F",
+          "exteriorLights": "EC",
           "pathHistory": []
         }
       }

@@ -1,6 +1,6 @@
 {
-  "error": "invalid value while decoding DENM.denm.alacarte.roadWorks.recommendedPath[0].positionConfidenceEllipse.semiMajorConfidence (field starts at bit 1557): the encoded index selects no defined value/alternative",
-  "failurePath": "DENM.denm.alacarte.roadWorks.recommendedPath[0].positionConfidenceEllipse.semiMajorConfidence",
-  "failureBit": 1557,
-  "payloadBits": 1568
+  "error": "invalid value while decoding DENM.denm.alacarte.roadWorks.recommendedPath (field starts at bit 1504): the encoded index selects no defined value/alternative",
+  "failurePath": "DENM.denm.alacarte.roadWorks.recommendedPath",
+  "failureBit": 1504,
+  "payloadBits": 1504
 }

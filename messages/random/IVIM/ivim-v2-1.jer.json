@@ -2,25 +2,22 @@
   "header": {
     "protocolVersion": 2,
     "messageID": 6,
-    "stationID": 2133304807
+    "stationID": 1680796866
   },
   "ivi": {
     "mandatory": {
       "serviceProviderId": {
-        "countryCode": "0D80",
-        "providerIdentifier": 2887
+        "countryCode": "1A80",
+        "providerIdentifier": 4430
       },
-      "iviIdentificationNumber": 4091,
-      "timeStamp": 3846341801536,
-      "iviStatus": 1,
+      "iviIdentificationNumber": 27981,
+      "timeStamp": 4256527419709,
+      "validTo": 3336421729324,
+      "iviStatus": 7,
       "connectedDenms": [
         {
-          "originatingStationID": 714111502,
-          "sequenceNumber": 59778
-        },
-        {
-          "originatingStationID": 175454512,
-          "sequenceNumber": 26007
+          "originatingStationID": 1378623023,
+          "sequenceNumber": 37090
         }
       ]
     }

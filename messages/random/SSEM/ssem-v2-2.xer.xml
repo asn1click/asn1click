@@ -3,22 +3,91 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageID>10</messageID>
-        <stationID>1055807285</stationID>
+        <stationID>2130537648</stationID>
     </header>
     <ssm>
-        <second>20347</second>
+        <second>18644</second>
+        <sequenceNumber>107</sequenceNumber>
         <status>
             <SignalStatus>
-                <sequenceNumber>31</sequenceNumber>
+                <sequenceNumber>95</sequenceNumber>
                 <id>
-                    <id>60816</id>
+                    <id>61756</id>
+                </id>
+                <sigStatus>
+                    <SignalStatusPackage>
+                        <requester>
+                            <id>
+                                <stationID>460716346</stationID>
+                            </id>
+                            <request>246</request>
+                            <sequenceNumber>97</sequenceNumber>
+                        </requester>
+                        <inboundOn>
+                            <connection>133</connection>
+                        </inboundOn>
+                        <second>60964</second>
+                        <status><watchOtherTraffic/></status>
+                    </SignalStatusPackage>
+                </sigStatus>
+            </SignalStatus>
+            <SignalStatus>
+                <sequenceNumber>118</sequenceNumber>
+                <id>
+                    <id>45420</id>
                 </id>
                 <sigStatus>
                     <SignalStatusPackage>
                         <inboundOn>
-                            <lane>0</lane>
+                            <approach>1</approach>
                         </inboundOn>
-                        <status><granted/></status>
+                        <outboundOn>
+                            <lane>34</lane>
+                        </outboundOn>
+                        <minute>80868</minute>
+                        <second>47879</second>
+                        <duration>2292</duration>
+                        <status><unknown/></status>
+                    </SignalStatusPackage>
+                    <SignalStatusPackage>
+                        <requester>
+                            <id>
+                                <entityID>6f7ea441</entityID>
+                            </id>
+                            <request>32</request>
+                            <sequenceNumber>127</sequenceNumber>
+                        </requester>
+                        <inboundOn>
+                            <lane>104</lane>
+                        </inboundOn>
+                        <outboundOn>
+                            <approach>7</approach>
+                        </outboundOn>
+                        <second>12981</second>
+                        <status><maxPresence/></status>
+                    </SignalStatusPackage>
+                    <SignalStatusPackage>
+                        <inboundOn>
+                            <connection>199</connection>
+                        </inboundOn>
+                        <second>35161</second>
+                        <duration>9247</duration>
+                        <status><reserviceLocked/></status>
+                    </SignalStatusPackage>
+                </sigStatus>
+            </SignalStatus>
+            <SignalStatus>
+                <sequenceNumber>34</sequenceNumber>
+                <id>
+                    <region>49768</region>
+                    <id>54106</id>
+                </id>
+                <sigStatus>
+                    <SignalStatusPackage>
+                        <inboundOn>
+                            <approach>8</approach>
+                        </inboundOn>
+                        <status><unknown/></status>
                     </SignalStatusPackage>
                 </sigStatus>
             </SignalStatus>

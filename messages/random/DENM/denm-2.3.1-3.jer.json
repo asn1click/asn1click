@@ -2,82 +2,60 @@
   "header": {
     "protocolVersion": 2,
     "messageId": 1,
-    "stationId": 634174483
+    "stationId": 3910830640
   },
   "denm": {
     "management": {
       "actionId": {
-        "originatingStationId": 1875303795,
-        "sequenceNumber": 4245
+        "originatingStationId": 25191901,
+        "sequenceNumber": 22489
       },
-      "detectionTime": 2781361223628,
-      "referenceTime": 2264857388597,
+      "detectionTime": 3961968185083,
+      "referenceTime": 856255999927,
+      "termination": "isNegation",
       "eventPosition": {
-        "latitude": -562403422,
-        "longitude": 621602872,
+        "latitude": 593087650,
+        "longitude": -1415152710,
         "positionConfidenceEllipse": {
-          "semiMajorConfidence": 3830,
-          "semiMinorConfidence": 717,
-          "semiMajorOrientation": 676
+          "semiMajorConfidence": 3595,
+          "semiMinorConfidence": 932,
+          "semiMajorOrientation": 2474
         },
         "altitude": {
-          "altitudeValue": 142846,
-          "altitudeConfidence": "alt-000-20"
+          "altitudeValue": 494734,
+          "altitudeConfidence": "alt-050-00"
         }
       },
-      "validityDuration": 31343,
-      "stationType": 36
+      "awarenessDistance": "lessThan10km",
+      "validityDuration": 84239,
+      "stationType": 30
     },
     "location": {
+      "eventPositionHeading": {
+        "value": 584,
+        "confidence": 10
+      },
       "detectionZonesToEventPosition": [
-        [],
-        [
-          {
-            "pathPosition": {
-              "deltaLatitude": -37385,
-              "deltaLongitude": -14108,
-              "deltaAltitude": 8670
-            }
-          },
-          {
-            "pathPosition": {
-              "deltaLatitude": 72374,
-              "deltaLongitude": -12167,
-              "deltaAltitude": 2715
-            }
-          }
-        ],
         []
       ],
-      "roadType": "urban-WithStructuralSeparationToOppositeLanes",
+      "lanePositions": [
+        {
+          "lanePositionBased": {
+            "simpleLaneType": 11
+          },
+          "confidence": {
+            "usedDetectionInformation": "076D",
+            "usedStoredInformation": "05"
+          }
+        }
+      ],
       "linkedMapems": [
         {
           "intersection": {
-            "id": 30004
+            "id": 52371
           }
         }
-      ],
-      "predictedPaths": [
-        {
-          "pathPredicted": [
-            {
-              "deltaLatitude": 84606,
-              "deltaLongitude": 39181,
-              "deltaAltitude": 1538,
-              "altitudeConfidence": "alt-200-00"
-            },
-            {
-              "deltaLatitude": -49973,
-              "deltaLongitude": -109082,
-              "deltaAltitude": -1102,
-              "altitudeConfidence": "alt-000-50"
-            }
-          ],
-          "usageIndication": "railroad",
-          "confidenceLevel": 2
-        }
       ]
-    },
-    "alacarte": {}
+    }
   }
 }

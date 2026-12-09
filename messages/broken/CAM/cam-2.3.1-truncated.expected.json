@@ -1,6 +1,6 @@
 {
-  "error": "invalid value while decoding CAM.cam.camParameters.highFrequencyContainer.basicVehicleContainerHighFrequency.cenDsrcTollingZone.protectedZoneLatitude (field starts at bit 387): the encoded index selects no defined value/alternative",
-  "failurePath": "CAM.cam.camParameters.highFrequencyContainer.basicVehicleContainerHighFrequency.cenDsrcTollingZone.protectedZoneLatitude",
-  "failureBit": 387,
-  "payloadBits": 416
+  "error": "invalid value while decoding CAM.cam.camParameters.highFrequencyContainer.rsuContainerHighFrequency.protectedCommunicationZonesRSU[0].protectedZoneId (field starts at bit 333): the encoded index selects no defined value/alternative",
+  "failurePath": "CAM.cam.camParameters.highFrequencyContainer.rsuContainerHighFrequency.protectedCommunicationZonesRSU[0].protectedZoneId",
+  "failureBit": 333,
+  "payloadBits": 352
 }

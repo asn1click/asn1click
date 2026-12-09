@@ -2,97 +2,66 @@
   "header": {
     "protocolVersion": 2,
     "messageID": 2,
-    "stationID": 4068354116
+    "stationID": 4061079791
   },
   "cam": {
-    "generationDeltaTime": 47986,
+    "generationDeltaTime": 40561,
     "camParameters": {
       "basicContainer": {
-        "stationType": 161,
+        "stationType": 73,
         "referencePosition": {
-          "latitude": 159358055,
-          "longitude": 382748099,
+          "latitude": -701810826,
+          "longitude": 729932385,
           "positionConfidenceEllipse": {
-            "semiMajorConfidence": 757,
-            "semiMinorConfidence": 3960,
-            "semiMajorOrientation": 3498
+            "semiMajorConfidence": 2137,
+            "semiMinorConfidence": 3171,
+            "semiMajorOrientation": 1369
           },
           "altitude": {
-            "altitudeValue": 379154,
-            "altitudeConfidence": "alt-001-00"
+            "altitudeValue": 613267,
+            "altitudeConfidence": "alt-000-01"
           }
         }
       },
       "highFrequencyContainer": {
-        "basicVehicleContainerHighFrequency": {
-          "heading": {
-            "headingValue": 250,
-            "headingConfidence": 51
-          },
-          "speed": {
-            "speedValue": 15863,
-            "speedConfidence": 80
-          },
-          "driveDirection": "forward",
-          "vehicleLength": {
-            "vehicleLengthValue": 531,
-            "vehicleLengthConfidenceIndication": "trailerPresentWithKnownLength"
-          },
-          "vehicleWidth": 36,
-          "longitudinalAcceleration": {
-            "longitudinalAccelerationValue": 26,
-            "longitudinalAccelerationConfidence": 50
-          },
-          "curvature": {
-            "curvatureValue": -467,
-            "curvatureConfidence": "outOfRange"
-          },
-          "curvatureCalculationMode": "unavailable",
-          "yawRate": {
-            "yawRateValue": 13867,
-            "yawRateConfidence": "outOfRange"
-          },
-          "accelerationControl": "86",
-          "lanePosition": 10,
-          "steeringWheelAngle": {
-            "steeringWheelAngleValue": 342,
-            "steeringWheelAngleConfidence": 26
-          },
-          "lateralAcceleration": {
-            "lateralAccelerationValue": 157,
-            "lateralAccelerationConfidence": 71
-          },
-          "verticalAcceleration": {
-            "verticalAccelerationValue": 82,
-            "verticalAccelerationConfidence": 27
-          },
-          "performanceClass": 4,
-          "cenDsrcTollingZone": {
-            "protectedZoneLatitude": 754265582,
-            "protectedZoneLongitude": -1748109087,
-            "cenDsrcTollingZoneID": 24939358
-          }
+        "rsuContainerHighFrequency": {
+          "protectedCommunicationZonesRSU": [
+            {
+              "protectedZoneType": "permanentCenDsrcTolling",
+              "expiryTime": 1178018133401,
+              "protectedZoneLatitude": 707463183,
+              "protectedZoneLongitude": 758140865,
+              "protectedZoneRadius": 184,
+              "protectedZoneID": 19658010
+            }
+          ]
         }
       },
       "lowFrequencyContainer": {
         "basicVehicleContainerLowFrequency": {
-          "vehicleRole": "safetyCar",
-          "exteriorLights": "35",
+          "vehicleRole": "taxi",
+          "exteriorLights": "06",
           "pathHistory": [
             {
               "pathPosition": {
-                "deltaLatitude": 97534,
-                "deltaLongitude": 98561,
-                "deltaAltitude": -11054
+                "deltaLatitude": 39732,
+                "deltaLongitude": -7432,
+                "deltaAltitude": -2154
               },
-              "pathDeltaTime": 29160
+              "pathDeltaTime": 58469
             }
           ]
         }
       },
       "specialVehicleContainer": {
-        "rescueContainer": {
-          "lightBarSirenInUse": "C0"
+        "safetyCarContainer": {
+          "lightBarSirenInUse": "C0",
+          "incidentIndication": {
+            "causeCode": 22,
+            "subCauseCode": 174
+          },
+          "trafficRule": "passToRight",
+          "speedLimit": 237
         }
       }
     }

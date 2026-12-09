@@ -3,89 +3,89 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageID>5</messageID>
-        <stationID>2164937281</stationID>
+        <stationID>1162578609</stationID>
     </header>
     <map>
-        <timeStamp>430553</timeStamp>
-        <msgIssueRevision>121</msgIssueRevision>
-        <layerType><parkingAreaData/></layerType>
-        <layerID>26</layerID>
+        <timeStamp>186894</timeStamp>
+        <msgIssueRevision>27</msgIssueRevision>
+        <layerType><generalMapData/></layerType>
+        <layerID>47</layerID>
         <intersections>
             <IntersectionGeometry>
                 <name>Sed ut p</name>
                 <id>
-                    <region>25799</region>
-                    <id>20444</id>
+                    <region>18791</region>
+                    <id>44627</id>
                 </id>
-                <revision>13</revision>
+                <revision>65</revision>
                 <refPoint>
-                    <lat>-603835941</lat>
-                    <long>-1524689628</long>
-                    <elevation>58362</elevation>
+                    <lat>47345534</lat>
+                    <long>1438941680</long>
+                    <elevation>23126</elevation>
                 </refPoint>
-                <laneWidth>30154</laneWidth>
+                <laneWidth>14800</laneWidth>
                 <speedLimits>
                     <RegulatorySpeedLimit>
                         <type><vehiclesWithTrailersNightMaxSpeed/></type>
-                        <speed>3750</speed>
+                        <speed>4652</speed>
                     </RegulatorySpeedLimit>
                 </speedLimits>
                 <laneSet>
                     <GenericLane>
-                        <laneID>233</laneID>
+                        <laneID>177</laneID>
                         <name>Sed ut p</name>
-                        <ingressApproach>11</ingressApproach>
-                        <egressApproach>6</egressApproach>
+                        <ingressApproach>15</ingressApproach>
+                        <egressApproach>7</egressApproach>
                         <laneAttributes>
                             <directionalUse>00</directionalUse>
-                            <sharedWith>1111110100</sharedWith>
+                            <sharedWith>0111001011</sharedWith>
                             <laneType>
-                                <crosswalk>1001100110111000</crosswalk>
+                                <trackedVehicle>1011101100110011</trackedVehicle>
                             </laneType>
                         </laneAttributes>
-                        <maneuvers>010111100110</maneuvers>
+                        <maneuvers>101111110101</maneuvers>
                         <nodeList>
                             <nodes>
                                 <NodeXY>
                                     <delta>
                                         <node-XY5>
-                                            <x>1769</x>
-                                            <y>-2216</y>
+                                            <x>1575</x>
+                                            <y>-4617</y>
                                         </node-XY5>
                                     </delta>
                                     <attributes>
-                                        <localNode><downstreamStartNode/>
+                                        <localNode><roundedCapStyleA/>
                                         </localNode>
-                                        <disabled><taperToCenterLine/>
+                                        <disabled><audibleSignalingPresent/>
                                         </disabled>
-                                        <enabled><doNotBlock/>
+                                        <enabled><taperToRight/>
                                         </enabled>
                                         <data>
-                                            <pathEndPointAngle>0</pathEndPointAngle>
+                                            <laneCrownPointRight>18</laneCrownPointRight>
                                         </data>
-                                        <dWidth>-53</dWidth>
-                                        <dElevation>480</dElevation>
+                                        <dWidth>-134</dWidth>
+                                        <dElevation>-62</dElevation>
                                     </attributes>
                                 </NodeXY>
                                 <NodeXY>
                                     <delta>
-                                        <node-XY1>
-                                            <x>167</x>
-                                            <y>-503</y>
-                                        </node-XY1>
+                                        <node-XY2>
+                                            <x>-516</x>
+                                            <y>262</y>
+                                        </node-XY2>
                                     </delta>
                                     <attributes>
-                                        <localNode><curbPresentAtStepOff/>
+                                        <localNode><roundedCapStyleB/>
                                         </localNode>
-                                        <disabled><taperToRight/>
+                                        <disabled><mergingLaneRight/>
                                         </disabled>
-                                        <enabled><midBlockCurbPresent/>
+                                        <enabled><taperToCenterLine/>
                                         </enabled>
                                         <data>
-                                            <laneCrownPointRight>75</laneCrownPointRight>
+                                            <laneAngle>-4</laneAngle>
                                         </data>
-                                        <dWidth>70</dWidth>
-                                        <dElevation>-368</dElevation>
+                                        <dWidth>-455</dWidth>
+                                        <dElevation>-284</dElevation>
                                     </attributes>
                                 </NodeXY>
                             </nodes>
@@ -93,20 +93,20 @@
                         <connectsTo>
                             <Connection>
                                 <connectingLane>
-                                    <lane>251</lane>
-                                    <maneuver>011100100101</maneuver>
+                                    <lane>38</lane>
+                                    <maneuver>000010001101</maneuver>
                                 </connectingLane>
                                 <remoteIntersection>
-                                    <region>21521</region>
-                                    <id>58577</id>
+                                    <region>16394</region>
+                                    <id>24499</id>
                                 </remoteIntersection>
-                                <signalGroup>139</signalGroup>
-                                <userClass>230</userClass>
-                                <connectionID>223</connectionID>
+                                <signalGroup>104</signalGroup>
+                                <userClass>191</userClass>
+                                <connectionID>112</connectionID>
                             </Connection>
                         </connectsTo>
                         <overlays>
-                            <LaneID>70</LaneID>
+                            <LaneID>140</LaneID>
                         </overlays>
                     </GenericLane>
                 </laneSet>
@@ -116,99 +116,67 @@
             <RoadSegment>
                 <name>Sed ut p</name>
                 <id>
-                    <region>24701</region>
-                    <id>15575</id>
+                    <region>55837</region>
+                    <id>17959</id>
                 </id>
-                <revision>0</revision>
+                <revision>38</revision>
                 <refPoint>
-                    <lat>793112133</lat>
-                    <long>-257184317</long>
-                    <elevation>37138</elevation>
+                    <lat>13585325</lat>
+                    <long>647150053</long>
+                    <elevation>14271</elevation>
                 </refPoint>
-                <laneWidth>26852</laneWidth>
+                <laneWidth>20413</laneWidth>
                 <speedLimits>
                     <RegulatorySpeedLimit>
-                        <type><maxSpeedInConstructionZone/></type>
-                        <speed>7946</speed>
+                        <type><vehicleMinSpeed/></type>
+                        <speed>4877</speed>
                     </RegulatorySpeedLimit>
                 </speedLimits>
                 <roadLaneSet>
                     <GenericLane>
-                        <laneID>115</laneID>
+                        <laneID>246</laneID>
                         <name>Sed ut p</name>
-                        <ingressApproach>7</ingressApproach>
-                        <egressApproach>0</egressApproach>
+                        <ingressApproach>1</ingressApproach>
+                        <egressApproach>1</egressApproach>
                         <laneAttributes>
                             <directionalUse>10</directionalUse>
-                            <sharedWith>0101110010</sharedWith>
+                            <sharedWith>1100000001</sharedWith>
                             <laneType>
-                                <crosswalk>1001101000110011</crosswalk>
+                                <parking>1000110101010011</parking>
                             </laneType>
                         </laneAttributes>
-                        <maneuvers>001000001011</maneuvers>
+                        <maneuvers>101110011110</maneuvers>
                         <nodeList>
-                            <nodes>
-                                <NodeXY>
-                                    <delta>
-                                        <node-XY1>
-                                            <x>-170</x>
-                                            <y>19</y>
-                                        </node-XY1>
-                                    </delta>
-                                    <attributes>
-                                        <localNode><reserved/>
-                                        </localNode>
-                                        <disabled><bikeBoxInFront/>
-                                        </disabled>
-                                        <enabled><turnOutPointOnRight/>
-                                        </enabled>
-                                        <data>
-                                            <laneCrownPointRight>80</laneCrownPointRight>
-                                        </data>
-                                        <dWidth>-156</dWidth>
-                                        <dElevation>181</dElevation>
-                                    </attributes>
-                                </NodeXY>
-                                <NodeXY>
-                                    <delta>
-                                        <node-XY6>
-                                            <x>8209</x>
-                                            <y>14769</y>
-                                        </node-XY6>
-                                    </delta>
-                                    <attributes>
-                                        <localNode><stopLine/>
-                                        </localNode>
-                                        <disabled><parallelParking/>
-                                        </disabled>
-                                        <enabled><taperToCenterLine/>
-                                        </enabled>
-                                        <data>
-                                            <laneCrownPointRight>106</laneCrownPointRight>
-                                        </data>
-                                        <dWidth>-490</dWidth>
-                                        <dElevation>-368</dElevation>
-                                    </attributes>
-                                </NodeXY>
-                            </nodes>
+                            <computed>
+                                <referenceLaneId>93</referenceLaneId>
+                                <offsetXaxis>
+                                    <large>31072</large>
+                                </offsetXaxis>
+                                <offsetYaxis>
+                                    <large>-15640</large>
+                                </offsetYaxis>
+                                <rotateXY>11670</rotateXY>
+                                <scaleXaxis>51</scaleXaxis>
+                                <scaleYaxis>-1306</scaleYaxis>
+                            </computed>
                         </nodeList>
                         <connectsTo>
                             <Connection>
                                 <connectingLane>
-                                    <lane>141</lane>
-                                    <maneuver>111001101110</maneuver>
+                                    <lane>239</lane>
+                                    <maneuver>101011010111</maneuver>
                                 </connectingLane>
                                 <remoteIntersection>
-                                    <region>24341</region>
-                                    <id>4302</id>
+                                    <region>64842</region>
+                                    <id>36714</id>
                                 </remoteIntersection>
-                                <signalGroup>8</signalGroup>
-                                <userClass>84</userClass>
-                                <connectionID>16</connectionID>
+                                <signalGroup>242</signalGroup>
+                                <userClass>144</userClass>
+                                <connectionID>214</connectionID>
                             </Connection>
                         </connectsTo>
                         <overlays>
-                            <LaneID>197</LaneID>
+                            <LaneID>140</LaneID>
                         </overlays>
                     </GenericLane>
                 </roadLaneSet>

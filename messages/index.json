@@ -19,7 +19,7 @@
     "version": "CAM (ETSI EN 302 637-2 v1.4.1)",
     "ref": "_Cam_v2",
     "path": "full/CAM/cam",
-    "bytes": 72,
+    "bytes": 60,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "ok",
@@ -47,7 +47,7 @@
     "version": "CAM (ETSI EN 302 637-2 v1.4.1)",
     "ref": "_Cam_v2",
     "path": "random/CAM/cam-2",
-    "bytes": 50,
+    "bytes": 27,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "ok",
@@ -61,7 +61,7 @@
     "version": "CAM (ETSI EN 302 637-2 v1.4.1)",
     "ref": "_Cam_v2",
     "path": "random/CAM/cam-3",
-    "bytes": 44,
+    "bytes": 66,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "ok",
@@ -75,10 +75,10 @@
     "version": "CAM (ETSI EN 302 637-2 v1.4.1)",
     "ref": "_Cam_v2",
     "path": "broken/CAM/cam-truncated",
-    "bytes": 36,
+    "bytes": 30,
     "broken": "truncated",
-    "failurePath": "CAM.cam.camParameters.highFrequencyContainer.basicVehicleContainerHighFrequency.curvature.curvatureValue",
-    "failureBit": 285
+    "failurePath": "CAM.cam.camParameters.highFrequencyContainer.rsuContainerHighFrequency.protectedCommunicationZonesRSU[0].expiryTime",
+    "failureBit": 212
   },
   {
     "case": "minimal",
@@ -100,7 +100,7 @@
     "version": "CAM 2.3.1 (ETSI TS 103 900)",
     "ref": "_Cam_v2_3",
     "path": "full/CAM/cam-2.3.1",
-    "bytes": 105,
+    "bytes": 89,
     "asn1cDiffers": true,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -114,7 +114,7 @@
     "version": "CAM 2.3.1 (ETSI TS 103 900)",
     "ref": "_Cam_v2_3",
     "path": "random/CAM/cam-2.3.1-1",
-    "bytes": 87,
+    "bytes": 56,
     "asn1cDiffers": true,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -128,7 +128,7 @@
     "version": "CAM 2.3.1 (ETSI TS 103 900)",
     "ref": "_Cam_v2_3",
     "path": "random/CAM/cam-2.3.1-2",
-    "bytes": 63,
+    "bytes": 50,
     "asn1cDiffers": true,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -142,7 +142,7 @@
     "version": "CAM 2.3.1 (ETSI TS 103 900)",
     "ref": "_Cam_v2_3",
     "path": "random/CAM/cam-2.3.1-3",
-    "bytes": 60,
+    "bytes": 47,
     "asn1cDiffers": true,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -186,10 +186,10 @@
     "version": "CAM 2.3.1 (ETSI TS 103 900)",
     "ref": "_Cam_v2_3",
     "path": "broken/CAM/cam-2.3.1-truncated",
-    "bytes": 52,
+    "bytes": 44,
     "broken": "truncated",
-    "failurePath": "CAM.cam.camParameters.highFrequencyContainer.basicVehicleContainerHighFrequency.cenDsrcTollingZone.protectedZoneLatitude",
-    "failureBit": 387
+    "failurePath": "CAM.cam.camParameters.highFrequencyContainer.rsuContainerHighFrequency.protectedCommunicationZonesRSU[0].protectedZoneId",
+    "failureBit": 333
   },
   {
     "case": "minimal",
@@ -211,7 +211,7 @@
     "version": "CPM 2.1.1 (ETSI TS 103 324)",
     "ref": "_Cpm_v1_1",
     "path": "full/CPM/cpm-2.1.1",
-    "bytes": 50,
+    "bytes": 38,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -225,7 +225,7 @@
     "version": "CPM 2.1.1 (ETSI TS 103 324)",
     "ref": "_Cpm_v1_1",
     "path": "random/CPM/cpm-2.1.1-1",
-    "bytes": 31,
+    "bytes": 33,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -239,7 +239,7 @@
     "version": "CPM 2.1.1 (ETSI TS 103 324)",
     "ref": "_Cpm_v1_1",
     "path": "random/CPM/cpm-2.1.1-2",
-    "bytes": 50,
+    "bytes": 63,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -253,7 +253,7 @@
     "version": "CPM 2.1.1 (ETSI TS 103 324)",
     "ref": "_Cpm_v1_1",
     "path": "random/CPM/cpm-2.1.1-3",
-    "bytes": 38,
+    "bytes": 43,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -307,10 +307,10 @@
     "version": "CPM 2.1.1 (ETSI TS 103 324)",
     "ref": "_Cpm_v1_1",
     "path": "broken/CPM/cpm-2.1.1-truncated",
-    "bytes": 25,
+    "bytes": 19,
     "broken": "truncated",
-    "failurePath": "CollectivePerceptionMessage.payload.managementContainer.referencePosition.altitude.altitudeValue",
-    "failureBit": 193
+    "failurePath": "CollectivePerceptionMessage.payload.managementContainer.referencePosition.longitude",
+    "failureBit": 125
   },
   {
     "case": "minimal",
@@ -332,7 +332,7 @@
     "version": "DENM 2.2.1 (ETSI TS 103 831)",
     "ref": "_Denm_v2_2",
     "path": "full/DENM/denm-2.2.1",
-    "bytes": 392,
+    "bytes": 377,
     "asn1cDiffers": true,
     "checks": {
       "asn1tools-uper": "ok",
@@ -346,7 +346,7 @@
     "version": "DENM 2.2.1 (ETSI TS 103 831)",
     "ref": "_Denm_v2_2",
     "path": "random/DENM/denm-2.2.1-1",
-    "bytes": 43,
+    "bytes": 45,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "ok",
@@ -360,8 +360,8 @@
     "version": "DENM 2.2.1 (ETSI TS 103 831)",
     "ref": "_Denm_v2_2",
     "path": "random/DENM/denm-2.2.1-2",
-    "bytes": 43,
-    "asn1cDiffers": false,
+    "bytes": 83,
+    "asn1cDiffers": true,
     "checks": {
       "asn1tools-uper": "ok",
       "asn1tools-jer": "ok",
@@ -374,8 +374,8 @@
     "version": "DENM 2.2.1 (ETSI TS 103 831)",
     "ref": "_Denm_v2_2",
     "path": "random/DENM/denm-2.2.1-3",
-    "bytes": 60,
-    "asn1cDiffers": true,
+    "bytes": 43,
+    "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "ok",
       "asn1tools-jer": "ok",
@@ -388,10 +388,10 @@
     "version": "DENM 2.2.1 (ETSI TS 103 831)",
     "ref": "_Denm_v2_2",
     "path": "broken/DENM/denm-2.2.1-truncated",
-    "bytes": 196,
+    "bytes": 188,
     "broken": "truncated",
-    "failurePath": "DENM.denm.alacarte.roadWorks.recommendedPath[0].positionConfidenceEllipse.semiMajorConfidence",
-    "failureBit": 1557
+    "failurePath": "DENM.denm.alacarte.roadWorks.recommendedPath",
+    "failureBit": 1504
   },
   {
     "case": "minimal",
@@ -413,10 +413,10 @@
     "version": "DENM 2.3.1 (ETSI TS 103 831)",
     "ref": "_Denm_v2_3",
     "path": "full/DENM/denm-2.3.1",
-    "bytes": 376,
+    "bytes": 381,
     "asn1cDiffers": true,
     "checks": {
-      "asn1tools-uper": "cannot decode: DENM.denm.location.ExtensionAddition.predictedPaths.pathPredicted.pathDeltaTime:",
+      "asn1tools-uper": "cannot decode: DENM.denm.location.ExtensionAddition.predictedPaths.pathPredicted: out of data (",
       "asn1tools-jer": "not checked",
       "vanetza-asn1c": "ok"
     }
@@ -427,20 +427,6 @@
     "version": "DENM 2.3.1 (ETSI TS 103 831)",
     "ref": "_Denm_v2_3",
     "path": "random/DENM/denm-2.3.1-1",
-    "bytes": 70,
-    "asn1cDiffers": false,
-    "checks": {
-      "asn1tools-uper": "ok",
-      "asn1tools-jer": "ok",
-      "vanetza-asn1c": "ok"
-    }
-  },
-  {
-    "case": "random",
-    "type": "DENM",
-    "version": "DENM 2.3.1 (ETSI TS 103 831)",
-    "ref": "_Denm_v2_3",
-    "path": "random/DENM/denm-2.3.1-2",
     "bytes": 43,
     "asn1cDiffers": false,
     "checks": {
@@ -454,12 +440,26 @@
     "type": "DENM",
     "version": "DENM 2.3.1 (ETSI TS 103 831)",
     "ref": "_Denm_v2_3",
-    "path": "random/DENM/denm-2.3.1-3",
-    "bytes": 85,
+    "path": "random/DENM/denm-2.3.1-2",
+    "bytes": 75,
     "asn1cDiffers": false,
     "checks": {
-      "asn1tools-uper": "cannot decode: DENM.denm.location.ExtensionAddition.predictedPaths.pathPredicted.deltaAltitude:",
-      "asn1tools-jer": "not checked",
+      "asn1tools-uper": "ok",
+      "asn1tools-jer": "ok",
+      "vanetza-asn1c": "ok"
+    }
+  },
+  {
+    "case": "random",
+    "type": "DENM",
+    "version": "DENM 2.3.1 (ETSI TS 103 831)",
+    "ref": "_Denm_v2_3",
+    "path": "random/DENM/denm-2.3.1-3",
+    "bytes": 58,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "ok",
+      "asn1tools-jer": "ok",
       "vanetza-asn1c": "ok"
     }
   },
@@ -496,10 +496,10 @@
     "version": "DENM 2.3.1 (ETSI TS 103 831)",
     "ref": "_Denm_v2_3",
     "path": "broken/DENM/denm-2.3.1-truncated",
-    "bytes": 188,
+    "bytes": 190,
     "broken": "truncated",
-    "failurePath": "DENM.denm.alacarte.roadWorks.recommendedPath[0].latitude",
-    "failureBit": 1503
+    "failurePath": "DENM.denm.alacarte.roadWorks.incidentIndication.ccAndScc",
+    "failureBit": 1521
   },
   {
     "case": "minimal",
@@ -521,7 +521,7 @@
     "version": "IVIM v2 (ETSI TS 103 301)",
     "ref": "_Ivim_v2",
     "path": "full/IVIM/ivim-v2",
-    "bytes": 98,
+    "bytes": 81,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -535,7 +535,7 @@
     "version": "IVIM v2 (ETSI TS 103 301)",
     "ref": "_Ivim_v2",
     "path": "random/IVIM/ivim-v2-1",
-    "bytes": 33,
+    "bytes": 32,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -549,7 +549,7 @@
     "version": "IVIM v2 (ETSI TS 103 301)",
     "ref": "_Ivim_v2",
     "path": "random/IVIM/ivim-v2-2",
-    "bytes": 27,
+    "bytes": 86,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -563,7 +563,7 @@
     "version": "IVIM v2 (ETSI TS 103 301)",
     "ref": "_Ivim_v2",
     "path": "random/IVIM/ivim-v2-3",
-    "bytes": 106,
+    "bytes": 28,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -615,10 +615,10 @@
     "version": "IVIM v2 (ETSI TS 103 301)",
     "ref": "_Ivim_v2",
     "path": "broken/IVIM/ivim-v2-truncated",
-    "bytes": 49,
+    "bytes": 40,
     "broken": "truncated",
-    "failurePath": "IVIM.ivi.optional[0].rcc[0].laneConfiguration[0].validity.month-day.dateRangeEndMonthDay.day",
-    "failureBit": 390
+    "failurePath": "IVIM.ivi.optional",
+    "failureBit": 321
   },
   {
     "case": "minimal",
@@ -640,7 +640,7 @@
     "version": "MAPEM v2 (ETSI TS 103 301)",
     "ref": "_Mapem_v2",
     "path": "full/MAPEM/mapem-v2",
-    "bytes": 214,
+    "bytes": 199,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -654,7 +654,7 @@
     "version": "MAPEM v2 (ETSI TS 103 301)",
     "ref": "_Mapem_v2",
     "path": "random/MAPEM/mapem-v2-1",
-    "bytes": 89,
+    "bytes": 39,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -668,7 +668,7 @@
     "version": "MAPEM v2 (ETSI TS 103 301)",
     "ref": "_Mapem_v2",
     "path": "random/MAPEM/mapem-v2-2",
-    "bytes": 9,
+    "bytes": 8,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -682,7 +682,7 @@
     "version": "MAPEM v2 (ETSI TS 103 301)",
     "ref": "_Mapem_v2",
     "path": "random/MAPEM/mapem-v2-3",
-    "bytes": 143,
+    "bytes": 102,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -742,10 +742,10 @@
     "version": "MAPEM v2 (ETSI TS 103 301)",
     "ref": "_Mapem_v2",
     "path": "broken/MAPEM/mapem-v2-truncated",
-    "bytes": 107,
+    "bytes": 99,
     "broken": "truncated",
-    "failurePath": "MAPEM.map.roadSegments[0].id.region",
-    "failureBit": 845
+    "failurePath": "MAPEM.map.roadSegments[0].name",
+    "failureBit": 793
   },
   {
     "case": "minimal",
@@ -781,7 +781,7 @@
     "version": "SPATEM v2 (ETSI TS 103 301)",
     "ref": "_Spatem_v2",
     "path": "random/SPATEM/spatem-v2-1",
-    "bytes": 128,
+    "bytes": 45,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -795,7 +795,7 @@
     "version": "SPATEM v2 (ETSI TS 103 301)",
     "ref": "_Spatem_v2",
     "path": "random/SPATEM/spatem-v2-2",
-    "bytes": 26,
+    "bytes": 17,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -809,7 +809,7 @@
     "version": "SPATEM v2 (ETSI TS 103 301)",
     "ref": "_Spatem_v2",
     "path": "random/SPATEM/spatem-v2-3",
-    "bytes": 59,
+    "bytes": 26,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -878,7 +878,7 @@
     "version": "SREM v2 (ETSI TS 103 301)",
     "ref": "_Srem_v2",
     "path": "full/SREM/srem-v2",
-    "bytes": 70,
+    "bytes": 71,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -892,7 +892,7 @@
     "version": "SREM v2 (ETSI TS 103 301)",
     "ref": "_Srem_v2",
     "path": "random/SREM/srem-v2-1",
-    "bytes": 36,
+    "bytes": 18,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -906,7 +906,7 @@
     "version": "SREM v2 (ETSI TS 103 301)",
     "ref": "_Srem_v2",
     "path": "random/SREM/srem-v2-2",
-    "bytes": 44,
+    "bytes": 26,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -920,7 +920,7 @@
     "version": "SREM v2 (ETSI TS 103 301)",
     "ref": "_Srem_v2",
     "path": "random/SREM/srem-v2-3",
-    "bytes": 53,
+    "bytes": 34,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -973,7 +973,7 @@
     "bytes": 35,
     "broken": "truncated",
     "failurePath": "SREM.srm.requestor.type.iso3883",
-    "failureBit": 282
+    "failureBit": 283
   },
   {
     "case": "minimal",
@@ -1009,7 +1009,7 @@
     "version": "SSEM v2 (ETSI TS 103 301)",
     "ref": "_Ssem_v2",
     "path": "random/SSEM/ssem-v2-1",
-    "bytes": 29,
+    "bytes": 24,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -1023,7 +1023,7 @@
     "version": "SSEM v2 (ETSI TS 103 301)",
     "ref": "_Ssem_v2",
     "path": "random/SSEM/ssem-v2-2",
-    "bytes": 16,
+    "bytes": 66,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -1037,7 +1037,7 @@
     "version": "SSEM v2 (ETSI TS 103 301)",
     "ref": "_Ssem_v2",
     "path": "random/SSEM/ssem-v2-3",
-    "bytes": 37,
+    "bytes": 24,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -1083,8 +1083,8 @@
     "path": "broken/SSEM/ssem-v2-truncated",
     "bytes": 20,
     "broken": "truncated",
-    "failurePath": "SSEM.ssm.status[0].sigStatus[0].requester.id.stationID",
-    "failureBit": 158
+    "failurePath": "SSEM.ssm.status[0].sigStatus[0].requester.id.entityID",
+    "failureBit": 161
   },
   {
     "case": "minimal",
@@ -1106,7 +1106,7 @@
     "version": "VAM 2.3.1 (ETSI TS 103 300-3)",
     "ref": "_Vam_v3_1",
     "path": "full/VAM/vam-2.3.1",
-    "bytes": 134,
+    "bytes": 139,
     "asn1cDiffers": true,
     "checks": {
       "asn1tools-uper": "ok",
@@ -1120,7 +1120,7 @@
     "version": "VAM 2.3.1 (ETSI TS 103 300-3)",
     "ref": "_Vam_v3_1",
     "path": "random/VAM/vam-2.3.1-1",
-    "bytes": 41,
+    "bytes": 50,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "ok",
@@ -1134,7 +1134,7 @@
     "version": "VAM 2.3.1 (ETSI TS 103 300-3)",
     "ref": "_Vam_v3_1",
     "path": "random/VAM/vam-2.3.1-2",
-    "bytes": 41,
+    "bytes": 48,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "ok",
@@ -1148,7 +1148,7 @@
     "version": "VAM 2.3.1 (ETSI TS 103 300-3)",
     "ref": "_Vam_v3_1",
     "path": "random/VAM/vam-2.3.1-3",
-    "bytes": 41,
+    "bytes": 40,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "ok",
@@ -1186,9 +1186,9 @@
     "version": "VAM 2.3.1 (ETSI TS 103 300-3)",
     "ref": "_Vam_v3_1",
     "path": "broken/VAM/vam-2.3.1-truncated",
-    "bytes": 67,
+    "bytes": 69,
     "broken": "truncated",
-    "failurePath": "VAM.vam.vamParameters.vruLowFrequencyContainer.exteriorLights.vruSpecific",
-    "failureBit": 537
+    "failurePath": "VAM.vam.vamParameters.vruLowFrequencyContainer.sizeClass",
+    "failureBit": 551
   }
 ]

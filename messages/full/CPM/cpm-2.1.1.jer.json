@@ -2,62 +2,49 @@
   "its_header": {
     "protocolVersion": 2,
     "messageId": 14,
-    "stationId": 3610413383
+    "stationId": 2740558919
   },
   "payload": {
     "managementContainer": {
-      "referenceTime": 1270648896677,
+      "referenceTime": 735822671828,
       "referencePosition": {
-        "latitude": 205108777,
-        "longitude": 581075545,
+        "latitude": 820649674,
+        "longitude": -1021040982,
         "positionConfidenceEllipse": {
-          "semiMajorConfidence": 2057,
-          "semiMinorConfidence": 1075,
-          "semiMajorOrientation": 2415
+          "semiMajorConfidence": 3326,
+          "semiMinorConfidence": 185,
+          "semiMajorOrientation": 2194
         },
         "altitude": {
-          "altitudeValue": 52017,
-          "altitudeConfidence": "alt-000-02"
+          "altitudeValue": -57695,
+          "altitudeConfidence": "alt-002-00"
         }
       },
       "segmentationInfo": {
-        "totalMsgNo": 4,
-        "thisMsgNo": 5
+        "totalMsgNo": 6,
+        "thisMsgNo": 6
       },
       "messageRateRange": {
         "messageRateMin": {
-          "mantissa": 2,
-          "exponent": -1
+          "mantissa": 72,
+          "exponent": -2
         },
         "messageRateMax": {
-          "mantissa": 26,
-          "exponent": -3
+          "mantissa": 76,
+          "exponent": -2
         }
       }
     },
     "cpmContainers": [
       {
-        "sensorInformationContainer": [
-          {
-            "sensorId": 40,
-            "sensorType": 24,
-            "perceptionRegionShape": {
-              "rectangular": {
-                "centerPoint": {
-                  "xCoordinate": 3869,
-                  "yCoordinate": -16160,
-                  "zCoordinate": -10173
-                },
-                "semiLength": 3488,
-                "semiBreadth": 155,
-                "orientation": 1237,
-                "height": 3162
-              }
-            },
-            "perceptionRegionConfidence": 97,
-            "shadowingApplies": true
+        "originatingRsuContainer": {
+          "mapReference": {
+            "roadsegment": {
+              "region": 7915,
+              "id": 63231
+            }
           }
-        ]
+        }
       }
     ]
   }

@@ -3,31 +3,90 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageId>1</messageId>
-        <stationId>2534953245</stationId>
+        <stationId>1922642981</stationId>
     </header>
     <denm>
         <management>
             <actionId>
-                <originatingStationId>2999603702</originatingStationId>
-                <sequenceNumber>15529</sequenceNumber>
+                <originatingStationId>2493812334</originatingStationId>
+                <sequenceNumber>17197</sequenceNumber>
             </actionId>
-            <detectionTime>1718519869782</detectionTime>
-            <referenceTime>3114262393944</referenceTime>
+            <detectionTime>1585347985211</detectionTime>
+            <referenceTime>2366737392197</referenceTime>
             <eventPosition>
-                <latitude>665837376</latitude>
-                <longitude>-1426591973</longitude>
+                <latitude>-402210426</latitude>
+                <longitude>-53803787</longitude>
                 <positionConfidenceEllipse>
-                    <semiMajorConfidence>19</semiMajorConfidence>
-                    <semiMinorConfidence>2985</semiMinorConfidence>
-                    <semiMajorOrientation>556</semiMajorOrientation>
+                    <semiMajorConfidence>2074</semiMajorConfidence>
+                    <semiMinorConfidence>3533</semiMinorConfidence>
+                    <semiMajorOrientation>2495</semiMajorOrientation>
                 </positionConfidenceEllipse>
                 <altitude>
-                    <altitudeValue>453433</altitudeValue>
-                    <altitudeConfidence><alt-200-00/></altitudeConfidence>
+                    <altitudeValue>-79562</altitudeValue>
+                    <altitudeConfidence><alt-000-10/></altitudeConfidence>
                 </altitude>
             </eventPosition>
-            <validityDuration>67946</validityDuration>
-            <stationType>230</stationType>
+            <trafficDirection><upstreamTraffic/></trafficDirection>
+            <validityDuration>60338</validityDuration>
+            <stationType>151</stationType>
         </management>
+        <location>
+            <eventSpeed>
+                <speedValue>7369</speedValue>
+                <speedConfidence>45</speedConfidence>
+            </eventSpeed>
+            <eventPositionHeading>
+                <value>3153</value>
+                <confidence>121</confidence>
+            </eventPositionHeading>
+            <detectionZonesToEventPosition>
+                <Path>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>-31761</deltaLatitude>
+                            <deltaLongitude>108071</deltaLongitude>
+                            <deltaAltitude>2453</deltaAltitude>
+                        </pathPosition>
+                    </PathPoint>
+                </Path>
+                <Path></Path>
+                <Path>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>-107875</deltaLatitude>
+                            <deltaLongitude>80693</deltaLongitude>
+                            <deltaAltitude>-3308</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>31792</pathDeltaTime>
+                    </PathPoint>
+                </Path>
+            </detectionZonesToEventPosition>
+            <linkedIvims>
+                <IvimReference>
+                    <serviceProviderId>
+                        <countryCode>1100111011</countryCode>
+                        <providerIdentifier>8471</providerIdentifier>
+                    </serviceProviderId>
+                    <iviIdentificationNumber>12446</iviIdentificationNumber>
+                </IvimReference>
+                <IvimReference>
+                    <serviceProviderId>
+                        <countryCode>1101001011</countryCode>
+                        <providerIdentifier>16301</providerIdentifier>
+                    </serviceProviderId>
+                    <iviIdentificationNumber>7667</iviIdentificationNumber>
+                </IvimReference>
+            </linkedIvims>
+            <detectionZonesToSpecifiedEventPoint>
+                <PathExtended>
+                    <pointOfEventZone>16</pointOfEventZone>
+                    <path></path>
+                </PathExtended>
+                <PathExtended>
+                    <pointOfEventZone>18</pointOfEventZone>
+                    <path></path>
+                </PathExtended>
+            </detectionZonesToSpecifiedEventPoint>
+        </location>
     </denm>
 </DENM>

@@ -2,22 +2,91 @@
   "header": {
     "protocolVersion": 2,
     "messageID": 10,
-    "stationID": 1055807285
+    "stationID": 2130537648
   },
   "ssm": {
-    "second": 20347,
+    "second": 18644,
+    "sequenceNumber": 107,
     "status": [
       {
-        "sequenceNumber": 31,
+        "sequenceNumber": 95,
         "id": {
-          "id": 60816
+          "id": 61756
+        },
+        "sigStatus": [
+          {
+            "requester": {
+              "id": {
+                "stationID": 460716346
+              },
+              "request": 246,
+              "sequenceNumber": 97
+            },
+            "inboundOn": {
+              "connection": 133
+            },
+            "second": 60964,
+            "status": "watchOtherTraffic"
+          }
+        ]
+      },
+      {
+        "sequenceNumber": 118,
+        "id": {
+          "id": 45420
         },
         "sigStatus": [
           {
             "inboundOn": {
-              "lane": 0
+              "approach": 1
             },
-            "status": "granted"
+            "outboundOn": {
+              "lane": 34
+            },
+            "minute": 80868,
+            "second": 47879,
+            "duration": 2292,
+            "status": "unknown"
+          },
+          {
+            "requester": {
+              "id": {
+                "entityID": "6f7ea441"
+              },
+              "request": 32,
+              "sequenceNumber": 127
+            },
+            "inboundOn": {
+              "lane": 104
+            },
+            "outboundOn": {
+              "approach": 7
+            },
+            "second": 12981,
+            "status": "maxPresence"
+          },
+          {
+            "inboundOn": {
+              "connection": 199
+            },
+            "second": 35161,
+            "duration": 9247,
+            "status": "reserviceLocked"
+          }
+        ]
+      },
+      {
+        "sequenceNumber": 34,
+        "id": {
+          "region": 49768,
+          "id": 54106
+        },
+        "sigStatus": [
+          {
+            "inboundOn": {
+              "approach": 8
+            },
+            "status": "unknown"
           }
         ]
       }

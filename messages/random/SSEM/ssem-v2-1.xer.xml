@@ -3,38 +3,32 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageID>10</messageID>
-        <stationID>1782149344</stationID>
+        <stationID>1276923358</stationID>
     </header>
     <ssm>
-        <second>3804</second>
+        <second>61704</second>
         <status>
             <SignalStatus>
-                <sequenceNumber>67</sequenceNumber>
+                <sequenceNumber>6</sequenceNumber>
                 <id>
-                    <region>25845</region>
-                    <id>38792</id>
+                    <id>54985</id>
                 </id>
                 <sigStatus>
                     <SignalStatusPackage>
+                        <requester>
+                            <id>
+                                <entityID>cd06914d</entityID>
+                            </id>
+                            <request>143</request>
+                            <sequenceNumber>16</sequenceNumber>
+                            <typeData>
+                                <role><emergency/></role>
+                            </typeData>
+                        </requester>
                         <inboundOn>
-                            <connection>89</connection>
+                            <approach>8</approach>
                         </inboundOn>
-                        <second>10084</second>
-                        <status><maxPresence/></status>
-                    </SignalStatusPackage>
-                    <SignalStatusPackage>
-                        <inboundOn>
-                            <approach>7</approach>
-                        </inboundOn>
-                        <second>65270</second>
-                        <duration>61507</duration>
-                        <status><requested/></status>
-                    </SignalStatusPackage>
-                    <SignalStatusPackage>
-                        <inboundOn>
-                            <lane>186</lane>
-                        </inboundOn>
-                        <status><maxPresence/></status>
+                        <status><unknown/></status>
                     </SignalStatusPackage>
                 </sigStatus>
             </SignalStatus>

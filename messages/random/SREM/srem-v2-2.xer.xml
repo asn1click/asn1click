@@ -3,40 +3,31 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageID>9</messageID>
-        <stationID>58234325</stationID>
+        <stationID>2719305047</stationID>
     </header>
     <srm>
-        <second>44606</second>
+        <timeStamp>192028</timeStamp>
+        <second>47422</second>
         <requests>
             <SignalRequestPackage>
                 <request>
                     <id>
-                        <id>27770</id>
+                        <region>44388</region>
+                        <id>56224</id>
                     </id>
-                    <requestID>95</requestID>
-                    <requestType><priorityRequest/></requestType>
+                    <requestID>174</requestID>
+                    <requestType><priorityCancellation/></requestType>
                     <inBoundLane>
-                        <approach>2</approach>
+                        <lane>135</lane>
                     </inBoundLane>
-                    <outBoundLane>
-                        <lane>117</lane>
-                    </outBoundLane>
                 </request>
-                <minute>2934</minute>
             </SignalRequestPackage>
         </requests>
         <requestor>
             <id>
-                <entityID>8d6000d9</entityID>
+                <stationID>555475463</stationID>
             </id>
-            <position>
-                <position>
-                    <lat>858222795</lat>
-                    <long>-897826541</long>
-                </position>
-            </position>
-            <name>Sed ut pers</name>
-            <transitSchedule>0</transitSchedule>
+            <transitSchedule>14</transitSchedule>
         </requestor>
     </srm>
 </SREM>

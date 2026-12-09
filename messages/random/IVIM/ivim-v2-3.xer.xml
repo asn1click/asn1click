@@ -3,107 +3,26 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageID>6</messageID>
-        <stationID>4076133188</stationID>
+        <stationID>4053351412</stationID>
     </header>
     <ivi>
         <mandatory>
             <serviceProviderId>
-                <countryCode>1100011001</countryCode>
-                <providerIdentifier>7610</providerIdentifier>
+                <countryCode>0011000011</countryCode>
+                <providerIdentifier>7739</providerIdentifier>
             </serviceProviderId>
-            <iviIdentificationNumber>13703</iviIdentificationNumber>
-            <timeStamp>342262533982</timeStamp>
-            <iviStatus>5</iviStatus>
+            <iviIdentificationNumber>8916</iviIdentificationNumber>
+            <iviStatus>0</iviStatus>
             <connectedDenms>
                 <ActionID>
-                    <originatingStationID>2144307988</originatingStationID>
-                    <sequenceNumber>19862</sequenceNumber>
+                    <originatingStationID>2939066780</originatingStationID>
+                    <sequenceNumber>12472</sequenceNumber>
                 </ActionID>
                 <ActionID>
-                    <originatingStationID>2061503662</originatingStationID>
-                    <sequenceNumber>56302</sequenceNumber>
-                </ActionID>
-                <ActionID>
-                    <originatingStationID>957150935</originatingStationID>
-                    <sequenceNumber>40327</sequenceNumber>
+                    <originatingStationID>216379197</originatingStationID>
+                    <sequenceNumber>43817</sequenceNumber>
                 </ActionID>
             </connectedDenms>
         </mandatory>
-        <optional>
-            <glc>
-                <referencePosition>
-                    <latitude>774817557</latitude>
-                    <longitude>-1778581409</longitude>
-                    <positionConfidenceEllipse>
-                        <semiMajorConfidence>2335</semiMajorConfidence>
-                        <semiMinorConfidence>151</semiMinorConfidence>
-                        <semiMajorOrientation>174</semiMajorOrientation>
-                    </positionConfidenceEllipse>
-                    <altitude>
-                        <altitudeValue>517907</altitudeValue>
-                        <altitudeConfidence><alt-100-00/></altitudeConfidence>
-                    </altitude>
-                </referencePosition>
-                <referencePositionTime>2600216946799</referencePositionTime>
-                <referencePositionHeading>
-                    <headingValue>933</headingValue>
-                    <headingConfidence>41</headingConfidence>
-                </referencePositionHeading>
-                <parts>
-                    <GlcPart>
-                        <zoneId>18</zoneId>
-                        <zoneHeading>1057</zoneHeading>
-                    </GlcPart>
-                </parts>
-            </glc>
-            <mlc>
-                <reference>
-                    <roadsegment>
-                        <region>55672</region>
-                        <id>1756</id>
-                    </roadsegment>
-                </reference>
-                <parts>
-                    <MlcPart>
-                        <zoneId>29</zoneId>
-                        <laneIds>
-                            <LaneID>123</LaneID>
-                        </laneIds>
-                    </MlcPart>
-                    <MlcPart>
-                        <zoneId>4</zoneId>
-                    </MlcPart>
-                </parts>
-            </mlc>
-            <glc>
-                <referencePosition>
-                    <latitude>484626785</latitude>
-                    <longitude>119843863</longitude>
-                    <positionConfidenceEllipse>
-                        <semiMajorConfidence>129</semiMajorConfidence>
-                        <semiMinorConfidence>1511</semiMinorConfidence>
-                        <semiMajorOrientation>1392</semiMajorOrientation>
-                    </positionConfidenceEllipse>
-                    <altitude>
-                        <altitudeValue>741093</altitudeValue>
-                        <altitudeConfidence><alt-000-01/></altitudeConfidence>
-                    </altitude>
-                </referencePosition>
-                <referencePositionTime>1053841877389</referencePositionTime>
-                <parts>
-                    <GlcPart>
-                        <zoneId>4</zoneId>
-                        <zoneHeading>2946</zoneHeading>
-                        <zone>
-                            <computedSegment>
-                                <zoneId>9</zoneId>
-                                <laneNumber>11</laneNumber>
-                                <laneWidth>485</laneWidth>
-                            </computedSegment>
-                        </zone>
-                    </GlcPart>
-                </parts>
-            </glc>
-        </optional>
     </ivi>
 </IVIM>

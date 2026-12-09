@@ -2,23 +2,131 @@
   "header": {
     "protocolVersion": 2,
     "messageID": 6,
-    "stationID": 4070399285
+    "stationID": 3251453364
   },
   "ivi": {
     "mandatory": {
       "serviceProviderId": {
-        "countryCode": "B280",
-        "providerIdentifier": 14626
+        "countryCode": "2E80",
+        "providerIdentifier": 14719
       },
-      "iviIdentificationNumber": 11857,
-      "timeStamp": 125059904944,
-      "iviStatus": 3,
+      "iviIdentificationNumber": 15801,
+      "timeStamp": 1709334726984,
+      "validFrom": 1334280116478,
+      "iviStatus": 1,
       "connectedDenms": [
         {
-          "originatingStationID": 3100666789,
-          "sequenceNumber": 25306
+          "originatingStationID": 3514869461,
+          "sequenceNumber": 23807
         }
       ]
-    }
+    },
+    "optional": [
+      {
+        "giv": [
+          {
+            "its-Rrid": {
+              "content": 79
+            },
+            "driverAwarenessZoneIds": [
+              7
+            ],
+            "iviType": 7,
+            "laneStatus": 4,
+            "driverCharacteristics": 0,
+            "roadSignCodes": [
+              {
+                "code": {
+                  "itisCodes": 26482
+                }
+              }
+            ]
+          },
+          {
+            "its-Rrid": {
+              "extension": {
+                "extension": {
+                  "extension": 55152274
+                }
+              }
+            },
+            "driverAwarenessZoneIds": [
+              18
+            ],
+            "iviType": 6,
+            "iviPurpose": 0,
+            "vehicleCharacteristics": [
+              {
+                "tractor": {}
+              }
+            ],
+            "driverCharacteristics": 1,
+            "layoutId": 1,
+            "roadSignCodes": [
+              {
+                "code": {
+                  "iso14823": {
+                    "pictogramCode": {
+                      "serviceCategoryCode": {
+                        "publicFacilitiesPictogram": "publicFacilities"
+                      },
+                      "pictogramCategoryCode": {
+                        "nature": 2,
+                        "serialNumber": 32
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "extraText": [
+              {
+                "language": "6240",
+                "textContent": "Sed ut pers"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rcc": [
+          {
+            "relevanceZoneIds": [
+              19
+            ],
+            "roadType": "nonUrban-WithStructuralSeparationToOppositeLanes",
+            "laneConfiguration": [
+              {
+                "laneNumber": 2,
+                "direction": 1,
+                "laneType": 4,
+                "laneStatus": 1,
+                "detectionZoneIds": [
+                  4,
+                  29
+                ],
+                "relevanceZoneIds": [
+                  11
+                ],
+                "laneCharacteristics": {
+                  "zoneDefinitionAccuracy": 1,
+                  "existinglaneMarkingStatus": false,
+                  "newlaneMarkingColour": 7,
+                  "laneDelimitationLeft": 2,
+                  "laneDelimitationRight": 5,
+                  "mergingWith": 8
+                },
+                "laneSurfaceStaticCharacteristics": {
+                  "frictionCoefficient": 64,
+                  "material": 0,
+                  "wear": 3,
+                  "avBankingAngle": 9
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

@@ -3,98 +3,67 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageID>2</messageID>
-        <stationID>4068354116</stationID>
+        <stationID>4061079791</stationID>
     </header>
     <cam>
-        <generationDeltaTime>47986</generationDeltaTime>
+        <generationDeltaTime>40561</generationDeltaTime>
         <camParameters>
             <basicContainer>
-                <stationType>161</stationType>
+                <stationType>73</stationType>
                 <referencePosition>
-                    <latitude>159358055</latitude>
-                    <longitude>382748099</longitude>
+                    <latitude>-701810826</latitude>
+                    <longitude>729932385</longitude>
                     <positionConfidenceEllipse>
-                        <semiMajorConfidence>757</semiMajorConfidence>
-                        <semiMinorConfidence>3960</semiMinorConfidence>
-                        <semiMajorOrientation>3498</semiMajorOrientation>
+                        <semiMajorConfidence>2137</semiMajorConfidence>
+                        <semiMinorConfidence>3171</semiMinorConfidence>
+                        <semiMajorOrientation>1369</semiMajorOrientation>
                     </positionConfidenceEllipse>
                     <altitude>
-                        <altitudeValue>379154</altitudeValue>
-                        <altitudeConfidence><alt-001-00/></altitudeConfidence>
+                        <altitudeValue>613267</altitudeValue>
+                        <altitudeConfidence><alt-000-01/></altitudeConfidence>
                     </altitude>
                 </referencePosition>
             </basicContainer>
             <highFrequencyContainer>
-                <basicVehicleContainerHighFrequency>
-                    <heading>
-                        <headingValue>250</headingValue>
-                        <headingConfidence>51</headingConfidence>
-                    </heading>
-                    <speed>
-                        <speedValue>15863</speedValue>
-                        <speedConfidence>80</speedConfidence>
-                    </speed>
-                    <driveDirection><forward/></driveDirection>
-                    <vehicleLength>
-                        <vehicleLengthValue>531</vehicleLengthValue>
-                        <vehicleLengthConfidenceIndication><trailerPresentWithKnownLength/></vehicleLengthConfidenceIndication>
-                    </vehicleLength>
-                    <vehicleWidth>36</vehicleWidth>
-                    <longitudinalAcceleration>
-                        <longitudinalAccelerationValue>26</longitudinalAccelerationValue>
-                        <longitudinalAccelerationConfidence>50</longitudinalAccelerationConfidence>
-                    </longitudinalAcceleration>
-                    <curvature>
-                        <curvatureValue>-467</curvatureValue>
-                        <curvatureConfidence><outOfRange/></curvatureConfidence>
-                    </curvature>
-                    <curvatureCalculationMode><unavailable/></curvatureCalculationMode>
-                    <yawRate>
-                        <yawRateValue>13867</yawRateValue>
-                        <yawRateConfidence><outOfRange/></yawRateConfidence>
-                    </yawRate>
-                    <accelerationControl>1000011</accelerationControl>
-                    <lanePosition>10</lanePosition>
-                    <steeringWheelAngle>
-                        <steeringWheelAngleValue>342</steeringWheelAngleValue>
-                        <steeringWheelAngleConfidence>26</steeringWheelAngleConfidence>
-                    </steeringWheelAngle>
-                    <lateralAcceleration>
-                        <lateralAccelerationValue>157</lateralAccelerationValue>
-                        <lateralAccelerationConfidence>71</lateralAccelerationConfidence>
-                    </lateralAcceleration>
-                    <verticalAcceleration>
-                        <verticalAccelerationValue>82</verticalAccelerationValue>
-                        <verticalAccelerationConfidence>27</verticalAccelerationConfidence>
-                    </verticalAcceleration>
-                    <performanceClass>4</performanceClass>
-                    <cenDsrcTollingZone>
-                        <protectedZoneLatitude>754265582</protectedZoneLatitude>
-                        <protectedZoneLongitude>-1748109087</protectedZoneLongitude>
-                        <cenDsrcTollingZoneID>24939358</cenDsrcTollingZoneID>
-                    </cenDsrcTollingZone>
-                </basicVehicleContainerHighFrequency>
+                <rsuContainerHighFrequency>
+                    <protectedCommunicationZonesRSU>
+                        <ProtectedCommunicationZone>
+                            <protectedZoneType><permanentCenDsrcTolling/></protectedZoneType>
+                            <expiryTime>1178018133401</expiryTime>
+                            <protectedZoneLatitude>707463183</protectedZoneLatitude>
+                            <protectedZoneLongitude>758140865</protectedZoneLongitude>
+                            <protectedZoneRadius>184</protectedZoneRadius>
+                            <protectedZoneID>19658010</protectedZoneID>
+                        </ProtectedCommunicationZone>
+                    </protectedCommunicationZonesRSU>
+                </rsuContainerHighFrequency>
             </highFrequencyContainer>
             <lowFrequencyContainer>
                 <basicVehicleContainerLowFrequency>
-                    <vehicleRole><safetyCar/></vehicleRole>
-                    <exteriorLights>00110101</exteriorLights>
+                    <vehicleRole><taxi/></vehicleRole>
+                    <exteriorLights>00000110</exteriorLights>
                     <pathHistory>
                         <PathPoint>
                             <pathPosition>
-                                <deltaLatitude>97534</deltaLatitude>
-                                <deltaLongitude>98561</deltaLongitude>
-                                <deltaAltitude>-11054</deltaAltitude>
+                                <deltaLatitude>39732</deltaLatitude>
+                                <deltaLongitude>-7432</deltaLongitude>
+                                <deltaAltitude>-2154</deltaAltitude>
                             </pathPosition>
-                            <pathDeltaTime>29160</pathDeltaTime>
+                            <pathDeltaTime>58469</pathDeltaTime>
                         </PathPoint>
                     </pathHistory>
                 </basicVehicleContainerLowFrequency>
             </lowFrequencyContainer>
             <specialVehicleContainer>
-                <rescueContainer>
+                <safetyCarContainer>
                     <lightBarSirenInUse>11</lightBarSirenInUse>
-                </rescueContainer>
+                    <incidentIndication>
+                        <causeCode>22</causeCode>
+                        <subCauseCode>174</subCauseCode>
+                    </incidentIndication>
+                    <trafficRule><passToRight/></trafficRule>
+                    <speedLimit>237</speedLimit>
+                </safetyCarContainer>
             </specialVehicleContainer>
         </camParameters>
     </cam>

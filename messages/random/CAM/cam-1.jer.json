@@ -2,55 +2,55 @@
   "header": {
     "protocolVersion": 2,
     "messageID": 2,
-    "stationID": 3238044600
+    "stationID": 3232647406
   },
   "cam": {
-    "generationDeltaTime": 61603,
+    "generationDeltaTime": 29412,
     "camParameters": {
       "basicContainer": {
-        "stationType": 100,
+        "stationType": 173,
         "referencePosition": {
-          "latitude": -19269168,
-          "longitude": 943513714,
+          "latitude": 798644000,
+          "longitude": 401982120,
           "positionConfidenceEllipse": {
-            "semiMajorConfidence": 1948,
-            "semiMinorConfidence": 978,
-            "semiMajorOrientation": 550
+            "semiMajorConfidence": 72,
+            "semiMinorConfidence": 1598,
+            "semiMajorOrientation": 3426
           },
           "altitude": {
-            "altitudeValue": 587478,
-            "altitudeConfidence": "alt-000-05"
+            "altitudeValue": -49195,
+            "altitudeConfidence": "alt-000-20"
           }
         }
       },
       "highFrequencyContainer": {
         "basicVehicleContainerHighFrequency": {
           "heading": {
-            "headingValue": 2625,
-            "headingConfidence": 29
+            "headingValue": 534,
+            "headingConfidence": 81
           },
           "speed": {
-            "speedValue": 13259,
-            "speedConfidence": 53
+            "speedValue": 11885,
+            "speedConfidence": 27
           },
           "driveDirection": "unavailable",
           "vehicleLength": {
-            "vehicleLengthValue": 357,
-            "vehicleLengthConfidenceIndication": "trailerPresentWithUnknownLength"
+            "vehicleLengthValue": 606,
+            "vehicleLengthConfidenceIndication": "trailerPresentWithKnownLength"
           },
-          "vehicleWidth": 1,
+          "vehicleWidth": 19,
           "longitudinalAcceleration": {
-            "longitudinalAccelerationValue": 40,
-            "longitudinalAccelerationConfidence": 82
+            "longitudinalAccelerationValue": 158,
+            "longitudinalAccelerationConfidence": 22
           },
           "curvature": {
-            "curvatureValue": 846,
-            "curvatureConfidence": "onePerMeter-0-0005"
+            "curvatureValue": -599,
+            "curvatureConfidence": "onePerMeter-0-0001"
           },
-          "curvatureCalculationMode": "unavailable",
+          "curvatureCalculationMode": "yawRateUsed",
           "yawRate": {
-            "yawRateValue": -29362,
-            "yawRateConfidence": "degSec-010-00"
+            "yawRateValue": -18320,
+            "yawRateConfidence": "degSec-000-01"
           }
         }
       }

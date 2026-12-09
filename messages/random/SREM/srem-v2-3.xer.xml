@@ -3,28 +3,45 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageID>9</messageID>
-        <stationID>3249926515</stationID>
+        <stationID>3614231499</stationID>
     </header>
     <srm>
-        <timeStamp>305245</timeStamp>
-        <second>8308</second>
+        <second>64970</second>
+        <sequenceNumber>117</sequenceNumber>
+        <requests>
+            <SignalRequestPackage>
+                <request>
+                    <id>
+                        <id>45986</id>
+                    </id>
+                    <requestID>75</requestID>
+                    <requestType><priorityCancellation/></requestType>
+                    <inBoundLane>
+                        <connection>254</connection>
+                    </inBoundLane>
+                </request>
+                <second>14133</second>
+                <duration>8935</duration>
+            </SignalRequestPackage>
+            <SignalRequestPackage>
+                <request>
+                    <id>
+                        <id>64890</id>
+                    </id>
+                    <requestID>187</requestID>
+                    <requestType><priorityRequest/></requestType>
+                    <inBoundLane>
+                        <lane>240</lane>
+                    </inBoundLane>
+                </request>
+            </SignalRequestPackage>
+        </requests>
         <requestor>
             <id>
-                <stationID>2781729916</stationID>
+                <stationID>125054932</stationID>
             </id>
-            <position>
-                <position>
-                    <lat>-531405938</lat>
-                    <long>-366674501</long>
-                    <elevation>32725</elevation>
-                </position>
-                <speed>
-                    <transmisson><reserved1/></transmisson>
-                    <speed>2941</speed>
-                </speed>
-            </position>
-            <name>Sed ut perspiciatis und</name>
-            <routeName>Se</routeName>
+            <routeName>S</routeName>
+            <transitStatus>00011010</transitStatus>
         </requestor>
     </srm>
 </SREM>

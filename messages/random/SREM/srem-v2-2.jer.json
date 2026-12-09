@@ -2,40 +2,31 @@
   "header": {
     "protocolVersion": 2,
     "messageID": 9,
-    "stationID": 58234325
+    "stationID": 2719305047
   },
   "srm": {
-    "second": 44606,
+    "timeStamp": 192028,
+    "second": 47422,
     "requests": [
       {
         "request": {
           "id": {
-            "id": 27770
+            "region": 44388,
+            "id": 56224
           },
-          "requestID": 95,
-          "requestType": "priorityRequest",
+          "requestID": 174,
+          "requestType": "priorityCancellation",
           "inBoundLane": {
-            "approach": 2
-          },
-          "outBoundLane": {
-            "lane": 117
+            "lane": 135
           }
-        },
-        "minute": 2934
+        }
       }
     ],
     "requestor": {
       "id": {
-        "entityID": "8d6000d9"
+        "stationID": 555475463
       },
-      "position": {
-        "position": {
-          "lat": 858222795,
-          "long": -897826541
-        }
-      },
-      "name": "Sed ut pers",
-      "transitSchedule": 0
+      "transitSchedule": 14
     }
   }
 }

@@ -2,32 +2,34 @@
   "its_header": {
     "protocolVersion": 2,
     "messageId": 14,
-    "stationId": 1078217987
+    "stationId": 3834094261
   },
   "payload": {
     "managementContainer": {
-      "referenceTime": 569057787472,
+      "referenceTime": 3928777261393,
       "referencePosition": {
-        "latitude": 236842418,
-        "longitude": 1715482415,
+        "latitude": -338675037,
+        "longitude": -912122097,
         "positionConfidenceEllipse": {
-          "semiMajorConfidence": 3072,
-          "semiMinorConfidence": 2224,
-          "semiMajorOrientation": 3182
+          "semiMajorConfidence": 1950,
+          "semiMinorConfidence": 4044,
+          "semiMajorOrientation": 1276
         },
         "altitude": {
-          "altitudeValue": 93492,
-          "altitudeConfidence": "alt-020-00"
+          "altitudeValue": 505884,
+          "altitudeConfidence": "alt-010-00"
         }
-      },
-      "segmentationInfo": {
-        "totalMsgNo": 4,
-        "thisMsgNo": 5
       }
     },
     "cpmContainers": [
       {
-        "originatingRsuContainer": {}
+        "sensorInformationContainer": [
+          {
+            "sensorId": 3,
+            "sensorType": 30,
+            "shadowingApplies": true
+          }
+        ]
       }
     ]
   }

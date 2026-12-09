@@ -3,35 +3,22 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageID>4</messageID>
-        <stationID>2263518079</stationID>
+        <stationID>1179041213</stationID>
     </header>
     <spat>
-        <timeStamp>279100</timeStamp>
         <intersections>
             <IntersectionState>
                 <id>
-                    <id>16040</id>
+                    <id>4932</id>
                 </id>
-                <revision>6</revision>
-                <status>1101001001000110</status>
+                <revision>23</revision>
+                <status>1010101010010010</status>
                 <states>
                     <MovementState>
-                        <signalGroup>213</signalGroup>
+                        <signalGroup>211</signalGroup>
                         <state-time-speed>
                             <MovementEvent>
                                 <eventState><permissive-clearance/></eventState>
-                            </MovementEvent>
-                            <MovementEvent>
-                                <eventState><caution-Conflicting-Traffic/></eventState>
-                                <timing>
-                                    <minEndTime>11833</minEndTime>
-                                    <confidence>14</confidence>
-                                </timing>
-                                <speeds>
-                                    <AdvisorySpeed>
-                                        <type><none/></type>
-                                    </AdvisorySpeed>
-                                </speeds>
                             </MovementEvent>
                         </state-time-speed>
                     </MovementState>

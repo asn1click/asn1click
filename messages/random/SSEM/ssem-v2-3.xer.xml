@@ -3,55 +3,33 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageID>10</messageID>
-        <stationID>2686783494</stationID>
+        <stationID>2574461475</stationID>
     </header>
     <ssm>
-        <second>63588</second>
+        <timeStamp>126035</timeStamp>
+        <second>10918</second>
         <status>
             <SignalStatus>
-                <sequenceNumber>83</sequenceNumber>
+                <sequenceNumber>58</sequenceNumber>
                 <id>
-                    <id>32682</id>
-                </id>
-                <sigStatus>
-                    <SignalStatusPackage>
-                        <requester>
-                            <id>
-                                <entityID>a98c5a6d</entityID>
-                            </id>
-                            <request>135</request>
-                            <sequenceNumber>44</sequenceNumber>
-                            <role><motorcycle/></role>
-                        </requester>
-                        <inboundOn>
-                            <lane>98</lane>
-                        </inboundOn>
-                        <status><watchOtherTraffic/></status>
-                    </SignalStatusPackage>
-                </sigStatus>
-            </SignalStatus>
-            <SignalStatus>
-                <sequenceNumber>55</sequenceNumber>
-                <id>
-                    <id>56182</id>
+                    <id>56444</id>
                 </id>
                 <sigStatus>
                     <SignalStatusPackage>
                         <inboundOn>
-                            <approach>5</approach>
-                        </inboundOn>
-                        <minute>263199</minute>
-                        <status><granted/></status>
-                    </SignalStatusPackage>
-                    <SignalStatusPackage>
-                        <inboundOn>
-                            <approach>2</approach>
+                            <connection>34</connection>
                         </inboundOn>
                         <status><granted/></status>
                     </SignalStatusPackage>
                     <SignalStatusPackage>
                         <inboundOn>
-                            <connection>24</connection>
+                            <lane>11</lane>
+                        </inboundOn>
+                        <status><rejected/></status>
+                    </SignalStatusPackage>
+                    <SignalStatusPackage>
+                        <inboundOn>
+                            <lane>254</lane>
                         </inboundOn>
                         <status><watchOtherTraffic/></status>
                     </SignalStatusPackage>

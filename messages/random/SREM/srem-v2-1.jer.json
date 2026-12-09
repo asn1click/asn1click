@@ -2,20 +2,20 @@
   "header": {
     "protocolVersion": 2,
     "messageID": 9,
-    "stationID": 3672495873
+    "stationID": 575120948
   },
   "srm": {
-    "second": 58191,
+    "second": 56956,
     "requestor": {
       "id": {
-        "entityID": "ac44b829"
+        "stationID": 2635780014
       },
       "type": {
-        "role": "specialTransport",
-        "subrole": "requestSubRoleReserved",
-        "request": "requestImportanceLevel13"
+        "role": "basicVehicle",
+        "hpmsType": "none"
       },
-      "name": "Sed ut perspiciatis u"
+      "transitStatus": "0A",
+      "transitOccupancy": "occupancyNearlyFull"
     }
   }
 }

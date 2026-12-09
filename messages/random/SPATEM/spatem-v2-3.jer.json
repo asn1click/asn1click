@@ -2,34 +2,35 @@
   "header": {
     "protocolVersion": 2,
     "messageID": 4,
-    "stationID": 4239821590
+    "stationID": 2240846493
   },
   "spat": {
-    "timeStamp": 59556,
     "intersections": [
       {
-        "name": "Sed ut perspiciatis",
         "id": {
-          "id": 12224
+          "id": 56040
         },
-        "revision": 87,
-        "status": "C5A5",
-        "timeStamp": 48400,
+        "revision": 7,
+        "status": "198E",
+        "moy": 318505,
+        "timeStamp": 61201,
+        "enabledLanes": [
+          52
+        ],
         "states": [
           {
-            "movementName": "Sed ut perspiciat",
-            "signalGroup": 27,
+            "signalGroup": 168,
             "state-time-speed": [
               {
-                "eventState": "caution-Conflicting-Traffic",
-                "timing": {
-                  "minEndTime": 22815
-                },
-                "speeds": [
-                  {
-                    "type": "transit"
-                  }
-                ]
+                "eventState": "permissive-Movement-Allowed"
+              }
+            ]
+          },
+          {
+            "signalGroup": 66,
+            "state-time-speed": [
+              {
+                "eventState": "protected-clearance"
               }
             ]
           }

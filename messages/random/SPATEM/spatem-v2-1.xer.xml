@@ -3,134 +3,45 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageID>4</messageID>
-        <stationID>3409504612</stationID>
+        <stationID>3200318023</stationID>
     </header>
     <spat>
-        <timeStamp>436798</timeStamp>
+        <timeStamp>183328</timeStamp>
+        <name>Sed ut perspiciat</name>
         <intersections>
             <IntersectionState>
-                <name>Sed ut perspiciati</name>
                 <id>
-                    <id>45665</id>
+                    <region>62819</region>
+                    <id>60524</id>
                 </id>
-                <revision>120</revision>
-                <status>0000010101000110</status>
-                <enabledLanes>
-                    <LaneID>133</LaneID>
-                    <LaneID>48</LaneID>
-                </enabledLanes>
+                <revision>126</revision>
+                <status>0100111011100101</status>
                 <states>
                     <MovementState>
-                        <signalGroup>253</signalGroup>
+                        <signalGroup>116</signalGroup>
                         <state-time-speed>
                             <MovementEvent>
-                                <eventState><permissive-Movement-Allowed/></eventState>
-                            </MovementEvent>
-                        </state-time-speed>
-                    </MovementState>
-                    <MovementState>
-                        <movementName>Sed ut perspicia</movementName>
-                        <signalGroup>33</signalGroup>
-                        <state-time-speed>
-                            <MovementEvent>
-                                <eventState><caution-Conflicting-Traffic/></eventState>
-                            </MovementEvent>
-                        </state-time-speed>
-                    </MovementState>
-                    <MovementState>
-                        <signalGroup>248</signalGroup>
-                        <state-time-speed>
-                            <MovementEvent>
-                                <eventState><permissive-Movement-Allowed/></eventState>
-                                <timing>
-                                    <startTime>15445</startTime>
-                                    <minEndTime>28152</minEndTime>
-                                    <maxEndTime>26201</maxEndTime>
-                                </timing>
-                            </MovementEvent>
-                        </state-time-speed>
-                    </MovementState>
-                </states>
-            </IntersectionState>
-            <IntersectionState>
-                <id>
-                    <id>34409</id>
-                </id>
-                <revision>64</revision>
-                <status>1100000010001110</status>
-                <enabledLanes>
-                    <LaneID>164</LaneID>
-                    <LaneID>129</LaneID>
-                </enabledLanes>
-                <states>
-                    <MovementState>
-                        <signalGroup>99</signalGroup>
-                        <state-time-speed>
-                            <MovementEvent>
-                                <eventState><caution-Conflicting-Traffic/></eventState>
-                                <timing>
-                                    <minEndTime>20305</minEndTime>
-                                    <likelyTime>121</likelyTime>
-                                </timing>
-                            </MovementEvent>
-                        </state-time-speed>
-                    </MovementState>
-                    <MovementState>
-                        <movementName>Se</movementName>
-                        <signalGroup>9</signalGroup>
-                        <state-time-speed>
-                            <MovementEvent>
-                                <eventState><caution-Conflicting-Traffic/></eventState>
-                            </MovementEvent>
-                        </state-time-speed>
-                    </MovementState>
-                    <MovementState>
-                        <signalGroup>208</signalGroup>
-                        <state-time-speed>
-                            <MovementEvent>
-                                <eventState><stop-And-Remain/></eventState>
+                                <eventState><dark/></eventState>
                                 <speeds>
                                     <AdvisorySpeed>
-                                        <type><ecoDrive/></type>
-                                        <speed>470</speed>
-                                        <distance>8775</distance>
+                                        <type><greenwave/></type>
+                                    </AdvisorySpeed>
+                                    <AdvisorySpeed>
+                                        <type><greenwave/></type>
+                                        <distance>4112</distance>
+                                    </AdvisorySpeed>
+                                    <AdvisorySpeed>
+                                        <type><greenwave/></type>
+                                        <class>213</class>
                                     </AdvisorySpeed>
                                 </speeds>
                             </MovementEvent>
-                        </state-time-speed>
-                    </MovementState>
-                </states>
-            </IntersectionState>
-            <IntersectionState>
-                <id>
-                    <id>52107</id>
-                </id>
-                <revision>78</revision>
-                <status>0001001001101011</status>
-                <states>
-                    <MovementState>
-                        <signalGroup>221</signalGroup>
-                        <state-time-speed>
                             <MovementEvent>
-                                <eventState><stop-And-Remain/></eventState>
-                            </MovementEvent>
-                        </state-time-speed>
-                    </MovementState>
-                    <MovementState>
-                        <movementName>Sed ut perspiciati</movementName>
-                        <signalGroup>87</signalGroup>
-                        <state-time-speed>
-                            <MovementEvent>
-                                <eventState><stop-And-Remain/></eventState>
+                                <eventState><protected-Movement-Allowed/></eventState>
                             </MovementEvent>
                         </state-time-speed>
                     </MovementState>
                 </states>
-                <maneuverAssistList>
-                    <ConnectionManeuverAssist>
-                        <connectionID>41</connectionID>
-                    </ConnectionManeuverAssist>
-                </maneuverAssistList>
             </IntersectionState>
         </intersections>
     </spat>

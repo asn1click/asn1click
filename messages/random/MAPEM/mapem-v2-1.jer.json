@@ -2,113 +2,51 @@
   "header": {
     "protocolVersion": 2,
     "messageID": 5,
-    "stationID": 2095791849
+    "stationID": 1025457567
   },
   "map": {
-    "msgIssueRevision": 65,
-    "intersections": [
+    "msgIssueRevision": 11,
+    "roadSegments": [
       {
         "id": {
-          "id": 11922
+          "id": 27506
         },
-        "revision": 53,
+        "revision": 98,
         "refPoint": {
-          "lat": 608251939,
-          "long": -328666172
+          "lat": 401190279,
+          "long": -403189239,
+          "elevation": 34608
         },
-        "speedLimits": [
+        "laneWidth": 8655,
+        "roadLaneSet": [
           {
-            "type": "maxSpeedInConstructionZone",
-            "speed": 2335
-          }
-        ],
-        "laneSet": [
-          {
-            "laneID": 121,
-            "egressApproach": 8,
+            "laneID": 229,
             "laneAttributes": {
               "directionalUse": "C0",
-              "sharedWith": "1600",
+              "sharedWith": "9D00",
               "laneType": {
-                "parking": "8939"
+                "crosswalk": "31EC"
               }
             },
             "nodeList": {
               "nodes": [
                 {
                   "delta": {
-                    "node-XY4": {
-                      "x": -575,
-                      "y": 290
+                    "node-XY1": {
+                      "x": 340,
+                      "y": -376
                     }
-                  },
-                  "attributes": {
-                    "localNode": [
-                      "hydrantPresent"
-                    ],
-                    "dElevation": -286
                   }
                 },
                 {
                   "delta": {
-                    "node-XY3": {
-                      "x": 152,
-                      "y": 355
+                    "node-XY1": {
+                      "x": -375,
+                      "y": 9
                     }
-                  },
-                  "attributes": {
-                    "localNode": [
-                      "reserved"
-                    ],
-                    "dWidth": -317
                   }
                 }
               ]
-            }
-          },
-          {
-            "laneID": 253,
-            "name": "Sed ut perspiciatis",
-            "laneAttributes": {
-              "directionalUse": "00",
-              "sharedWith": "8FC0",
-              "laneType": {
-                "bikeLane": "4F0F"
-              }
-            },
-            "nodeList": {
-              "computed": {
-                "referenceLaneId": 168,
-                "offsetXaxis": {
-                  "small": 1993
-                },
-                "offsetYaxis": {
-                  "small": 764
-                }
-              }
-            }
-          },
-          {
-            "laneID": 206,
-            "egressApproach": 7,
-            "laneAttributes": {
-              "directionalUse": "C0",
-              "sharedWith": "5E00",
-              "laneType": {
-                "striping": "97F0"
-              }
-            },
-            "nodeList": {
-              "computed": {
-                "referenceLaneId": 138,
-                "offsetXaxis": {
-                  "large": -2846
-                },
-                "offsetYaxis": {
-                  "small": -138
-                },
-                "scaleXaxis": 236
-              }
             }
           }
         ]

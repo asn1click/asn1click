@@ -3,57 +3,71 @@
     <its_header>
         <protocolVersion>2</protocolVersion>
         <messageId>14</messageId>
-        <stationId>1113297158</stationId>
+        <stationId>865186033</stationId>
     </its_header>
     <payload>
         <managementContainer>
-            <referenceTime>3938868012069</referenceTime>
+            <referenceTime>1188427079131</referenceTime>
             <referencePosition>
-                <latitude>-71360576</latitude>
-                <longitude>1698582681</longitude>
+                <latitude>-309855005</latitude>
+                <longitude>246226952</longitude>
                 <positionConfidenceEllipse>
-                    <semiMajorConfidence>220</semiMajorConfidence>
-                    <semiMinorConfidence>1801</semiMinorConfidence>
-                    <semiMajorOrientation>2253</semiMajorOrientation>
+                    <semiMajorConfidence>2780</semiMajorConfidence>
+                    <semiMinorConfidence>4000</semiMinorConfidence>
+                    <semiMajorOrientation>274</semiMajorOrientation>
                 </positionConfidenceEllipse>
                 <altitude>
-                    <altitudeValue>546578</altitudeValue>
+                    <altitudeValue>332255</altitudeValue>
                     <altitudeConfidence><alt-000-10/></altitudeConfidence>
                 </altitude>
             </referencePosition>
-            <messageRateRange>
-                <messageRateMin>
-                    <mantissa>13</mantissa>
-                    <exponent>-2</exponent>
-                </messageRateMin>
-                <messageRateMax>
-                    <mantissa>15</mantissa>
-                    <exponent>-2</exponent>
-                </messageRateMax>
-            </messageRateRange>
         </managementContainer>
         <cpmContainers>
             <perceptionRegionContainer>
                 <PerceptionRegion>
-                    <measurementDeltaTime>439</measurementDeltaTime>
-                    <perceptionRegionConfidence>8</perceptionRegionConfidence>
+                    <measurementDeltaTime>-1542</measurementDeltaTime>
+                    <perceptionRegionConfidence>80</perceptionRegionConfidence>
                     <perceptionRegionShape>
                         <elliptical>
-                            <shapeReferencePoint>
-                                <xCoordinate>1257</xCoordinate>
-                                <yCoordinate>-23997</yCoordinate>
-                            </shapeReferencePoint>
-                            <semiMajorAxisLength>1369</semiMajorAxisLength>
-                            <semiMinorAxisLength>2480</semiMinorAxisLength>
-                            <height>95</height>
+                            <semiMajorAxisLength>861</semiMajorAxisLength>
+                            <semiMinorAxisLength>759</semiMinorAxisLength>
+                            <orientation>2028</orientation>
                         </elliptical>
                     </perceptionRegionShape>
-                    <shadowingApplies><false/></shadowingApplies>
+                    <shadowingApplies><true/></shadowingApplies>
                     <sensorIdList>
-                        <Identifier1B>178</Identifier1B>
+                        <Identifier1B>230</Identifier1B>
                     </sensorIdList>
-                    <numberOfPerceivedObjects>200</numberOfPerceivedObjects>
+                    <numberOfPerceivedObjects>211</numberOfPerceivedObjects>
                     <perceivedObjectIds></perceivedObjectIds>
+                </PerceptionRegion>
+            </perceptionRegionContainer>
+            <perceptionRegionContainer>
+                <PerceptionRegion>
+                    <measurementDeltaTime>-1888</measurementDeltaTime>
+                    <perceptionRegionConfidence>9</perceptionRegionConfidence>
+                    <perceptionRegionShape>
+                        <circular>
+                            <radius>740</radius>
+                        </circular>
+                    </perceptionRegionShape>
+                    <shadowingApplies><true/></shadowingApplies>
+                    <sensorIdList>
+                        <Identifier1B>9</Identifier1B>
+                        <Identifier1B>175</Identifier1B>
+                    </sensorIdList>
+                </PerceptionRegion>
+                <PerceptionRegion>
+                    <measurementDeltaTime>-1898</measurementDeltaTime>
+                    <perceptionRegionConfidence>101</perceptionRegionConfidence>
+                    <perceptionRegionShape>
+                        <circular>
+                            <radius>1683</radius>
+                            <height>3527</height>
+                        </circular>
+                    </perceptionRegionShape>
+                    <shadowingApplies><false/></shadowingApplies>
+                    <numberOfPerceivedObjects>127</numberOfPerceivedObjects>
                 </PerceptionRegion>
             </perceptionRegionContainer>
         </cpmContainers>

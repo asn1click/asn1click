@@ -3,42 +3,45 @@
     <its_header>
         <protocolVersion>2</protocolVersion>
         <messageId>14</messageId>
-        <stationId>1398369700</stationId>
+        <stationId>2392212300</stationId>
     </its_header>
     <payload>
         <managementContainer>
-            <referenceTime>3440952316203</referenceTime>
+            <referenceTime>1619935656308</referenceTime>
             <referencePosition>
-                <latitude>-12629748</latitude>
-                <longitude>-692350153</longitude>
+                <latitude>-892228337</latitude>
+                <longitude>-1021289900</longitude>
                 <positionConfidenceEllipse>
-                    <semiMajorConfidence>1926</semiMajorConfidence>
-                    <semiMinorConfidence>1753</semiMinorConfidence>
-                    <semiMajorOrientation>788</semiMajorOrientation>
+                    <semiMajorConfidence>1070</semiMajorConfidence>
+                    <semiMinorConfidence>2473</semiMinorConfidence>
+                    <semiMajorOrientation>2939</semiMajorOrientation>
                 </positionConfidenceEllipse>
                 <altitude>
-                    <altitudeValue>-60444</altitudeValue>
-                    <altitudeConfidence><alt-000-02/></altitudeConfidence>
+                    <altitudeValue>699091</altitudeValue>
+                    <altitudeConfidence><alt-000-20/></altitudeConfidence>
                 </altitude>
             </referencePosition>
         </managementContainer>
         <cpmContainers>
-            <originatingVehicleContainer>
-                <orientationAngle>
-                    <value>2597</value>
-                    <confidence>108</confidence>
-                </orientationAngle>
-                <trailerDataSet>
-                    <TrailerData>
-                        <refPointId>34</refPointId>
-                        <hitchPointOffset>46</hitchPointOffset>
-                        <hitchAngle>
-                            <value>3278</value>
-                            <confidence>104</confidence>
-                        </hitchAngle>
-                    </TrailerData>
-                </trailerDataSet>
-            </originatingVehicleContainer>
+            <perceivedObjectContainer>
+                <numberOfPerceivedObjects>77</numberOfPerceivedObjects>
+                <perceivedObjects>
+                    <PerceivedObject>
+                        <measurementDeltaTime>-2033</measurementDeltaTime>
+                        <position>
+                            <xCoordinate>
+                                <value>-24879</value>
+                                <confidence>1943</confidence>
+                            </xCoordinate>
+                            <yCoordinate>
+                                <value>124908</value>
+                                <confidence>1300</confidence>
+                            </yCoordinate>
+                        </position>
+                        <objectPerceptionQuality>12</objectPerceptionQuality>
+                    </PerceivedObject>
+                </perceivedObjects>
+            </perceivedObjectContainer>
         </cpmContainers>
     </payload>
 </CollectivePerceptionMessage>

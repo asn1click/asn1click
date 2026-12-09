@@ -3,23 +3,128 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageID>6</messageID>
-        <stationID>4070399285</stationID>
+        <stationID>3251453364</stationID>
     </header>
     <ivi>
         <mandatory>
             <serviceProviderId>
-                <countryCode>1011001010</countryCode>
-                <providerIdentifier>14626</providerIdentifier>
+                <countryCode>0010111010</countryCode>
+                <providerIdentifier>14719</providerIdentifier>
             </serviceProviderId>
-            <iviIdentificationNumber>11857</iviIdentificationNumber>
-            <timeStamp>125059904944</timeStamp>
-            <iviStatus>3</iviStatus>
+            <iviIdentificationNumber>15801</iviIdentificationNumber>
+            <timeStamp>1709334726984</timeStamp>
+            <validFrom>1334280116478</validFrom>
+            <iviStatus>1</iviStatus>
             <connectedDenms>
                 <ActionID>
-                    <originatingStationID>3100666789</originatingStationID>
-                    <sequenceNumber>25306</sequenceNumber>
+                    <originatingStationID>3514869461</originatingStationID>
+                    <sequenceNumber>23807</sequenceNumber>
                 </ActionID>
             </connectedDenms>
         </mandatory>
+        <optional>
+            <giv>
+                <GicPart>
+                    <its-Rrid>
+                        <content>79</content>
+                    </its-Rrid>
+                    <driverAwarenessZoneIds>
+                        <Zid>7</Zid>
+                    </driverAwarenessZoneIds>
+                    <iviType>7</iviType>
+                    <laneStatus>4</laneStatus>
+                    <driverCharacteristics>0</driverCharacteristics>
+                    <roadSignCodes>
+                        <RSCode>
+                            <code>
+                                <itisCodes>26482</itisCodes>
+                            </code>
+                        </RSCode>
+                    </roadSignCodes>
+                </GicPart>
+                <GicPart>
+                    <its-Rrid>
+                        <extension>
+                            <extension>
+                                <extension>55152274</extension>
+                            </extension>
+                        </extension>
+                    </its-Rrid>
+                    <driverAwarenessZoneIds>
+                        <Zid>18</Zid>
+                    </driverAwarenessZoneIds>
+                    <iviType>6</iviType>
+                    <iviPurpose>0</iviPurpose>
+                    <vehicleCharacteristics>
+                        <CompleteVehicleCharacteristics>
+                            <tractor>
+                            </tractor>
+                        </CompleteVehicleCharacteristics>
+                    </vehicleCharacteristics>
+                    <driverCharacteristics>1</driverCharacteristics>
+                    <layoutId>1</layoutId>
+                    <roadSignCodes>
+                        <RSCode>
+                            <code>
+                                <iso14823>
+                                    <pictogramCode>
+                                        <serviceCategoryCode>
+                                            <publicFacilitiesPictogram><publicFacilities/></publicFacilitiesPictogram>
+                                        </serviceCategoryCode>
+                                        <pictogramCategoryCode>
+                                            <nature>2</nature>
+                                            <serialNumber>32</serialNumber>
+                                        </pictogramCategoryCode>
+                                    </pictogramCode>
+                                </iso14823>
+                            </code>
+                        </RSCode>
+                    </roadSignCodes>
+                    <extraText>
+                        <Text>
+                            <language>0110001001</language>
+                            <textContent>Sed ut pers</textContent>
+                        </Text>
+                    </extraText>
+                </GicPart>
+            </giv>
+            <rcc>
+                <RccPart>
+                    <relevanceZoneIds>
+                        <Zid>19</Zid>
+                    </relevanceZoneIds>
+                    <roadType><nonUrban-WithStructuralSeparationToOppositeLanes/></roadType>
+                    <laneConfiguration>
+                        <LaneInformation>
+                            <laneNumber>2</laneNumber>
+                            <direction>1</direction>
+                            <laneType>4</laneType>
+                            <laneStatus>1</laneStatus>
+                            <detectionZoneIds>
+                                <Zid>4</Zid>
+                                <Zid>29</Zid>
+                            </detectionZoneIds>
+                            <relevanceZoneIds>
+                                <Zid>11</Zid>
+                            </relevanceZoneIds>
+                            <laneCharacteristics>
+                                <zoneDefinitionAccuracy>1</zoneDefinitionAccuracy>
+                                <existinglaneMarkingStatus><false/></existinglaneMarkingStatus>
+                                <newlaneMarkingColour>7</newlaneMarkingColour>
+                                <laneDelimitationLeft>2</laneDelimitationLeft>
+                                <laneDelimitationRight>5</laneDelimitationRight>
+                                <mergingWith>8</mergingWith>
+                            </laneCharacteristics>
+                            <laneSurfaceStaticCharacteristics>
+                                <frictionCoefficient>64</frictionCoefficient>
+                                <material>0</material>
+                                <wear>3</wear>
+                                <avBankingAngle>9</avBankingAngle>
+                            </laneSurfaceStaticCharacteristics>
+                        </LaneInformation>
+                    </laneConfiguration>
+                </RccPart>
+            </rcc>
+        </optional>
     </ivi>
 </IVIM>

@@ -3,63 +3,54 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageID>2</messageID>
-        <stationID>746988522</stationID>
+        <stationID>4052718860</stationID>
     </header>
     <cam>
-        <generationDeltaTime>42877</generationDeltaTime>
+        <generationDeltaTime>61426</generationDeltaTime>
         <camParameters>
             <basicContainer>
-                <stationType>230</stationType>
+                <stationType>10</stationType>
                 <referencePosition>
-                    <latitude>542901890</latitude>
-                    <longitude>1578829554</longitude>
+                    <latitude>-285868198</latitude>
+                    <longitude>853264161</longitude>
                     <positionConfidenceEllipse>
-                        <semiMajorConfidence>1141</semiMajorConfidence>
-                        <semiMinorConfidence>618</semiMinorConfidence>
-                        <semiMajorOrientation>131</semiMajorOrientation>
+                        <semiMajorConfidence>3157</semiMajorConfidence>
+                        <semiMinorConfidence>1548</semiMinorConfidence>
+                        <semiMajorOrientation>1134</semiMajorOrientation>
                     </positionConfidenceEllipse>
                     <altitude>
-                        <altitudeValue>-56140</altitudeValue>
-                        <altitudeConfidence><alt-000-01/></altitudeConfidence>
+                        <altitudeValue>115220</altitudeValue>
+                        <altitudeConfidence><alt-000-20/></altitudeConfidence>
                     </altitude>
                 </referencePosition>
             </basicContainer>
             <highFrequencyContainer>
-                <basicVehicleContainerHighFrequency>
-                    <heading>
-                        <headingValue>642</headingValue>
-                        <headingConfidence>67</headingConfidence>
-                    </heading>
-                    <speed>
-                        <speedValue>9461</speedValue>
-                        <speedConfidence>115</speedConfidence>
-                    </speed>
-                    <driveDirection><unavailable/></driveDirection>
-                    <vehicleLength>
-                        <vehicleLengthValue>939</vehicleLengthValue>
-                        <vehicleLengthConfidenceIndication><trailerPresentWithKnownLength/></vehicleLengthConfidenceIndication>
-                    </vehicleLength>
-                    <vehicleWidth>50</vehicleWidth>
-                    <longitudinalAcceleration>
-                        <longitudinalAccelerationValue>43</longitudinalAccelerationValue>
-                        <longitudinalAccelerationConfidence>5</longitudinalAccelerationConfidence>
-                    </longitudinalAcceleration>
-                    <curvature>
-                        <curvatureValue>-794</curvatureValue>
-                        <curvatureConfidence><onePerMeter-0-0005/></curvatureConfidence>
-                    </curvature>
-                    <curvatureCalculationMode><yawRateNotUsed/></curvatureCalculationMode>
-                    <yawRate>
-                        <yawRateValue>23838</yawRateValue>
-                        <yawRateConfidence><unavailable/></yawRateConfidence>
-                    </yawRate>
-                    <lanePosition>4</lanePosition>
-                </basicVehicleContainerHighFrequency>
+                <rsuContainerHighFrequency>
+                    <protectedCommunicationZonesRSU>
+                        <ProtectedCommunicationZone>
+                            <protectedZoneType><permanentCenDsrcTolling/></protectedZoneType>
+                            <expiryTime>2637668204926</expiryTime>
+                            <protectedZoneLatitude>596701129</protectedZoneLatitude>
+                            <protectedZoneLongitude>12037450</protectedZoneLongitude>
+                        </ProtectedCommunicationZone>
+                        <ProtectedCommunicationZone>
+                            <protectedZoneType><permanentCenDsrcTolling/></protectedZoneType>
+                            <expiryTime>480061294024</expiryTime>
+                            <protectedZoneLatitude>-65532893</protectedZoneLatitude>
+                            <protectedZoneLongitude>540619040</protectedZoneLongitude>
+                        </ProtectedCommunicationZone>
+                        <ProtectedCommunicationZone>
+                            <protectedZoneType><temporaryCenDsrcTolling/></protectedZoneType>
+                            <protectedZoneLatitude>-129392163</protectedZoneLatitude>
+                            <protectedZoneLongitude>1023926044</protectedZoneLongitude>
+                        </ProtectedCommunicationZone>
+                    </protectedCommunicationZonesRSU>
+                </rsuContainerHighFrequency>
             </highFrequencyContainer>
             <lowFrequencyContainer>
                 <basicVehicleContainerLowFrequency>
                     <vehicleRole><reserved2/></vehicleRole>
-                    <exteriorLights>00011111</exteriorLights>
+                    <exteriorLights>11101100</exteriorLights>
                     <pathHistory></pathHistory>
                 </basicVehicleContainerLowFrequency>
             </lowFrequencyContainer>

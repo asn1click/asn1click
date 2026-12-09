@@ -3,192 +3,202 @@
     <header>
         <protocolVersion>3</protocolVersion>
         <messageId>16</messageId>
-        <stationId>4121756011</stationId>
+        <stationId>3403640301</stationId>
     </header>
     <vam>
-        <generationDeltaTime>54498</generationDeltaTime>
+        <generationDeltaTime>50664</generationDeltaTime>
         <vamParameters>
             <basicContainer>
-                <stationType>161</stationType>
+                <stationType>81</stationType>
                 <referencePosition>
-                    <latitude>-121500009</latitude>
-                    <longitude>-1203722370</longitude>
+                    <latitude>690124029</latitude>
+                    <longitude>-1594909927</longitude>
                     <positionConfidenceEllipse>
-                        <semiMajorAxisLength>3833</semiMajorAxisLength>
-                        <semiMinorAxisLength>1353</semiMinorAxisLength>
-                        <semiMajorAxisOrientation>3333</semiMajorAxisOrientation>
+                        <semiMajorAxisLength>1758</semiMajorAxisLength>
+                        <semiMinorAxisLength>823</semiMinorAxisLength>
+                        <semiMajorAxisOrientation>2518</semiMajorAxisOrientation>
                     </positionConfidenceEllipse>
                     <altitude>
-                        <altitudeValue>284423</altitudeValue>
-                        <altitudeConfidence><alt-000-20/></altitudeConfidence>
+                        <altitudeValue>405141</altitudeValue>
+                        <altitudeConfidence><alt-001-00/></altitudeConfidence>
                     </altitude>
                 </referencePosition>
             </basicContainer>
             <vruHighFrequencyContainer>
                 <heading>
-                    <value>1959</value>
-                    <confidence>31</confidence>
+                    <value>3469</value>
+                    <confidence>18</confidence>
                 </heading>
                 <speed>
-                    <speedValue>10168</speedValue>
-                    <speedConfidence>114</speedConfidence>
+                    <speedValue>5122</speedValue>
+                    <speedConfidence>77</speedConfidence>
                 </speed>
                 <longitudinalAcceleration>
-                    <longitudinalAccelerationValue>59</longitudinalAccelerationValue>
-                    <longitudinalAccelerationConfidence>100</longitudinalAccelerationConfidence>
+                    <longitudinalAccelerationValue>82</longitudinalAccelerationValue>
+                    <longitudinalAccelerationConfidence>86</longitudinalAccelerationConfidence>
                 </longitudinalAcceleration>
                 <curvature>
-                    <curvatureValue>-989</curvatureValue>
-                    <curvatureConfidence><onePerMeter-0-00002/></curvatureConfidence>
+                    <curvatureValue>688</curvatureValue>
+                    <curvatureConfidence><onePerMeter-0-1/></curvatureConfidence>
                 </curvature>
-                <curvatureCalculationMode><yawRateUsed/></curvatureCalculationMode>
+                <curvatureCalculationMode><yawRateNotUsed/></curvatureCalculationMode>
                 <yawRate>
-                    <yawRateValue>12069</yawRateValue>
-                    <yawRateConfidence><degSec-000-05/></yawRateConfidence>
+                    <yawRateValue>3963</yawRateValue>
+                    <yawRateConfidence><outOfRange/></yawRateConfidence>
                 </yawRate>
                 <lateralAcceleration>
-                    <lateralAccelerationValue>-96</lateralAccelerationValue>
-                    <lateralAccelerationConfidence>76</lateralAccelerationConfidence>
+                    <lateralAccelerationValue>44</lateralAccelerationValue>
+                    <lateralAccelerationConfidence>51</lateralAccelerationConfidence>
                 </lateralAcceleration>
                 <verticalAcceleration>
-                    <verticalAccelerationValue>-57</verticalAccelerationValue>
-                    <verticalAccelerationConfidence>38</verticalAccelerationConfidence>
+                    <verticalAccelerationValue>-14</verticalAccelerationValue>
+                    <verticalAccelerationConfidence>57</verticalAccelerationConfidence>
                 </verticalAcceleration>
                 <vruLanePosition>
                     <lanePositionBased>
-                        <simplelanePosition>1</simplelanePosition>
+                        <lanePositionWithLateralDetails>
+                            <transversalPosition>5</transversalPosition>
+                            <laneType>17</laneType>
+                            <direction>3</direction>
+                            <distanceToLeftBorder>275</distanceToLeftBorder>
+                            <distanceToRightBorder>242</distanceToRightBorder>
+                        </lanePositionWithLateralDetails>
                     </lanePositionBased>
                     <mapBased>
                         <mapReference>
                             <intersection>
-                                <region>8890</region>
-                                <id>6419</id>
+                                <region>29616</region>
+                                <id>31657</id>
                             </intersection>
                         </mapReference>
-                        <laneId>208</laneId>
-                        <connectionId>91</connectionId>
+                        <laneId>226</laneId>
+                        <connectionId>18</connectionId>
                         <longitudinalLanePosition>
-                            <longitudinalLanePositionValue>9472</longitudinalLanePositionValue>
-                            <longitudinalLanePositionConfidence>825</longitudinalLanePositionConfidence>
+                            <longitudinalLanePositionValue>14520</longitudinalLanePositionValue>
+                            <longitudinalLanePositionConfidence>695</longitudinalLanePositionConfidence>
                         </longitudinalLanePosition>
                     </mapBased>
                     <confidence>
-                        <usedDetectionInformation>0011110011101111</usedDetectionInformation>
-                        <usedStoredInformation>11000010</usedStoredInformation>
-                        <confidenceValue>100</confidenceValue>
+                        <usedDetectionInformation>0110110100101000</usedDetectionInformation>
+                        <usedStoredInformation>00010100</usedStoredInformation>
+                        <confidenceValue>85</confidenceValue>
                     </confidence>
                 </vruLanePosition>
-                <environment>7</environment>
+                <environment>12</environment>
                 <movementControl>14</movementControl>
                 <orientation>
-                    <value>1462</value>
-                    <confidence>48</confidence>
+                    <value>2682</value>
+                    <confidence>77</confidence>
                 </orientation>
                 <rollAngle>
-                    <value>1212</value>
-                    <confidence>41</confidence>
+                    <value>2044</value>
+                    <confidence>103</confidence>
                 </rollAngle>
-                <deviceUsage>14</deviceUsage>
+                <deviceUsage>2</deviceUsage>
             </vruHighFrequencyContainer>
             <vruLowFrequencyContainer>
                 <profileAndSubprofile>
-                    <animal>5</animal>
+                    <pedestrian>14</pedestrian>
                 </profileAndSubprofile>
-                <sizeClass>13</sizeClass>
+                <sizeClass>1</sizeClass>
                 <exteriorLights>
-                    <vehicular>10000000</vehicular>
-                    <vruSpecific>01000000</vruSpecific>
+                    <vehicular>00001011</vehicular>
+                    <vruSpecific>00101110</vruSpecific>
                 </exteriorLights>
             </vruLowFrequencyContainer>
             <vruClusterInformationContainer>
                 <vruClusterInformation>
-                    <clusterId>92</clusterId>
+                    <clusterId>233</clusterId>
                     <clusterBoundingBoxShape>
-                        <elliptical>
-                            <shapeReferencePoint>
-                                <xCoordinate>-29389</xCoordinate>
-                                <yCoordinate>-5020</yCoordinate>
-                                <zCoordinate>18879</zCoordinate>
-                            </shapeReferencePoint>
-                            <semiMajorAxisLength>302</semiMajorAxisLength>
-                            <semiMinorAxisLength>3904</semiMinorAxisLength>
-                            <orientation>3599</orientation>
-                            <height>3212</height>
-                        </elliptical>
+                        <radialShapes>
+                            <refPointId>154</refPointId>
+                            <xCoordinate>-1877</xCoordinate>
+                            <yCoordinate>-235</yCoordinate>
+                            <zCoordinate>-1657</zCoordinate>
+                            <radialShapesList>
+                                <RadialShapeDetails>
+                                    <range>1465</range>
+                                    <horizontalOpeningAngleStart>3001</horizontalOpeningAngleStart>
+                                    <horizontalOpeningAngleEnd>2078</horizontalOpeningAngleEnd>
+                                    <verticalOpeningAngleStart>2154</verticalOpeningAngleStart>
+                                    <verticalOpeningAngleEnd>258</verticalOpeningAngleEnd>
+                                </RadialShapeDetails>
+                            </radialShapesList>
+                        </radialShapes>
                     </clusterBoundingBoxShape>
-                    <clusterCardinalitySize>147</clusterCardinalitySize>
-                    <clusterProfiles>0001</clusterProfiles>
+                    <clusterCardinalitySize>251</clusterCardinalitySize>
+                    <clusterProfiles>1110</clusterProfiles>
                 </vruClusterInformation>
             </vruClusterInformationContainer>
             <vruClusterOperationContainer>
                 <clusterJoinInfo>
-                    <clusterId>54</clusterId>
-                    <joinTime>197</joinTime>
+                    <clusterId>76</clusterId>
+                    <joinTime>6</joinTime>
                 </clusterJoinInfo>
                 <clusterLeaveInfo>
-                    <clusterId>236</clusterId>
-                    <clusterLeaveReason>9</clusterLeaveReason>
+                    <clusterId>103</clusterId>
+                    <clusterLeaveReason>6</clusterLeaveReason>
                 </clusterLeaveInfo>
                 <clusterBreakupInfo>
-                    <clusterBreakupReason>8</clusterBreakupReason>
-                    <breakupTime>75</breakupTime>
+                    <clusterBreakupReason>14</clusterBreakupReason>
+                    <breakupTime>94</breakupTime>
                 </clusterBreakupInfo>
-                <clusterIdChangeTimeInfo>114</clusterIdChangeTimeInfo>
+                <clusterIdChangeTimeInfo>83</clusterIdChangeTimeInfo>
             </vruClusterOperationContainer>
             <vruMotionPredictionContainer>
                 <pathHistory>
                     <PathPoint>
                         <pathPosition>
-                            <deltaLatitude>22397</deltaLatitude>
-                            <deltaLongitude>5017</deltaLongitude>
-                            <deltaAltitude>-7376</deltaAltitude>
+                            <deltaLatitude>48791</deltaLatitude>
+                            <deltaLongitude>-926</deltaLongitude>
+                            <deltaAltitude>-10577</deltaAltitude>
                         </pathPosition>
-                        <pathDeltaTime>27711</pathDeltaTime>
+                        <pathDeltaTime>23008</pathDeltaTime>
                     </PathPoint>
                 </pathHistory>
                 <pathPrediction>
                     <PathPointPredicted>
-                        <deltaLatitude>115895</deltaLatitude>
-                        <deltaLongitude>118334</deltaLongitude>
+                        <deltaLatitude>79965</deltaLatitude>
+                        <deltaLongitude>129785</deltaLongitude>
                         <horizontalPositionConfidence>
-                            <semiMajorConfidence>1681</semiMajorConfidence>
-                            <semiMinorConfidence>761</semiMinorConfidence>
-                            <semiMajorOrientation>999</semiMajorOrientation>
+                            <semiMajorConfidence>3674</semiMajorConfidence>
+                            <semiMinorConfidence>3838</semiMinorConfidence>
+                            <semiMajorOrientation>2433</semiMajorOrientation>
                         </horizontalPositionConfidence>
-                        <deltaAltitude>574</deltaAltitude>
-                        <altitudeConfidence><alt-000-01/></altitudeConfidence>
+                        <deltaAltitude>-980</deltaAltitude>
+                        <altitudeConfidence><alt-000-02/></altitudeConfidence>
                         <pathDeltaTime>
-                            <deltaTimeBigRange>1</deltaTimeBigRange>
+                            <deltaTimeHighPrecision>52</deltaTimeHighPrecision>
                         </pathDeltaTime>
-                        <symmetricAreaOffset>408</symmetricAreaOffset>
-                        <asymmetricAreaOffset>239</asymmetricAreaOffset>
+                        <symmetricAreaOffset>477</symmetricAreaOffset>
+                        <asymmetricAreaOffset>200</asymmetricAreaOffset>
                     </PathPointPredicted>
                 </pathPrediction>
                 <safeDistance>
                     <SafeDistanceIndication>
-                        <subjectStation>1118414479</subjectStation>
+                        <subjectStation>294650288</subjectStation>
                         <safeDistanceIndicator><true/></safeDistanceIndicator>
-                        <timeToCollision>59</timeToCollision>
+                        <timeToCollision>18</timeToCollision>
                     </SafeDistanceIndication>
                 </safeDistance>
                 <trajectoryInterceptionIndication>
                     <TrajectoryInterceptionIndication>
-                        <subjectStation>3288855291</subjectStation>
-                        <trajectoryInterceptionProbability>53</trajectoryInterceptionProbability>
-                        <trajectoryInterceptionConfidence>1</trajectoryInterceptionConfidence>
+                        <subjectStation>2475482506</subjectStation>
+                        <trajectoryInterceptionProbability>0</trajectoryInterceptionProbability>
+                        <trajectoryInterceptionConfidence>2</trajectoryInterceptionConfidence>
                     </TrajectoryInterceptionIndication>
                 </trajectoryInterceptionIndication>
                 <accelerationChangeIndication>
-                    <accelOrDecel><decelerate/></accelOrDecel>
-                    <actionDeltaTime>97</actionDeltaTime>
+                    <accelOrDecel><accelerate/></accelOrDecel>
+                    <actionDeltaTime>71</actionDeltaTime>
                 </accelerationChangeIndication>
                 <headingChangeIndication>
-                    <direction><left/></direction>
-                    <actionDeltaTime>81</actionDeltaTime>
+                    <direction><right/></direction>
+                    <actionDeltaTime>97</actionDeltaTime>
                 </headingChangeIndication>
                 <stabilityChangeIndication>
-                    <lossProbability>20</lossProbability>
-                    <actionDeltaTime>4</actionDeltaTime>
+                    <lossProbability>56</lossProbability>
+                    <actionDeltaTime>37</actionDeltaTime>
                 </stabilityChangeIndication>
             </vruMotionPredictionContainer>
         </vamParameters>

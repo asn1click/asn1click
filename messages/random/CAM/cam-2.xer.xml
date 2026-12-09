@@ -3,66 +3,35 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageID>2</messageID>
-        <stationID>1006634995</stationID>
+        <stationID>341157400</stationID>
     </header>
     <cam>
-        <generationDeltaTime>15118</generationDeltaTime>
+        <generationDeltaTime>40681</generationDeltaTime>
         <camParameters>
             <basicContainer>
-                <stationType>148</stationType>
+                <stationType>186</stationType>
                 <referencePosition>
-                    <latitude>748018075</latitude>
-                    <longitude>557486302</longitude>
+                    <latitude>710056655</latitude>
+                    <longitude>-1277391659</longitude>
                     <positionConfidenceEllipse>
-                        <semiMajorConfidence>2358</semiMajorConfidence>
-                        <semiMinorConfidence>3862</semiMinorConfidence>
-                        <semiMajorOrientation>74</semiMajorOrientation>
+                        <semiMajorConfidence>25</semiMajorConfidence>
+                        <semiMinorConfidence>1953</semiMinorConfidence>
+                        <semiMajorOrientation>1626</semiMajorOrientation>
                     </positionConfidenceEllipse>
                     <altitude>
-                        <altitudeValue>372690</altitudeValue>
-                        <altitudeConfidence><alt-000-02/></altitudeConfidence>
+                        <altitudeValue>638117</altitudeValue>
+                        <altitudeConfidence><alt-050-00/></altitudeConfidence>
                     </altitude>
                 </referencePosition>
             </basicContainer>
             <highFrequencyContainer>
-                <basicVehicleContainerHighFrequency>
-                    <heading>
-                        <headingValue>2984</headingValue>
-                        <headingConfidence>90</headingConfidence>
-                    </heading>
-                    <speed>
-                        <speedValue>8303</speedValue>
-                        <speedConfidence>78</speedConfidence>
-                    </speed>
-                    <driveDirection><forward/></driveDirection>
-                    <vehicleLength>
-                        <vehicleLengthValue>485</vehicleLengthValue>
-                        <vehicleLengthConfidenceIndication><trailerPresentWithKnownLength/></vehicleLengthConfidenceIndication>
-                    </vehicleLength>
-                    <vehicleWidth>38</vehicleWidth>
-                    <longitudinalAcceleration>
-                        <longitudinalAccelerationValue>-85</longitudinalAccelerationValue>
-                        <longitudinalAccelerationConfidence>30</longitudinalAccelerationConfidence>
-                    </longitudinalAcceleration>
-                    <curvature>
-                        <curvatureValue>-747</curvatureValue>
-                        <curvatureConfidence><onePerMeter-0-0005/></curvatureConfidence>
-                    </curvature>
-                    <curvatureCalculationMode><yawRateNotUsed/></curvatureCalculationMode>
-                    <yawRate>
-                        <yawRateValue>3334</yawRateValue>
-                        <yawRateConfidence><unavailable/></yawRateConfidence>
-                    </yawRate>
-                    <cenDsrcTollingZone>
-                        <protectedZoneLatitude>-894938084</protectedZoneLatitude>
-                        <protectedZoneLongitude>-73957390</protectedZoneLongitude>
-                    </cenDsrcTollingZone>
-                </basicVehicleContainerHighFrequency>
+                <rsuContainerHighFrequency>
+                </rsuContainerHighFrequency>
             </highFrequencyContainer>
             <specialVehicleContainer>
-                <emergencyContainer>
-                    <lightBarSirenInUse>00</lightBarSirenInUse>
-                </emergencyContainer>
+                <safetyCarContainer>
+                    <lightBarSirenInUse>11</lightBarSirenInUse>
+                </safetyCarContainer>
             </specialVehicleContainer>
         </camParameters>
     </cam>

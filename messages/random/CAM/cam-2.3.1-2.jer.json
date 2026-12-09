@@ -2,61 +2,54 @@
   "header": {
     "protocolVersion": 2,
     "messageId": 2,
-    "stationId": 63013728
+    "stationId": 760074910
   },
   "cam": {
-    "generationDeltaTime": 1199,
+    "generationDeltaTime": 38012,
     "camParameters": {
       "basicContainer": {
-        "stationType": 250,
+        "stationType": 145,
         "referencePosition": {
-          "latitude": -99637173,
-          "longitude": -1130641409,
+          "latitude": 599381251,
+          "longitude": -543543433,
           "positionConfidenceEllipse": {
-            "semiMajorAxisLength": 1492,
-            "semiMinorAxisLength": 651,
-            "semiMajorAxisOrientation": 649
+            "semiMajorAxisLength": 713,
+            "semiMinorAxisLength": 2452,
+            "semiMajorAxisOrientation": 3140
           },
           "altitude": {
-            "altitudeValue": 742792,
-            "altitudeConfidence": "unavailable"
+            "altitudeValue": 618591,
+            "altitudeConfidence": "alt-000-20"
           }
         }
       },
       "highFrequencyContainer": {
-        "rsuContainerHighFrequency": {
-          "protectedCommunicationZonesRSU": [
-            {
-              "protectedZoneType": "temporaryCenDsrcTolling",
-              "expiryTime": 633737914610,
-              "protectedZoneLatitude": -329911701,
-              "protectedZoneLongitude": -1650100350,
-              "protectedZoneRadius": 141,
-              "protectedZoneId": 13875951
-            },
-            {
-              "protectedZoneType": "permanentCenDsrcTolling",
-              "protectedZoneLatitude": 48263833,
-              "protectedZoneLongitude": -1569924097
-            }
-          ]
-        }
-      },
-      "lowFrequencyContainer": {
-        "basicVehicleContainerLowFrequency": {
-          "vehicleRole": "specialTransport",
-          "exteriorLights": "38",
-          "pathHistory": []
-        }
-      },
-      "specialVehicleContainer": {
-        "safetyCarContainer": {
-          "lightBarSirenInUse": "00"
-        }
+        "rsuContainerHighFrequency": {}
       },
       "extensionContainers": [
         {
-          "twoWheelerContainer": {}
+          "pathPredictionContainer": {
+            "pathPredictedList": [
+              {
+                "pathPredicted": [
+                  {
+                    "deltaLatitude": -127418,
+                    "deltaLongitude": -29671,
+                    "deltaAltitude": -1879,
+                    "altitudeConfidence": "alt-000-01"
+                  },
+                  {
+                    "deltaLatitude": -75799,
+                    "deltaLongitude": -72391,
+                    "deltaAltitude": 2912,
+                    "altitudeConfidence": "alt-005-00"
+                  }
+                ],
+                "usageIndication": "navigation",
+                "confidenceLevel": 12
+              }
+            ]
+          }
         }
       ]
     }

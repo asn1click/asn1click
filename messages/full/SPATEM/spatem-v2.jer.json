@@ -2,56 +2,56 @@
   "header": {
     "protocolVersion": 2,
     "messageID": 4,
-    "stationID": 2464630431
+    "stationID": 4285505075
   },
   "spat": {
-    "timeStamp": 14387,
+    "timeStamp": 337777,
     "name": "Sed ut p",
     "intersections": [
       {
         "name": "Sed ut p",
         "id": {
-          "region": 10587,
-          "id": 37136
+          "region": 49598,
+          "id": 51226
         },
-        "revision": 47,
-        "status": "C537",
-        "moy": 496650,
-        "timeStamp": 54896,
+        "revision": 79,
+        "status": "4CD7",
+        "moy": 384479,
+        "timeStamp": 52785,
         "enabledLanes": [
-          43
+          214
         ],
         "states": [
           {
             "movementName": "Sed ut p",
-            "signalGroup": 139,
+            "signalGroup": 175,
             "state-time-speed": [
               {
-                "eventState": "caution-Conflicting-Traffic",
+                "eventState": "pre-Movement",
                 "timing": {
-                  "startTime": 1376,
-                  "minEndTime": 32909,
-                  "maxEndTime": 15319,
-                  "likelyTime": 32128,
-                  "confidence": 0,
-                  "nextTime": 15222
+                  "startTime": 11009,
+                  "minEndTime": 1883,
+                  "maxEndTime": 21729,
+                  "likelyTime": 10870,
+                  "confidence": 14,
+                  "nextTime": 26988
                 },
                 "speeds": [
                   {
-                    "type": "ecoDrive",
-                    "speed": 103,
-                    "confidence": "prec5ms",
-                    "distance": 3077,
-                    "class": 42
+                    "type": "transit",
+                    "speed": 50,
+                    "confidence": "prec100ms",
+                    "distance": 1881,
+                    "class": 109
                   }
                 ]
               }
             ],
             "maneuverAssistList": [
               {
-                "connectionID": 138,
-                "queueLength": 9137,
-                "availableStorageLength": 9177,
+                "connectionID": 216,
+                "queueLength": 1211,
+                "availableStorageLength": 7158,
                 "waitOnStop": false,
                 "pedBicycleDetect": true
               }
@@ -60,9 +60,9 @@
         ],
         "maneuverAssistList": [
           {
-            "connectionID": 124,
-            "queueLength": 6531,
-            "availableStorageLength": 9955,
+            "connectionID": 254,
+            "queueLength": 7041,
+            "availableStorageLength": 8235,
             "waitOnStop": false,
             "pedBicycleDetect": false
           }

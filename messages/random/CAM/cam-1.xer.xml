@@ -3,55 +3,55 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageID>2</messageID>
-        <stationID>3238044600</stationID>
+        <stationID>3232647406</stationID>
     </header>
     <cam>
-        <generationDeltaTime>61603</generationDeltaTime>
+        <generationDeltaTime>29412</generationDeltaTime>
         <camParameters>
             <basicContainer>
-                <stationType>100</stationType>
+                <stationType>173</stationType>
                 <referencePosition>
-                    <latitude>-19269168</latitude>
-                    <longitude>943513714</longitude>
+                    <latitude>798644000</latitude>
+                    <longitude>401982120</longitude>
                     <positionConfidenceEllipse>
-                        <semiMajorConfidence>1948</semiMajorConfidence>
-                        <semiMinorConfidence>978</semiMinorConfidence>
-                        <semiMajorOrientation>550</semiMajorOrientation>
+                        <semiMajorConfidence>72</semiMajorConfidence>
+                        <semiMinorConfidence>1598</semiMinorConfidence>
+                        <semiMajorOrientation>3426</semiMajorOrientation>
                     </positionConfidenceEllipse>
                     <altitude>
-                        <altitudeValue>587478</altitudeValue>
-                        <altitudeConfidence><alt-000-05/></altitudeConfidence>
+                        <altitudeValue>-49195</altitudeValue>
+                        <altitudeConfidence><alt-000-20/></altitudeConfidence>
                     </altitude>
                 </referencePosition>
             </basicContainer>
             <highFrequencyContainer>
                 <basicVehicleContainerHighFrequency>
                     <heading>
-                        <headingValue>2625</headingValue>
-                        <headingConfidence>29</headingConfidence>
+                        <headingValue>534</headingValue>
+                        <headingConfidence>81</headingConfidence>
                     </heading>
                     <speed>
-                        <speedValue>13259</speedValue>
-                        <speedConfidence>53</speedConfidence>
+                        <speedValue>11885</speedValue>
+                        <speedConfidence>27</speedConfidence>
                     </speed>
                     <driveDirection><unavailable/></driveDirection>
                     <vehicleLength>
-                        <vehicleLengthValue>357</vehicleLengthValue>
-                        <vehicleLengthConfidenceIndication><trailerPresentWithUnknownLength/></vehicleLengthConfidenceIndication>
+                        <vehicleLengthValue>606</vehicleLengthValue>
+                        <vehicleLengthConfidenceIndication><trailerPresentWithKnownLength/></vehicleLengthConfidenceIndication>
                     </vehicleLength>
-                    <vehicleWidth>1</vehicleWidth>
+                    <vehicleWidth>19</vehicleWidth>
                     <longitudinalAcceleration>
-                        <longitudinalAccelerationValue>40</longitudinalAccelerationValue>
-                        <longitudinalAccelerationConfidence>82</longitudinalAccelerationConfidence>
+                        <longitudinalAccelerationValue>158</longitudinalAccelerationValue>
+                        <longitudinalAccelerationConfidence>22</longitudinalAccelerationConfidence>
                     </longitudinalAcceleration>
                     <curvature>
-                        <curvatureValue>846</curvatureValue>
-                        <curvatureConfidence><onePerMeter-0-0005/></curvatureConfidence>
+                        <curvatureValue>-599</curvatureValue>
+                        <curvatureConfidence><onePerMeter-0-0001/></curvatureConfidence>
                     </curvature>
-                    <curvatureCalculationMode><unavailable/></curvatureCalculationMode>
+                    <curvatureCalculationMode><yawRateUsed/></curvatureCalculationMode>
                     <yawRate>
-                        <yawRateValue>-29362</yawRateValue>
-                        <yawRateConfidence><degSec-010-00/></yawRateConfidence>
+                        <yawRateValue>-18320</yawRateValue>
+                        <yawRateConfidence><degSec-000-01/></yawRateConfidence>
                     </yawRate>
                 </basicVehicleContainerHighFrequency>
             </highFrequencyContainer>

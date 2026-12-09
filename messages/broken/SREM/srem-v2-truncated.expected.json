@@ -1,6 +1,6 @@
 {
-  "error": "invalid value while decoding SREM.srm.requestor.type.iso3883 (field starts at bit 282): the encoded index selects no defined value/alternative",
+  "error": "invalid value while decoding SREM.srm.requestor.type.iso3883 (field starts at bit 283): the encoded index selects no defined value/alternative",
   "failurePath": "SREM.srm.requestor.type.iso3883",
-  "failureBit": 282,
+  "failureBit": 283,
   "payloadBits": 280
 }

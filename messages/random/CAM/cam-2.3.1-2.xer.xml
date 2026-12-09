@@ -3,61 +3,54 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageId>2</messageId>
-        <stationId>63013728</stationId>
+        <stationId>760074910</stationId>
     </header>
     <cam>
-        <generationDeltaTime>1199</generationDeltaTime>
+        <generationDeltaTime>38012</generationDeltaTime>
         <camParameters>
             <basicContainer>
-                <stationType>250</stationType>
+                <stationType>145</stationType>
                 <referencePosition>
-                    <latitude>-99637173</latitude>
-                    <longitude>-1130641409</longitude>
+                    <latitude>599381251</latitude>
+                    <longitude>-543543433</longitude>
                     <positionConfidenceEllipse>
-                        <semiMajorAxisLength>1492</semiMajorAxisLength>
-                        <semiMinorAxisLength>651</semiMinorAxisLength>
-                        <semiMajorAxisOrientation>649</semiMajorAxisOrientation>
+                        <semiMajorAxisLength>713</semiMajorAxisLength>
+                        <semiMinorAxisLength>2452</semiMinorAxisLength>
+                        <semiMajorAxisOrientation>3140</semiMajorAxisOrientation>
                     </positionConfidenceEllipse>
                     <altitude>
-                        <altitudeValue>742792</altitudeValue>
-                        <altitudeConfidence><unavailable/></altitudeConfidence>
+                        <altitudeValue>618591</altitudeValue>
+                        <altitudeConfidence><alt-000-20/></altitudeConfidence>
                     </altitude>
                 </referencePosition>
             </basicContainer>
             <highFrequencyContainer>
                 <rsuContainerHighFrequency>
-                    <protectedCommunicationZonesRSU>
-                        <ProtectedCommunicationZone>
-                            <protectedZoneType><temporaryCenDsrcTolling/></protectedZoneType>
-                            <expiryTime>633737914610</expiryTime>
-                            <protectedZoneLatitude>-329911701</protectedZoneLatitude>
-                            <protectedZoneLongitude>-1650100350</protectedZoneLongitude>
-                            <protectedZoneRadius>141</protectedZoneRadius>
-                            <protectedZoneId>13875951</protectedZoneId>
-                        </ProtectedCommunicationZone>
-                        <ProtectedCommunicationZone>
-                            <protectedZoneType><permanentCenDsrcTolling/></protectedZoneType>
-                            <protectedZoneLatitude>48263833</protectedZoneLatitude>
-                            <protectedZoneLongitude>-1569924097</protectedZoneLongitude>
-                        </ProtectedCommunicationZone>
-                    </protectedCommunicationZonesRSU>
                 </rsuContainerHighFrequency>
             </highFrequencyContainer>
-            <lowFrequencyContainer>
-                <basicVehicleContainerLowFrequency>
-                    <vehicleRole><specialTransport/></vehicleRole>
-                    <exteriorLights>00111000</exteriorLights>
-                    <pathHistory></pathHistory>
-                </basicVehicleContainerLowFrequency>
-            </lowFrequencyContainer>
-            <specialVehicleContainer>
-                <safetyCarContainer>
-                    <lightBarSirenInUse>00</lightBarSirenInUse>
-                </safetyCarContainer>
-            </specialVehicleContainer>
             <extensionContainers>
-                <twoWheelerContainer>
-                </twoWheelerContainer>
+                <pathPredictionContainer>
+                    <pathPredictedList>
+                        <PathPredicted2>
+                            <pathPredicted>
+                                <PathPointPredicted>
+                                    <deltaLatitude>-127418</deltaLatitude>
+                                    <deltaLongitude>-29671</deltaLongitude>
+                                    <deltaAltitude>-1879</deltaAltitude>
+                                    <altitudeConfidence><alt-000-01/></altitudeConfidence>
+                                </PathPointPredicted>
+                                <PathPointPredicted>
+                                    <deltaLatitude>-75799</deltaLatitude>
+                                    <deltaLongitude>-72391</deltaLongitude>
+                                    <deltaAltitude>2912</deltaAltitude>
+                                    <altitudeConfidence><alt-005-00/></altitudeConfidence>
+                                </PathPointPredicted>
+                            </pathPredicted>
+                            <usageIndication><navigation/></usageIndication>
+                            <confidenceLevel>12</confidenceLevel>
+                        </PathPredicted2>
+                    </pathPredictedList>
+                </pathPredictionContainer>
             </extensionContainers>
         </camParameters>
     </cam>

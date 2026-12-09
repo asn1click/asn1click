@@ -3,25 +3,22 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageID>6</messageID>
-        <stationID>2133304807</stationID>
+        <stationID>1680796866</stationID>
     </header>
     <ivi>
         <mandatory>
             <serviceProviderId>
-                <countryCode>0000110110</countryCode>
-                <providerIdentifier>2887</providerIdentifier>
+                <countryCode>0001101010</countryCode>
+                <providerIdentifier>4430</providerIdentifier>
             </serviceProviderId>
-            <iviIdentificationNumber>4091</iviIdentificationNumber>
-            <timeStamp>3846341801536</timeStamp>
-            <iviStatus>1</iviStatus>
+            <iviIdentificationNumber>27981</iviIdentificationNumber>
+            <timeStamp>4256527419709</timeStamp>
+            <validTo>3336421729324</validTo>
+            <iviStatus>7</iviStatus>
             <connectedDenms>
                 <ActionID>
-                    <originatingStationID>714111502</originatingStationID>
-                    <sequenceNumber>59778</sequenceNumber>
-                </ActionID>
-                <ActionID>
-                    <originatingStationID>175454512</originatingStationID>
-                    <sequenceNumber>26007</sequenceNumber>
+                    <originatingStationID>1378623023</originatingStationID>
+                    <sequenceNumber>37090</sequenceNumber>
                 </ActionID>
             </connectedDenms>
         </mandatory>

@@ -3,175 +3,105 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageID>5</messageID>
-        <stationID>543006162</stationID>
+        <stationID>650456473</stationID>
     </header>
     <map>
-        <timeStamp>194192</timeStamp>
-        <msgIssueRevision>0</msgIssueRevision>
-        <layerType><roadwaySectionData/></layerType>
+        <msgIssueRevision>116</msgIssueRevision>
+        <layerID>69</layerID>
         <roadSegments>
             <RoadSegment>
                 <id>
-                    <id>2578</id>
+                    <id>54092</id>
                 </id>
-                <revision>29</revision>
+                <revision>43</revision>
                 <refPoint>
-                    <lat>211157113</lat>
-                    <long>-497382072</long>
+                    <lat>700885878</lat>
+                    <long>118645216</long>
                 </refPoint>
+                <laneWidth>20404</laneWidth>
                 <speedLimits>
                     <RegulatorySpeedLimit>
-                        <type><maxSpeedInSchoolZone/></type>
-                        <speed>2895</speed>
+                        <type><truckMaxSpeed/></type>
+                        <speed>3266</speed>
                     </RegulatorySpeedLimit>
                 </speedLimits>
                 <roadLaneSet>
                     <GenericLane>
-                        <laneID>207</laneID>
-                        <name>Sed ut p</name>
+                        <laneID>78</laneID>
+                        <egressApproach>14</egressApproach>
                         <laneAttributes>
-                            <directionalUse>10</directionalUse>
-                            <sharedWith>0000010010</sharedWith>
+                            <directionalUse>11</directionalUse>
+                            <sharedWith>0000111111</sharedWith>
                             <laneType>
-                                <parking>0101110001011010</parking>
-                            </laneType>
-                        </laneAttributes>
-                        <maneuvers>110101001000</maneuvers>
-                        <nodeList>
-                            <nodes>
-                                <NodeXY>
-                                    <delta>
-                                        <node-XY6>
-                                            <x>-9903</x>
-                                            <y>-1537</y>
-                                        </node-XY6>
-                                    </delta>
-                                </NodeXY>
-                                <NodeXY>
-                                    <delta>
-                                        <node-XY1>
-                                            <x>-232</x>
-                                            <y>414</y>
-                                        </node-XY1>
-                                    </delta>
-                                </NodeXY>
-                                <NodeXY>
-                                    <delta>
-                                        <node-LatLon>
-                                            <lon>-623765559</lon>
-                                            <lat>-799473142</lat>
-                                        </node-LatLon>
-                                    </delta>
-                                </NodeXY>
-                            </nodes>
-                        </nodeList>
-                    </GenericLane>
-                    <GenericLane>
-                        <laneID>236</laneID>
-                        <ingressApproach>2</ingressApproach>
-                        <egressApproach>12</egressApproach>
-                        <laneAttributes>
-                            <directionalUse>10</directionalUse>
-                            <sharedWith>0100110110</sharedWith>
-                            <laneType>
-                                <bikeLane>0111000010011100</bikeLane>
+                                <striping>0001101101111011</striping>
                             </laneType>
                         </laneAttributes>
                         <nodeList>
                             <computed>
-                                <referenceLaneId>187</referenceLaneId>
+                                <referenceLaneId>64</referenceLaneId>
                                 <offsetXaxis>
-                                    <large>-23589</large>
+                                    <large>4053</large>
                                 </offsetXaxis>
                                 <offsetYaxis>
-                                    <small>721</small>
+                                    <large>-613</large>
                                 </offsetYaxis>
-                                <scaleXaxis>-1483</scaleXaxis>
-                            </computed>
-                        </nodeList>
-                    </GenericLane>
-                    <GenericLane>
-                        <laneID>126</laneID>
-                        <name>Sed ut</name>
-                        <laneAttributes>
-                            <directionalUse>00</directionalUse>
-                            <sharedWith>1010011111</sharedWith>
-                            <laneType>
-                                <crosswalk>1101001001100100</crosswalk>
-                            </laneType>
-                        </laneAttributes>
-                        <nodeList>
-                            <computed>
-                                <referenceLaneId>234</referenceLaneId>
-                                <offsetXaxis>
-                                    <small>-424</small>
-                                </offsetXaxis>
-                                <offsetYaxis>
-                                    <large>12800</large>
-                                </offsetYaxis>
+                                <scaleXaxis>-800</scaleXaxis>
                             </computed>
                         </nodeList>
                     </GenericLane>
                 </roadLaneSet>
             </RoadSegment>
             <RoadSegment>
-                <name>Sed ut per</name>
                 <id>
-                    <id>23837</id>
+                    <id>48266</id>
                 </id>
-                <revision>13</revision>
+                <revision>126</revision>
                 <refPoint>
-                    <lat>596600852</lat>
-                    <long>63224444</long>
+                    <lat>55425910</lat>
+                    <long>237013984</long>
+                    <elevation>14546</elevation>
                 </refPoint>
                 <roadLaneSet>
                     <GenericLane>
-                        <laneID>165</laneID>
-                        <ingressApproach>7</ingressApproach>
+                        <laneID>90</laneID>
+                        <name>Sed ut perspiciatis un</name>
+                        <ingressApproach>1</ingressApproach>
                         <laneAttributes>
-                            <directionalUse>00</directionalUse>
-                            <sharedWith>1110110010</sharedWith>
+                            <directionalUse>11</directionalUse>
+                            <sharedWith>1001100001</sharedWith>
                             <laneType>
-                                <vehicle>00001101</vehicle>
+                                <median>0001001110110010</median>
                             </laneType>
                         </laneAttributes>
                         <nodeList>
                             <nodes>
                                 <NodeXY>
                                     <delta>
-                                        <node-XY3>
-                                            <x>411</x>
-                                            <y>-186</y>
-                                        </node-XY3>
+                                        <node-XY1>
+                                            <x>355</x>
+                                            <y>160</y>
+                                        </node-XY1>
+                                    </delta>
+                                    <attributes>
+                                        <localNode><closedToTraffic/>
+                                        </localNode>
+                                    </attributes>
+                                </NodeXY>
+                                <NodeXY>
+                                    <delta>
+                                        <node-XY6>
+                                            <x>24875</x>
+                                            <y>-26182</y>
+                                        </node-XY6>
                                     </delta>
                                 </NodeXY>
                                 <NodeXY>
                                     <delta>
                                         <node-LatLon>
-                                            <lon>386360175</lon>
-                                            <lat>-693536156</lat>
+                                            <lon>-1417519413</lon>
+                                            <lat>-3917195</lat>
                                         </node-LatLon>
                                     </delta>
-                                </NodeXY>
-                                <NodeXY>
-                                    <delta>
-                                        <node-XY3>
-                                            <x>1162</x>
-                                            <y>-799</y>
-                                        </node-XY3>
-                                    </delta>
-                                </NodeXY>
-                                <NodeXY>
-                                    <delta>
-                                        <node-XY3>
-                                            <x>-1364</x>
-                                            <y>523</y>
-                                        </node-XY3>
-                                    </delta>
-                                    <attributes>
-                                        <disabled><costToPark/>
-                                        </disabled>
-                                    </attributes>
                                 </NodeXY>
                             </nodes>
                         </nodeList>

@@ -2,46 +2,46 @@
   "header": {
     "protocolVersion": 2,
     "messageID": 10,
-    "stationID": 2257702233
+    "stationID": 3761293295
   },
   "ssm": {
-    "timeStamp": 335616,
-    "second": 19196,
-    "sequenceNumber": 16,
+    "timeStamp": 12562,
+    "second": 50021,
+    "sequenceNumber": 71,
     "status": [
       {
-        "sequenceNumber": 78,
+        "sequenceNumber": 18,
         "id": {
-          "region": 36924,
-          "id": 46119
+          "region": 32129,
+          "id": 18179
         },
         "sigStatus": [
           {
             "requester": {
               "id": {
-                "stationID": 1333118300
+                "entityID": "3de6a866"
               },
-              "request": 148,
-              "sequenceNumber": 15,
-              "role": "transit",
+              "request": 39,
+              "sequenceNumber": 85,
+              "role": "military",
               "typeData": {
-                "role": "none-unknown",
+                "role": "basicVehicle",
                 "subrole": "requestSubRole7",
-                "request": "requestImportanceLevel4",
-                "iso3883": 195,
-                "hpmsType": "bus"
+                "request": "requestImportanceLevel9",
+                "iso3883": 239,
+                "hpmsType": "axleCnt6Trailer"
               }
             },
             "inboundOn": {
-              "connection": 231
+              "connection": 156
             },
             "outboundOn": {
-              "connection": 54
+              "connection": 253
             },
-            "minute": 63244,
-            "second": 39429,
-            "duration": 33237,
-            "status": "unknown"
+            "minute": 395367,
+            "second": 40854,
+            "duration": 61833,
+            "status": "watchOtherTraffic"
           }
         ]
       }

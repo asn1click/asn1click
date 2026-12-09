@@ -2,33 +2,79 @@
   "header": {
     "protocolVersion": 2,
     "messageId": 1,
-    "stationId": 2600600351
+    "stationId": 1016773052
   },
   "denm": {
     "management": {
       "actionId": {
-        "originatingStationId": 3467234331,
-        "sequenceNumber": 57593
+        "originatingStationId": 3628352162,
+        "sequenceNumber": 7813
       },
-      "detectionTime": 2935017978111,
-      "referenceTime": 847615031676,
-      "termination": "isNegation",
+      "detectionTime": 765164211264,
+      "referenceTime": 106904148129,
       "eventPosition": {
-        "latitude": 163203759,
-        "longitude": 1550569576,
+        "latitude": 95441879,
+        "longitude": -1401092518,
         "positionConfidenceEllipse": {
-          "semiMajorConfidence": 3759,
-          "semiMinorConfidence": 3110,
-          "semiMajorOrientation": 3541
+          "semiMajorConfidence": 1629,
+          "semiMinorConfidence": 289,
+          "semiMajorOrientation": 2940
         },
         "altitude": {
-          "altitudeValue": -10177,
-          "altitudeConfidence": "outOfRange"
+          "altitudeValue": -19926,
+          "altitudeConfidence": "alt-050-00"
         }
       },
-      "awarenessDistance": "over10km",
-      "validityDuration": 85165,
-      "stationType": 54
+      "validityDuration": 29299,
+      "transmissionInterval": 8019,
+      "stationType": 237
+    },
+    "alacarte": {
+      "roadConfiguration": {
+        "roadConfigurationConfidence": {
+          "usedDetectionInformation": "7C3C",
+          "usedStoredInformation": "BD"
+        },
+        "roadConfigurationSectionList": [
+          {
+            "roadSectionDefinition": {
+              "startingPointSection": {
+                "latitude": 206694713,
+                "longitude": -647063209,
+                "altitude": 733274
+              },
+              "lengthOfSection": 11896,
+              "connectedPaths": [
+                4
+              ],
+              "includedPaths": [
+                11
+              ],
+              "isEventZoneIncluded": true,
+              "isEventZoneConnected": false
+            },
+            "laneConfiguration": [
+              {
+                "laneNumber": 1,
+                "direction": 0,
+                "laneWidth": 415
+              },
+              {
+                "laneNumber": 1,
+                "direction": 2
+              },
+              {
+                "laneNumber": 8,
+                "direction": 1,
+                "laneWidth": 46
+              }
+            ],
+            "mapemConfiguration": [
+              {}
+            ]
+          }
+        ]
+      }
     }
   }
 }

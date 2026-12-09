@@ -2,99 +2,99 @@
   "header": {
     "protocolVersion": 2,
     "messageID": 5,
-    "stationID": 2164937281
+    "stationID": 1162578609
   },
   "map": {
-    "timeStamp": 430553,
-    "msgIssueRevision": 121,
-    "layerType": "parkingAreaData",
-    "layerID": 26,
+    "timeStamp": 186894,
+    "msgIssueRevision": 27,
+    "layerType": "generalMapData",
+    "layerID": 47,
     "intersections": [
       {
         "name": "Sed ut p",
         "id": {
-          "region": 25799,
-          "id": 20444
+          "region": 18791,
+          "id": 44627
         },
-        "revision": 13,
+        "revision": 65,
         "refPoint": {
-          "lat": -603835941,
-          "long": -1524689628,
-          "elevation": 58362
+          "lat": 47345534,
+          "long": 1438941680,
+          "elevation": 23126
         },
-        "laneWidth": 30154,
+        "laneWidth": 14800,
         "speedLimits": [
           {
             "type": "vehiclesWithTrailersNightMaxSpeed",
-            "speed": 3750
+            "speed": 4652
           }
         ],
         "laneSet": [
           {
-            "laneID": 233,
+            "laneID": 177,
             "name": "Sed ut p",
-            "ingressApproach": 11,
-            "egressApproach": 6,
+            "ingressApproach": 15,
+            "egressApproach": 7,
             "laneAttributes": {
               "directionalUse": "00",
-              "sharedWith": "FD00",
+              "sharedWith": "72C0",
               "laneType": {
-                "crosswalk": "99B8"
+                "trackedVehicle": "BB33"
               }
             },
-            "maneuvers": "5E60",
+            "maneuvers": "BF50",
             "nodeList": {
               "nodes": [
                 {
                   "delta": {
                     "node-XY5": {
-                      "x": 1769,
-                      "y": -2216
+                      "x": 1575,
+                      "y": -4617
                     }
                   },
                   "attributes": {
                     "localNode": [
-                      "downstreamStartNode"
+                      "roundedCapStyleA"
                     ],
                     "disabled": [
-                      "taperToCenterLine"
+                      "audibleSignalingPresent"
                     ],
                     "enabled": [
-                      "doNotBlock"
+                      "taperToRight"
                     ],
                     "data": [
                       {
-                        "pathEndPointAngle": 0
+                        "laneCrownPointRight": 18
                       }
                     ],
-                    "dWidth": -53,
-                    "dElevation": 480
+                    "dWidth": -134,
+                    "dElevation": -62
                   }
                 },
                 {
                   "delta": {
-                    "node-XY1": {
-                      "x": 167,
-                      "y": -503
+                    "node-XY2": {
+                      "x": -516,
+                      "y": 262
                     }
                   },
                   "attributes": {
                     "localNode": [
-                      "curbPresentAtStepOff"
+                      "roundedCapStyleB"
                     ],
                     "disabled": [
-                      "taperToRight"
+                      "mergingLaneRight"
                     ],
                     "enabled": [
-                      "midBlockCurbPresent"
+                      "taperToCenterLine"
                     ],
                     "data": [
                       {
-                        "laneCrownPointRight": 75
+                        "laneAngle": -4
                       }
                     ],
-                    "dWidth": 70,
-                    "dElevation": -368
+                    "dWidth": -455,
+                    "dElevation": -284
                   }
                 }
               ]
@@ -102,20 +102,20 @@
             "connectsTo": [
               {
                 "connectingLane": {
-                  "lane": 251,
-                  "maneuver": "7250"
+                  "lane": 38,
+                  "maneuver": "08D0"
                 },
                 "remoteIntersection": {
-                  "region": 21521,
-                  "id": 58577
+                  "region": 16394,
+                  "id": 24499
                 },
-                "signalGroup": 139,
-                "userClass": 230,
-                "connectionID": 223
+                "signalGroup": 104,
+                "userClass": 191,
+                "connectionID": 112
               }
             ],
             "overlays": [
-              70
+              140
             ]
           }
         ]
@@ -125,109 +125,67 @@
       {
         "name": "Sed ut p",
         "id": {
-          "region": 24701,
-          "id": 15575
+          "region": 55837,
+          "id": 17959
         },
-        "revision": 0,
+        "revision": 38,
         "refPoint": {
-          "lat": 793112133,
-          "long": -257184317,
-          "elevation": 37138
+          "lat": 13585325,
+          "long": 647150053,
+          "elevation": 14271
         },
-        "laneWidth": 26852,
+        "laneWidth": 20413,
         "speedLimits": [
           {
-            "type": "maxSpeedInConstructionZone",
-            "speed": 7946
+            "type": "vehicleMinSpeed",
+            "speed": 4877
           }
         ],
         "roadLaneSet": [
           {
-            "laneID": 115,
+            "laneID": 246,
             "name": "Sed ut p",
-            "ingressApproach": 7,
-            "egressApproach": 0,
+            "ingressApproach": 1,
+            "egressApproach": 1,
             "laneAttributes": {
               "directionalUse": "80",
-              "sharedWith": "5C80",
+              "sharedWith": "C040",
               "laneType": {
-                "crosswalk": "9A33"
+                "parking": "8D53"
               }
             },
-            "maneuvers": "20B0",
+            "maneuvers": "B9E0",
             "nodeList": {
-              "nodes": [
-                {
-                  "delta": {
-                    "node-XY1": {
-                      "x": -170,
-                      "y": 19
-                    }
-                  },
-                  "attributes": {
-                    "localNode": [
-                      "reserved"
-                    ],
-                    "disabled": [
-                      "bikeBoxInFront"
-                    ],
-                    "enabled": [
-                      "turnOutPointOnRight"
-                    ],
-                    "data": [
-                      {
-                        "laneCrownPointRight": 80
-                      }
-                    ],
-                    "dWidth": -156,
-                    "dElevation": 181
-                  }
+              "computed": {
+                "referenceLaneId": 93,
+                "offsetXaxis": {
+                  "large": 31072
                 },
-                {
-                  "delta": {
-                    "node-XY6": {
-                      "x": 8209,
-                      "y": 14769
-                    }
-                  },
-                  "attributes": {
-                    "localNode": [
-                      "stopLine"
-                    ],
-                    "disabled": [
-                      "parallelParking"
-                    ],
-                    "enabled": [
-                      "taperToCenterLine"
-                    ],
-                    "data": [
-                      {
-                        "laneCrownPointRight": 106
-                      }
-                    ],
-                    "dWidth": -490,
-                    "dElevation": -368
-                  }
-                }
-              ]
+                "offsetYaxis": {
+                  "large": -15640
+                },
+                "rotateXY": 11670,
+                "scaleXaxis": 51,
+                "scaleYaxis": -1306
+              }
             },
             "connectsTo": [
               {
                 "connectingLane": {
-                  "lane": 141,
-                  "maneuver": "E6E0"
+                  "lane": 239,
+                  "maneuver": "AD70"
                 },
                 "remoteIntersection": {
-                  "region": 24341,
-                  "id": 4302
+                  "region": 64842,
+                  "id": 36714
                 },
-                "signalGroup": 8,
-                "userClass": 84,
-                "connectionID": 16
+                "signalGroup": 242,
+                "userClass": 144,
+                "connectionID": 214
               }
             ],
             "overlays": [
-              197
+              140
             ]
           }
         ]

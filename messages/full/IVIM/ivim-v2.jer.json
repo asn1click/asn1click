@@ -2,184 +2,73 @@
   "header": {
     "protocolVersion": 2,
     "messageID": 6,
-    "stationID": 3936383798
+    "stationID": 1917003530
   },
   "ivi": {
     "mandatory": {
       "serviceProviderId": {
-        "countryCode": "7DC0",
-        "providerIdentifier": 13365
+        "countryCode": "DD80",
+        "providerIdentifier": 542
       },
-      "iviIdentificationNumber": 26337,
-      "timeStamp": 4342179509587,
-      "validFrom": 1807587775539,
-      "validTo": 1341308616482,
+      "iviIdentificationNumber": 8334,
+      "timeStamp": 2187873828967,
+      "validFrom": 752481923283,
+      "validTo": 4054801232968,
       "connectedIviStructures": [
-        13510
+        26846
       ],
-      "iviStatus": 5,
+      "iviStatus": 7,
       "connectedDenms": [
         {
-          "originatingStationID": 48990740,
-          "sequenceNumber": 62035
+          "originatingStationID": 2638916793,
+          "sequenceNumber": 3253
         }
       ]
     },
     "optional": [
       {
-        "rcc": [
-          {
-            "relevanceZoneIds": [
-              1
-            ],
-            "roadType": "nonUrban-WithStructuralSeparationToOppositeLanes",
-            "laneConfiguration": [
-              {
-                "laneNumber": 0,
-                "direction": 0,
-                "validity": {
-                  "year": {
-                    "yearRangeStartYear": 2069,
-                    "yearRangeEndYear": 2041
-                  },
-                  "month-day": {
-                    "dateRangeStartMonthDay": {
-                      "month": 10,
-                      "day": 10
-                    },
-                    "dateRangeEndMonthDay": {
-                      "month": 8,
-                      "day": 9
-                    }
-                  },
-                  "repeatingPeriodDayTypes": "00",
-                  "hourMinutes": {
-                    "timeRangeStartTime": {
-                      "hours": 20,
-                      "mins": 55
-                    },
-                    "timeRangeEndTime": {
-                      "hours": 6,
-                      "mins": 41
-                    }
-                  },
-                  "dateRangeOfWeek": "7D",
-                  "durationHourMinute": {
-                    "hours": 1,
-                    "mins": 34
-                  }
-                },
-                "laneType": 13,
-                "laneTypeQualifier": {
-                  "tractor": {
-                    "equalTo": [
-                      {
-                        "iso3833VehicleType": 115
-                      }
-                    ],
-                    "notEqualTo": [
-                      {
-                        "usage": "reserved2"
-                      }
-                    ],
-                    "ranges": [
-                      {
-                        "comparisonOperator": 1,
-                        "limits": {
-                          "numberOfAxles": 2
-                        }
-                      }
-                    ]
-                  },
-                  "trailer": [
+        "glc": {
+          "referencePosition": {
+            "latitude": -181172940,
+            "longitude": 1361335648,
+            "positionConfidenceEllipse": {
+              "semiMajorConfidence": 2431,
+              "semiMinorConfidence": 2210,
+              "semiMajorOrientation": 352
+            },
+            "altitude": {
+              "altitudeValue": 359948,
+              "altitudeConfidence": "alt-000-02"
+            }
+          },
+          "referencePositionTime": 819748806534,
+          "referencePositionHeading": {
+            "headingValue": 1937,
+            "headingConfidence": 18
+          },
+          "referencePositionSpeed": {
+            "speedValue": 8811,
+            "speedConfidence": 25
+          },
+          "parts": [
+            {
+              "zoneId": 32,
+              "laneNumber": 3,
+              "zoneExtension": 247,
+              "zoneHeading": 808,
+              "zone": {
+                "area": {
+                  "absolutePositions": [
                     {
-                      "equalTo": [
-                        {
-                          "engineCharacteristics": 41
-                        }
-                      ],
-                      "notEqualTo": [
-                        {
-                          "loadType": {
-                            "goodsType": 9,
-                            "dangerousGoodsType": "nonFlammableGases",
-                            "specialTransportType": "F0"
-                          }
-                        }
-                      ],
-                      "ranges": [
-                        {
-                          "comparisonOperator": 1,
-                          "limits": {
-                            "exhaustEmissionValues": {
-                              "unitType": "mg-km",
-                              "emissionCO": 32094,
-                              "emissionHC": 54175,
-                              "emissionNOX": 27311,
-                              "emissionHCNOX": 26805
-                            }
-                          }
-                        }
-                      ]
+                      "latitude": 554328438,
+                      "longitude": 299341130
                     }
-                  ],
-                  "train": {
-                    "equalTo": [
-                      {
-                        "simpleVehicleType": 146
-                      }
-                    ],
-                    "notEqualTo": [
-                      {
-                        "loadType": {
-                          "goodsType": 8,
-                          "dangerousGoodsType": "explosives6",
-                          "specialTransportType": "60"
-                        }
-                      }
-                    ],
-                    "ranges": [
-                      {
-                        "comparisonOperator": 2,
-                        "limits": {
-                          "numberOfAxles": 6
-                        }
-                      }
-                    ]
-                  }
-                },
-                "laneStatus": 2,
-                "laneWidth": 471,
-                "detectionZoneIds": [
-                  26
-                ],
-                "relevanceZoneIds": [
-                  4
-                ],
-                "laneCharacteristics": {
-                  "zoneDefinitionAccuracy": 1,
-                  "existinglaneMarkingStatus": true,
-                  "newlaneMarkingColour": 2,
-                  "laneDelimitationLeft": 3,
-                  "laneDelimitationRight": 1,
-                  "mergingWith": 26
-                },
-                "laneSurfaceStaticCharacteristics": {
-                  "frictionCoefficient": 2,
-                  "material": 3,
-                  "wear": 4,
-                  "avBankingAngle": 19
-                },
-                "laneSurfaceDynamicCharacteristics": {
-                  "condition": 3,
-                  "temperature": -66,
-                  "iceOrWaterDepth": 92,
-                  "treatment": 5
+                  ]
                 }
               }
-            ]
-          }
-        ]
+            }
+          ]
+        }
       }
     ]
   }

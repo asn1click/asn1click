@@ -2,51 +2,53 @@
   "header": {
     "protocolVersion": 3,
     "messageId": 16,
-    "stationId": 4230193428
+    "stationId": 3473760247
   },
   "vam": {
-    "generationDeltaTime": 54218,
+    "generationDeltaTime": 63745,
     "vamParameters": {
       "basicContainer": {
-        "stationType": 89,
+        "stationType": 211,
         "referencePosition": {
-          "latitude": 718412636,
-          "longitude": 998806614,
+          "latitude": -306012944,
+          "longitude": -1602386452,
           "positionConfidenceEllipse": {
-            "semiMajorAxisLength": 1124,
-            "semiMinorAxisLength": 3349,
-            "semiMajorAxisOrientation": 1874
+            "semiMajorAxisLength": 2947,
+            "semiMinorAxisLength": 3941,
+            "semiMajorAxisOrientation": 3116
           },
           "altitude": {
-            "altitudeValue": 280023,
-            "altitudeConfidence": "alt-000-02"
+            "altitudeValue": 328354,
+            "altitudeConfidence": "unavailable"
           }
         }
       },
       "vruHighFrequencyContainer": {
         "heading": {
-          "value": 2562,
-          "confidence": 98
+          "value": 2168,
+          "confidence": 61
         },
         "speed": {
-          "speedValue": 3071,
-          "speedConfidence": 65
+          "speedValue": 12301,
+          "speedConfidence": 46
         },
         "longitudinalAcceleration": {
-          "longitudinalAccelerationValue": -155,
-          "longitudinalAccelerationConfidence": 45
+          "longitudinalAccelerationValue": -45,
+          "longitudinalAccelerationConfidence": 50
         },
-        "yawRate": {
-          "yawRateValue": -14175,
-          "yawRateConfidence": "unavailable"
+        "curvature": {
+          "curvatureValue": 421,
+          "curvatureConfidence": "onePerMeter-0-1"
         },
-        "orientation": {
-          "value": 2952,
-          "confidence": 106
+        "lateralAcceleration": {
+          "lateralAccelerationValue": -114,
+          "lateralAccelerationConfidence": 3
         },
-        "rollAngle": {
-          "value": 1171,
-          "confidence": 31
+        "environment": 3
+      },
+      "vruLowFrequencyContainer": {
+        "profileAndSubprofile": {
+          "animal": 9
         }
       }
     }

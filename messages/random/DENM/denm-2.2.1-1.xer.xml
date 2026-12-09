@@ -3,32 +3,39 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageId>1</messageId>
-        <stationId>2562523144</stationId>
+        <stationId>2369472739</stationId>
     </header>
     <denm>
         <management>
             <actionId>
-                <originatingStationId>3443459796</originatingStationId>
-                <sequenceNumber>64989</sequenceNumber>
+                <originatingStationId>995605057</originatingStationId>
+                <sequenceNumber>63093</sequenceNumber>
             </actionId>
-            <detectionTime>1194127329174</detectionTime>
-            <referenceTime>2655148904175</referenceTime>
+            <detectionTime>3287144097231</detectionTime>
+            <referenceTime>3360679074124</referenceTime>
             <eventPosition>
-                <latitude>183234211</latitude>
-                <longitude>1418332868</longitude>
+                <latitude>-67264354</latitude>
+                <longitude>1776361663</longitude>
                 <positionConfidenceEllipse>
-                    <semiMajorConfidence>1831</semiMajorConfidence>
-                    <semiMinorConfidence>3903</semiMinorConfidence>
-                    <semiMajorOrientation>3275</semiMajorOrientation>
+                    <semiMajorConfidence>3749</semiMajorConfidence>
+                    <semiMinorConfidence>1759</semiMinorConfidence>
+                    <semiMajorOrientation>141</semiMajorOrientation>
                 </positionConfidenceEllipse>
                 <altitude>
-                    <altitudeValue>582792</altitudeValue>
-                    <altitudeConfidence><alt-000-10/></altitudeConfidence>
+                    <altitudeValue>150522</altitudeValue>
+                    <altitudeConfidence><alt-005-00/></altitudeConfidence>
                 </altitude>
             </eventPosition>
-            <trafficDirection><upstreamTraffic/></trafficDirection>
-            <validityDuration>83325</validityDuration>
-            <stationType>179</stationType>
+            <validityDuration>3977</validityDuration>
+            <stationType>74</stationType>
         </management>
+        <situation>
+            <informationQuality>1</informationQuality>
+            <eventType>
+                <ccAndScc>
+                    <hazardousLocation-DangerousCurve96>95</hazardousLocation-DangerousCurve96>
+                </ccAndScc>
+            </eventType>
+        </situation>
     </denm>
 </DENM>

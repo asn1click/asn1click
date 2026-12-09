@@ -2,28 +2,45 @@
   "header": {
     "protocolVersion": 2,
     "messageID": 9,
-    "stationID": 3249926515
+    "stationID": 3614231499
   },
   "srm": {
-    "timeStamp": 305245,
-    "second": 8308,
+    "second": 64970,
+    "sequenceNumber": 117,
+    "requests": [
+      {
+        "request": {
+          "id": {
+            "id": 45986
+          },
+          "requestID": 75,
+          "requestType": "priorityCancellation",
+          "inBoundLane": {
+            "connection": 254
+          }
+        },
+        "second": 14133,
+        "duration": 8935
+      },
+      {
+        "request": {
+          "id": {
+            "id": 64890
+          },
+          "requestID": 187,
+          "requestType": "priorityRequest",
+          "inBoundLane": {
+            "lane": 240
+          }
+        }
+      }
+    ],
     "requestor": {
       "id": {
-        "stationID": 2781729916
+        "stationID": 125054932
       },
-      "position": {
-        "position": {
-          "lat": -531405938,
-          "long": -366674501,
-          "elevation": 32725
-        },
-        "speed": {
-          "transmisson": "reserved1",
-          "speed": 2941
-        }
-      },
-      "name": "Sed ut perspiciatis und",
-      "routeName": "Se"
+      "routeName": "S",
+      "transitStatus": "1A"
     }
   }
 }

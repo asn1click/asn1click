@@ -2,54 +2,79 @@
   "header": {
     "protocolVersion": 3,
     "messageId": 16,
-    "stationId": 3572520511
+    "stationId": 333747532
   },
   "vam": {
-    "generationDeltaTime": 40282,
+    "generationDeltaTime": 21725,
     "vamParameters": {
       "basicContainer": {
-        "stationType": 36,
+        "stationType": 109,
         "referencePosition": {
-          "latitude": 261325213,
-          "longitude": -566906996,
+          "latitude": 225982118,
+          "longitude": -370423670,
           "positionConfidenceEllipse": {
-            "semiMajorAxisLength": 3171,
-            "semiMinorAxisLength": 1538,
-            "semiMajorAxisOrientation": 103
+            "semiMajorAxisLength": 3089,
+            "semiMinorAxisLength": 1516,
+            "semiMajorAxisOrientation": 64
           },
           "altitude": {
-            "altitudeValue": 523685,
-            "altitudeConfidence": "alt-100-00"
+            "altitudeValue": -70702,
+            "altitudeConfidence": "alt-000-10"
           }
         }
       },
       "vruHighFrequencyContainer": {
         "heading": {
-          "value": 1952,
-          "confidence": 9
+          "value": 3491,
+          "confidence": 112
         },
         "speed": {
-          "speedValue": 14999,
-          "speedConfidence": 34
+          "speedValue": 4269,
+          "speedConfidence": 84
         },
         "longitudinalAcceleration": {
-          "longitudinalAccelerationValue": 42,
-          "longitudinalAccelerationConfidence": 36
+          "longitudinalAccelerationValue": -27,
+          "longitudinalAccelerationConfidence": 70
         },
-        "curvature": {
-          "curvatureValue": 336,
-          "curvatureConfidence": "outOfRange"
+        "vruLanePosition": {
+          "lanePositionBased": {
+            "trafficIslandPosition": {
+              "oneSide": {
+                "transversalPosition": 1,
+                "laneType": 21,
+                "direction": 2
+              },
+              "otherSide": {
+                "transversalPosition": 8,
+                "laneType": 25,
+                "direction": 2
+              }
+            }
+          },
+          "confidence": {
+            "usedDetectionInformation": "F8B9",
+            "usedStoredInformation": "B4"
+          }
         },
-        "movementControl": 0,
-        "rollAngle": {
-          "value": 1135,
-          "confidence": 102
+        "orientation": {
+          "value": 1358,
+          "confidence": 49
+        }
+      },
+      "vruLowFrequencyContainer": {
+        "profileAndSubprofile": {
+          "pedestrian": 3
         }
       },
       "vruClusterInformationContainer": {
         "vruClusterInformation": {
-          "clusterCardinalitySize": 243,
-          "clusterProfiles": "B0"
+          "clusterCardinalitySize": 36
+        }
+      },
+      "vruMotionPredictionContainer": {
+        "stabilityChangeIndication": {
+          "lossProbability": 41,
+          "actionDeltaTime": 87
         }
       }
     }

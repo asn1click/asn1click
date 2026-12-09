@@ -2,40 +2,43 @@
   "its_header": {
     "protocolVersion": 2,
     "messageId": 14,
-    "stationId": 1398369700
+    "stationId": 2392212300
   },
   "payload": {
     "managementContainer": {
-      "referenceTime": 3440952316203,
+      "referenceTime": 1619935656308,
       "referencePosition": {
-        "latitude": -12629748,
-        "longitude": -692350153,
+        "latitude": -892228337,
+        "longitude": -1021289900,
         "positionConfidenceEllipse": {
-          "semiMajorConfidence": 1926,
-          "semiMinorConfidence": 1753,
-          "semiMajorOrientation": 788
+          "semiMajorConfidence": 1070,
+          "semiMinorConfidence": 2473,
+          "semiMajorOrientation": 2939
         },
         "altitude": {
-          "altitudeValue": -60444,
-          "altitudeConfidence": "alt-000-02"
+          "altitudeValue": 699091,
+          "altitudeConfidence": "alt-000-20"
         }
       }
     },
     "cpmContainers": [
       {
-        "originatingVehicleContainer": {
-          "orientationAngle": {
-            "value": 2597,
-            "confidence": 108
-          },
-          "trailerDataSet": [
+        "perceivedObjectContainer": {
+          "numberOfPerceivedObjects": 77,
+          "perceivedObjects": [
             {
-              "refPointId": 34,
-              "hitchPointOffset": 46,
-              "hitchAngle": {
-                "value": 3278,
-                "confidence": 104
-              }
+              "measurementDeltaTime": -2033,
+              "position": {
+                "xCoordinate": {
+                  "value": -24879,
+                  "confidence": 1943
+                },
+                "yCoordinate": {
+                  "value": 124908,
+                  "confidence": 1300
+                }
+              },
+              "objectPerceptionQuality": 12
             }
           ]
         }

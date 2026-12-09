@@ -3,34 +3,35 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageID>4</messageID>
-        <stationID>4239821590</stationID>
+        <stationID>2240846493</stationID>
     </header>
     <spat>
-        <timeStamp>59556</timeStamp>
         <intersections>
             <IntersectionState>
-                <name>Sed ut perspiciatis</name>
                 <id>
-                    <id>12224</id>
+                    <id>56040</id>
                 </id>
-                <revision>87</revision>
-                <status>1100010110100101</status>
-                <timeStamp>48400</timeStamp>
+                <revision>7</revision>
+                <status>0001100110001110</status>
+                <moy>318505</moy>
+                <timeStamp>61201</timeStamp>
+                <enabledLanes>
+                    <LaneID>52</LaneID>
+                </enabledLanes>
                 <states>
                     <MovementState>
-                        <movementName>Sed ut perspiciat</movementName>
-                        <signalGroup>27</signalGroup>
+                        <signalGroup>168</signalGroup>
                         <state-time-speed>
                             <MovementEvent>
-                                <eventState><caution-Conflicting-Traffic/></eventState>
-                                <timing>
-                                    <minEndTime>22815</minEndTime>
-                                </timing>
-                                <speeds>
-                                    <AdvisorySpeed>
-                                        <type><transit/></type>
-                                    </AdvisorySpeed>
-                                </speeds>
+                                <eventState><permissive-Movement-Allowed/></eventState>
+                            </MovementEvent>
+                        </state-time-speed>
+                    </MovementState>
+                    <MovementState>
+                        <signalGroup>66</signalGroup>
+                        <state-time-speed>
+                            <MovementEvent>
+                                <eventState><protected-clearance/></eventState>
                             </MovementEvent>
                         </state-time-speed>
                     </MovementState>

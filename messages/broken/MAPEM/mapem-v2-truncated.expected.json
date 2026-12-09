@@ -1,6 +1,6 @@
 {
-  "error": "invalid value while decoding MAPEM.map.roadSegments[0].id.region (field starts at bit 845): the encoded index selects no defined value/alternative",
-  "failurePath": "MAPEM.map.roadSegments[0].id.region",
-  "failureBit": 845,
-  "payloadBits": 856
+  "error": "invalid value while decoding MAPEM.map.roadSegments[0].name (field starts at bit 784): the encoded index selects no defined value/alternative",
+  "failurePath": "MAPEM.map.roadSegments[0].name",
+  "failureBit": 793,
+  "payloadBits": 792
 }

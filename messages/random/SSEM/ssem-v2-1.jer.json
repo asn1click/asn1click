@@ -2,38 +2,32 @@
   "header": {
     "protocolVersion": 2,
     "messageID": 10,
-    "stationID": 1782149344
+    "stationID": 1276923358
   },
   "ssm": {
-    "second": 3804,
+    "second": 61704,
     "status": [
       {
-        "sequenceNumber": 67,
+        "sequenceNumber": 6,
         "id": {
-          "region": 25845,
-          "id": 38792
+          "id": 54985
         },
         "sigStatus": [
           {
-            "inboundOn": {
-              "connection": 89
+            "requester": {
+              "id": {
+                "entityID": "cd06914d"
+              },
+              "request": 143,
+              "sequenceNumber": 16,
+              "typeData": {
+                "role": "emergency"
+              }
             },
-            "second": 10084,
-            "status": "maxPresence"
-          },
-          {
             "inboundOn": {
-              "approach": 7
+              "approach": 8
             },
-            "second": 65270,
-            "duration": 61507,
-            "status": "requested"
-          },
-          {
-            "inboundOn": {
-              "lane": 186
-            },
-            "status": "maxPresence"
+            "status": "unknown"
           }
         ]
       }

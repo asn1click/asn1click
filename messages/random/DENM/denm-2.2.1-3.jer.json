@@ -2,65 +2,32 @@
   "header": {
     "protocolVersion": 2,
     "messageId": 1,
-    "stationId": 1935903199
+    "stationId": 3580753258
   },
   "denm": {
     "management": {
       "actionId": {
-        "originatingStationId": 1688291072,
-        "sequenceNumber": 63710
+        "originatingStationId": 440014791,
+        "sequenceNumber": 4677
       },
-      "detectionTime": 2241764956675,
-      "referenceTime": 541276883558,
+      "detectionTime": 2274298797341,
+      "referenceTime": 1992864766297,
       "eventPosition": {
-        "latitude": -280540008,
-        "longitude": -1463954533,
+        "latitude": -65577925,
+        "longitude": 1397456765,
         "positionConfidenceEllipse": {
-          "semiMajorConfidence": 1344,
-          "semiMinorConfidence": 1646,
-          "semiMajorOrientation": 2889
+          "semiMajorConfidence": 1886,
+          "semiMinorConfidence": 3152,
+          "semiMajorOrientation": 3482
         },
         "altitude": {
-          "altitudeValue": 445242,
-          "altitudeConfidence": "unavailable"
+          "altitudeValue": 790313,
+          "altitudeConfidence": "alt-200-00"
         }
       },
-      "trafficDirection": "allTrafficDirections",
-      "validityDuration": 3219,
-      "stationType": 189
-    },
-    "location": {
-      "detectionZonesToEventPosition": [
-        []
-      ],
-      "roadType": "urban-NoStructuralSeparationToOppositeLanes",
-      "lanePositions": [
-        {
-          "lanePositionBased": {
-            "detailedlanePosition": {
-              "transversalPosition": 10,
-              "laneType": 6,
-              "direction": 2
-            }
-          },
-          "confidence": {
-            "usedDetectionInformation": "22F0",
-            "usedStoredInformation": {
-              "value": "40",
-              "length": 2
-            }
-          }
-        }
-      ],
-      "linkedIvims": [
-        {
-          "serviceProviderId": {
-            "countryCode": "D340",
-            "providerIdentifier": 2018
-          },
-          "iviIdentificationNumber": 10080
-        }
-      ]
+      "trafficDirection": "oppositeTraffic",
+      "validityDuration": 7672,
+      "stationType": 202
     }
   }
 }

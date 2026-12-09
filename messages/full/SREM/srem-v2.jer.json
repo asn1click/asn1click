@@ -2,61 +2,61 @@
   "header": {
     "protocolVersion": 2,
     "messageID": 9,
-    "stationID": 2507978291
+    "stationID": 3069516157
   },
   "srm": {
-    "timeStamp": 339066,
-    "second": 37160,
-    "sequenceNumber": 21,
+    "timeStamp": 43200,
+    "second": 54205,
+    "sequenceNumber": 52,
     "requests": [
       {
         "request": {
           "id": {
-            "region": 56671,
-            "id": 48037
+            "region": 52465,
+            "id": 16212
           },
-          "requestID": 54,
-          "requestType": "priorityCancellation",
+          "requestID": 236,
+          "requestType": "priorityRequestUpdate",
           "inBoundLane": {
-            "approach": 9
+            "lane": 230
           },
           "outBoundLane": {
-            "connection": 34
+            "connection": 48
           }
         },
-        "minute": 193616,
-        "second": 20995,
-        "duration": 15940
+        "minute": 525944,
+        "second": 20212,
+        "duration": 64982
       }
     ],
     "requestor": {
       "id": {
-        "entityID": "aa0f10b1"
+        "stationID": 2013264387
       },
       "type": {
-        "role": "publicTransport",
-        "subrole": "requestSubRole11",
-        "request": "requestImportanceLevel1",
-        "iso3883": 136,
-        "hpmsType": "axleCnt3"
+        "role": "roadRescue",
+        "subrole": "requestSubRole9",
+        "request": "requestImportanceLevel6",
+        "iso3883": 96,
+        "hpmsType": "axleCnt6MultiTrailer"
       },
       "position": {
         "position": {
-          "lat": 828839634,
-          "long": -1298731341,
-          "elevation": 4342
+          "lat": -266430119,
+          "long": -861216130,
+          "elevation": 60445
         },
-        "heading": 4460,
+        "heading": 17729,
         "speed": {
-          "transmisson": "unavailable",
-          "speed": 2210
+          "transmisson": "reserved2",
+          "speed": 5782
         }
       },
       "name": "Sed ut p",
       "routeName": "Sed ut p",
-      "transitStatus": "D0",
-      "transitOccupancy": "occupancyEmpty",
-      "transitSchedule": 76
+      "transitStatus": "FB",
+      "transitOccupancy": "occupancyVeryLow",
+      "transitSchedule": -46
     }
   }
 }

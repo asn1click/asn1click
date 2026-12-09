@@ -2,63 +2,32 @@
   "header": {
     "protocolVersion": 2,
     "messageId": 1,
-    "stationId": 3349413226
+    "stationId": 3148113874
   },
   "denm": {
     "management": {
       "actionId": {
-        "originatingStationId": 1392109677,
-        "sequenceNumber": 51796
+        "originatingStationId": 4099613979,
+        "sequenceNumber": 53722
       },
-      "detectionTime": 883387793645,
-      "referenceTime": 2885606250614,
+      "detectionTime": 1756863234665,
+      "referenceTime": 1233709877918,
+      "termination": "isNegation",
       "eventPosition": {
-        "latitude": -773601102,
-        "longitude": -854522390,
+        "latitude": -675946298,
+        "longitude": -1558888650,
         "positionConfidenceEllipse": {
-          "semiMajorConfidence": 1300,
-          "semiMinorConfidence": 3908,
-          "semiMajorOrientation": 2129
+          "semiMajorConfidence": 3183,
+          "semiMinorConfidence": 3846,
+          "semiMajorOrientation": 2319
         },
         "altitude": {
-          "altitudeValue": 340978,
-          "altitudeConfidence": "alt-002-00"
+          "altitudeValue": 31376,
+          "altitudeConfidence": "alt-005-00"
         }
       },
-      "trafficDirection": "sameAsReferenceDirection-upstreamOfReferencePosition",
-      "validityDuration": 64880,
-      "stationType": 67
-    },
-    "situation": {
-      "informationQuality": 4,
-      "eventType": {
-        "ccAndScc": {
-          "reserved126": 250
-        }
-      },
-      "eventZone": [
-        {
-          "eventPosition": {
-            "deltaLatitude": 98568,
-            "deltaLongitude": -4035,
-            "deltaAltitude": 6444
-          },
-          "informationQuality": 0
-        }
-      ],
-      "linkedDenms": [
-        {
-          "originatingStationId": 2658396612,
-          "sequenceNumber": 4906
-        },
-        {
-          "originatingStationId": 3489930058,
-          "sequenceNumber": 42770
-        }
-      ]
-    },
-    "alacarte": {
-      "positioningSolution": "dGNSSplusDR"
+      "validityDuration": 64243,
+      "stationType": 144
     }
   }
 }

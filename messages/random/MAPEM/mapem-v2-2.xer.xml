@@ -3,10 +3,9 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageID>5</messageID>
-        <stationID>2067455765</stationID>
+        <stationID>2063726519</stationID>
     </header>
     <map>
-        <msgIssueRevision>109</msgIssueRevision>
-        <layerID>61</layerID>
+        <msgIssueRevision>77</msgIssueRevision>
     </map>
 </MAPEM>

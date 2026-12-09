@@ -3,61 +3,48 @@
     <its_header>
         <protocolVersion>2</protocolVersion>
         <messageId>14</messageId>
-        <stationId>3610413383</stationId>
+        <stationId>2740558919</stationId>
     </its_header>
     <payload>
         <managementContainer>
-            <referenceTime>1270648896677</referenceTime>
+            <referenceTime>735822671828</referenceTime>
             <referencePosition>
-                <latitude>205108777</latitude>
-                <longitude>581075545</longitude>
+                <latitude>820649674</latitude>
+                <longitude>-1021040982</longitude>
                 <positionConfidenceEllipse>
-                    <semiMajorConfidence>2057</semiMajorConfidence>
-                    <semiMinorConfidence>1075</semiMinorConfidence>
-                    <semiMajorOrientation>2415</semiMajorOrientation>
+                    <semiMajorConfidence>3326</semiMajorConfidence>
+                    <semiMinorConfidence>185</semiMinorConfidence>
+                    <semiMajorOrientation>2194</semiMajorOrientation>
                 </positionConfidenceEllipse>
                 <altitude>
-                    <altitudeValue>52017</altitudeValue>
-                    <altitudeConfidence><alt-000-02/></altitudeConfidence>
+                    <altitudeValue>-57695</altitudeValue>
+                    <altitudeConfidence><alt-002-00/></altitudeConfidence>
                 </altitude>
             </referencePosition>
             <segmentationInfo>
-                <totalMsgNo>4</totalMsgNo>
-                <thisMsgNo>5</thisMsgNo>
+                <totalMsgNo>6</totalMsgNo>
+                <thisMsgNo>6</thisMsgNo>
             </segmentationInfo>
             <messageRateRange>
                 <messageRateMin>
-                    <mantissa>2</mantissa>
-                    <exponent>-1</exponent>
+                    <mantissa>72</mantissa>
+                    <exponent>-2</exponent>
                 </messageRateMin>
                 <messageRateMax>
-                    <mantissa>26</mantissa>
-                    <exponent>-3</exponent>
+                    <mantissa>76</mantissa>
+                    <exponent>-2</exponent>
                 </messageRateMax>
             </messageRateRange>
         </managementContainer>
         <cpmContainers>
-            <sensorInformationContainer>
-                <SensorInformation>
-                    <sensorId>40</sensorId>
-                    <sensorType>24</sensorType>
-                    <perceptionRegionShape>
-                        <rectangular>
-                            <centerPoint>
-                                <xCoordinate>3869</xCoordinate>
-                                <yCoordinate>-16160</yCoordinate>
-                                <zCoordinate>-10173</zCoordinate>
-                            </centerPoint>
-                            <semiLength>3488</semiLength>
-                            <semiBreadth>155</semiBreadth>
-                            <orientation>1237</orientation>
-                            <height>3162</height>
-                        </rectangular>
-                    </perceptionRegionShape>
-                    <perceptionRegionConfidence>97</perceptionRegionConfidence>
-                    <shadowingApplies><true/></shadowingApplies>
-                </SensorInformation>
-            </sensorInformationContainer>
+            <originatingRsuContainer>
+                <mapReference>
+                    <roadsegment>
+                        <region>7915</region>
+                        <id>63231</id>
+                    </roadsegment>
+                </mapReference>
+            </originatingRsuContainer>
         </cpmContainers>
     </payload>
 </CollectivePerceptionMessage>
