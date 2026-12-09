@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Private message
+    url: https://tools.asn1click.com/contact.html
+    about: For anything you don't want public
+  - name: Roadmap
+    url: https://tools.asn1click.com/doc/roadmap.html
+    about: What we are working on

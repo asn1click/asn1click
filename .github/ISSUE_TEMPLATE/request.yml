@@ -1,0 +1,15 @@
+name: Missing message, version or feature
+description: A message type, standard version or feature you need
+labels: [request]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What do you need?
+      description: e.g. "SAE J2735 BSM", "CPM v2.1", "decode signed 1609.2 packets"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What would you use it for?

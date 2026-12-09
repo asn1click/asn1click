@@ -1,0 +1,32 @@
+name: Wrong or failed decode/encode
+description: A payload that decodes wrong, fails, or encodes differently than expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public: only paste payloads that contain nothing confidential."
+  - type: textarea
+    id: payload
+    attributes:
+      label: Payload
+      description: UPER as hex or Base64, or the JSON/XML you sent
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: message
+    attributes:
+      label: Message and version
+      description: e.g. CAM v2.3, DENM 2.3.1, or "auto-detected as …"
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected and what you got
+      description: e.g. the field and value another decoder (Wireshark, Vanetza, asn1c, asn1tools) shows
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options: [Web tools, API, MCP / AI assistant]
