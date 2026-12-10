@@ -116,6 +116,11 @@ Roadmap: https://tools.asn1click.com/doc/roadmap.html
 
 The service does not store the payloads you send. Details: https://tools.asn1click.com/doc/privacy.html
 
+## License
+
+The examples, test messages, Python client and configuration in this repository are under the [MIT License](LICENSE).
+The license covers the contents of this repository only, not the asn1click service.
+
 ## About
 
 asn1click is made by Maximiliano Bottazzi ([v2xnow.de](https://v2xnow.de)), who worked on V2X for ten years at DLR,
