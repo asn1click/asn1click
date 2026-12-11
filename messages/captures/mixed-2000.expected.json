@@ -1,0 +1,37 @@
+{
+  "packets": 2000,
+  "counts": {
+    "CAM": 1500,
+    "DENM": 100,
+    "beacon": 100,
+    "other": 300
+  },
+  "versions": {
+    "CAM": "_Cam_v2_3",
+    "DENM": "_Denm_v2_3"
+  },
+  "stationId": "packet number - 1",
+  "cutPackets": [
+    1,
+    101,
+    201,
+    301,
+    401,
+    501,
+    601,
+    701,
+    801,
+    901,
+    1001,
+    1101,
+    1201,
+    1301,
+    1401,
+    1501,
+    1601,
+    1701,
+    1801,
+    1901
+  ],
+  "cutFailurePath": "cam.camParameters.highFrequencyContainer"
+}
