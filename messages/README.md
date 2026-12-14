@@ -11,7 +11,7 @@ checked against other ASN.1 implementations.
 | [`random/`](random/) | Three random valid messages per version: random choices, list lengths, optional fields and values. |
 | [`realistic/`](realistic/) | One scene at a Berlin intersection, a message of each type: a car at 50 km/h, road works and a 30 km/h limit, a pedestrian, the traffic light's map and phases, a bus asking for priority. |
 | [`broken/`](broken/) | Payloads cut in half on purpose, with the error a decoder should report and where. |
-| [`captures/`](captures/) | A capture file (`.pcap`) with 2000 packets: CAMs, DENMs, beacons, other traffic and some broken messages. |
+| [`captures/`](captures/) | A capture file (`.pcap`) with 2000 packets: CAMs (some signed), DENMs, beacons, encrypted packets, other traffic and some broken messages. |
 
 [`index.json`](index.json) lists every sample with its version, size, path and check results, for scripts.
 
