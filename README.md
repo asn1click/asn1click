@@ -114,7 +114,7 @@ Roadmap: https://tools.asn1click.com/doc/roadmap.html
 
 ## Privacy
 
-The service does not store the payloads you send, except parcels, which are optional and kept up to an hour (`?parcels=off` on the MCP address turns them off). Details: https://tools.asn1click.com/doc/privacy.html
+The service does not store the payloads you send, except parcels, which are optional and kept at most 70 minutes (`?parcels=off` on the MCP address turns them off). Details: https://tools.asn1click.com/doc/privacy.html
 
 ## License
 

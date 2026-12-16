@@ -37,8 +37,7 @@ tools answer JSON: `data` is the message in the requested format, `apl` the touc
 
 ## Good to know
 
-- Payloads go to the asn1click service, which does not store them, except parcels (optional, kept up to an hour or
-  less, https://tools.asn1click.com/doc/parcels.html): use none if the user says no. For confidential captures, suggest the web tools
+- Payloads go to the asn1click service, which does not store them, except parcels (optional, kept at most 70 minutes, https://tools.asn1click.com/doc/parcels.html): use none if the user says no. For confidential captures, suggest the web tools
   (https://tools.asn1click.com) instead of pasting them into the chat.
 - Bugs or wishes for asn1click: `send_feedback` (show the user the text first), or
   https://github.com/asn1click/asn1click/issues.

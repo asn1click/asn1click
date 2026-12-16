@@ -67,4 +67,4 @@ ASN.1 modules you uploaded.
 - Web tools: https://tools.asn1click.com
 - Issues: https://github.com/asn1click/asn1click/issues
 
-The service does not store the payloads you send, except parcels, which are optional and kept up to an hour: https://tools.asn1click.com/doc/privacy.html
+The service does not store the payloads you send, except parcels, which are optional and kept at most 70 minutes: https://tools.asn1click.com/doc/privacy.html
