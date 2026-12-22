@@ -95,7 +95,8 @@ Server URL (Streamable HTTP): `https://mcp.asn1click.com/mcp`
 
 - **Claude Code plugin** (the MCP server plus a skill with recipes for decoding, debugging and generating):
   ```
-  /plugin install asn1click --marketplace asn1click/asn1click
+  /plugin marketplace add asn1click/asn1click
+  /plugin install asn1click@asn1click
   ```
 
 Things to ask: *"Decode this CAM: uper:0202…"*, *"Generate a DENM for roadworks 300 m ahead and give me the UPER"*,
