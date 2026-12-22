@@ -100,7 +100,7 @@
     "version": "CAM 2.3.1 (ETSI TS 103 900)",
     "ref": "_Cam_v2_3",
     "path": "full/CAM/cam-2.3.1",
-    "bytes": 89,
+    "bytes": 65,
     "asn1cDiffers": true,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -114,7 +114,7 @@
     "version": "CAM 2.3.1 (ETSI TS 103 900)",
     "ref": "_Cam_v2_3",
     "path": "random/CAM/cam-2.3.1-1",
-    "bytes": 56,
+    "bytes": 70,
     "asn1cDiffers": true,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -128,7 +128,7 @@
     "version": "CAM 2.3.1 (ETSI TS 103 900)",
     "ref": "_Cam_v2_3",
     "path": "random/CAM/cam-2.3.1-2",
-    "bytes": 50,
+    "bytes": 76,
     "asn1cDiffers": true,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -142,7 +142,7 @@
     "version": "CAM 2.3.1 (ETSI TS 103 900)",
     "ref": "_Cam_v2_3",
     "path": "random/CAM/cam-2.3.1-3",
-    "bytes": 47,
+    "bytes": 72,
     "asn1cDiffers": true,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -186,10 +186,10 @@
     "version": "CAM 2.3.1 (ETSI TS 103 900)",
     "ref": "_Cam_v2_3",
     "path": "broken/CAM/cam-2.3.1-truncated",
-    "bytes": 44,
+    "bytes": 32,
     "broken": "truncated",
-    "failurePath": "CAM.cam.camParameters.highFrequencyContainer.rsuContainerHighFrequency.protectedCommunicationZonesRSU[0].protectedZoneId",
-    "failureBit": 333
+    "failurePath": "CAM.cam.camParameters.highFrequencyContainer.rsuContainerHighFrequency.protectedCommunicationZonesRSU[0].protectedZoneLatitude",
+    "failureBit": 254
   },
   {
     "case": "minimal",
@@ -1106,12 +1106,12 @@
     "version": "VAM 2.3.1 (ETSI TS 103 300-3)",
     "ref": "_Vam_v3_1",
     "path": "full/VAM/vam-2.3.1",
-    "bytes": 139,
-    "asn1cDiffers": true,
+    "bytes": 455,
+    "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "ok",
       "asn1tools-jer": "ok",
-      "vanetza-asn1c": "ok"
+      "vanetza-asn1c": "differs: CDD 3.1 vs 4.3 (README, difference 4)"
     }
   },
   {
@@ -1120,7 +1120,7 @@
     "version": "VAM 2.3.1 (ETSI TS 103 300-3)",
     "ref": "_Vam_v3_1",
     "path": "random/VAM/vam-2.3.1-1",
-    "bytes": 50,
+    "bytes": 40,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "ok",
@@ -1134,12 +1134,12 @@
     "version": "VAM 2.3.1 (ETSI TS 103 300-3)",
     "ref": "_Vam_v3_1",
     "path": "random/VAM/vam-2.3.1-2",
-    "bytes": 48,
+    "bytes": 54,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "ok",
       "asn1tools-jer": "ok",
-      "vanetza-asn1c": "ok"
+      "vanetza-asn1c": "differs: CDD 3.1 vs 4.3 (README, difference 4)"
     }
   },
   {
@@ -1148,7 +1148,7 @@
     "version": "VAM 2.3.1 (ETSI TS 103 300-3)",
     "ref": "_Vam_v3_1",
     "path": "random/VAM/vam-2.3.1-3",
-    "bytes": 40,
+    "bytes": 36,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "ok",
@@ -1157,17 +1157,98 @@
     }
   },
   {
-    "case": "realistic",
+    "case": "broken",
     "type": "VAM",
     "version": "VAM 2.3.1 (ETSI TS 103 300-3)",
     "ref": "_Vam_v3_1",
-    "path": "realistic/VAM/vam-2.3.1",
+    "path": "broken/VAM/vam-2.3.1-truncated",
+    "bytes": 227,
+    "broken": "truncated",
+    "failurePath": "VAM.vam.vamParameters.vruMotionPredictionContainer.pathHistory",
+    "failureBit": 1816
+  },
+  {
+    "case": "minimal",
+    "type": "VAM",
+    "version": "VAM 2.4.1 (ETSI TS 103 300-3)",
+    "ref": "_Vam_v3_2",
+    "path": "minimal/VAM/vam-2.4.1",
     "bytes": 34,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "ok",
       "asn1tools-jer": "ok",
-      "vanetza-asn1c": "ok"
+      "vanetza-asn1c": "no asn1c reference for this version"
+    }
+  },
+  {
+    "case": "full",
+    "type": "VAM",
+    "version": "VAM 2.4.1 (ETSI TS 103 300-3)",
+    "ref": "_Vam_v3_2",
+    "path": "full/VAM/vam-2.4.1",
+    "bytes": 138,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "ok",
+      "asn1tools-jer": "ok",
+      "vanetza-asn1c": "no asn1c reference for this version"
+    }
+  },
+  {
+    "case": "random",
+    "type": "VAM",
+    "version": "VAM 2.4.1 (ETSI TS 103 300-3)",
+    "ref": "_Vam_v3_2",
+    "path": "random/VAM/vam-2.4.1-1",
+    "bytes": 36,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "ok",
+      "asn1tools-jer": "ok",
+      "vanetza-asn1c": "no asn1c reference for this version"
+    }
+  },
+  {
+    "case": "random",
+    "type": "VAM",
+    "version": "VAM 2.4.1 (ETSI TS 103 300-3)",
+    "ref": "_Vam_v3_2",
+    "path": "random/VAM/vam-2.4.1-2",
+    "bytes": 39,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "ok",
+      "asn1tools-jer": "ok",
+      "vanetza-asn1c": "no asn1c reference for this version"
+    }
+  },
+  {
+    "case": "random",
+    "type": "VAM",
+    "version": "VAM 2.4.1 (ETSI TS 103 300-3)",
+    "ref": "_Vam_v3_2",
+    "path": "random/VAM/vam-2.4.1-3",
+    "bytes": 50,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "ok",
+      "asn1tools-jer": "ok",
+      "vanetza-asn1c": "no asn1c reference for this version"
+    }
+  },
+  {
+    "case": "realistic",
+    "type": "VAM",
+    "version": "VAM 2.4.1 (ETSI TS 103 300-3)",
+    "ref": "_Vam_v3_2",
+    "path": "realistic/VAM/vam-2.4.1",
+    "bytes": 34,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "ok",
+      "asn1tools-jer": "ok",
+      "vanetza-asn1c": "no asn1c reference for this version"
     },
     "description": "A pedestrian crossing Unter den Linden at the intersection, walking south at 1.4 m/s.",
     "apl": [
@@ -1183,12 +1264,12 @@
   {
     "case": "broken",
     "type": "VAM",
-    "version": "VAM 2.3.1 (ETSI TS 103 300-3)",
-    "ref": "_Vam_v3_1",
-    "path": "broken/VAM/vam-2.3.1-truncated",
+    "version": "VAM 2.4.1 (ETSI TS 103 300-3)",
+    "ref": "_Vam_v3_2",
+    "path": "broken/VAM/vam-2.4.1-truncated",
     "bytes": 69,
     "broken": "truncated",
-    "failurePath": "VAM.vam.vamParameters.vruLowFrequencyContainer.sizeClass",
-    "failureBit": 551
+    "failurePath": "VAM.vam.vamParameters.vruLowFrequencyContainer.exteriorLights.vehicular",
+    "failureBit": 552
   }
 ]

@@ -2,54 +2,45 @@
   "header": {
     "protocolVersion": 3,
     "messageId": 16,
-    "stationId": 3473760247
+    "stationId": 1535646584
   },
   "vam": {
-    "generationDeltaTime": 63745,
+    "generationDeltaTime": 1749,
     "vamParameters": {
       "basicContainer": {
-        "stationType": 211,
+        "stationType": 219,
         "referencePosition": {
-          "latitude": -306012944,
-          "longitude": -1602386452,
+          "latitude": 673401763,
+          "longitude": -1291301667,
           "positionConfidenceEllipse": {
-            "semiMajorAxisLength": 2947,
-            "semiMinorAxisLength": 3941,
-            "semiMajorAxisOrientation": 3116
+            "semiMajorAxisLength": 1938,
+            "semiMinorAxisLength": 814,
+            "semiMajorAxisOrientation": 2422
           },
           "altitude": {
-            "altitudeValue": 328354,
-            "altitudeConfidence": "unavailable"
+            "altitudeValue": 732328,
+            "altitudeConfidence": "alt-000-05"
           }
         }
       },
       "vruHighFrequencyContainer": {
         "heading": {
-          "value": 2168,
-          "confidence": 61
+          "value": 2410,
+          "confidence": 119
         },
         "speed": {
-          "speedValue": 12301,
-          "speedConfidence": 46
+          "speedValue": 1094,
+          "speedConfidence": 24
         },
         "longitudinalAcceleration": {
-          "longitudinalAccelerationValue": -45,
-          "longitudinalAccelerationConfidence": 50
+          "longitudinalAccelerationValue": 99,
+          "longitudinalAccelerationConfidence": 1
         },
         "curvature": {
-          "curvatureValue": 421,
+          "curvatureValue": 284,
           "curvatureConfidence": "onePerMeter-0-1"
         },
-        "lateralAcceleration": {
-          "lateralAccelerationValue": -114,
-          "lateralAccelerationConfidence": 3
-        },
-        "environment": 3
-      },
-      "vruLowFrequencyContainer": {
-        "profileAndSubprofile": {
-          "animal": 9
-        }
+        "environment": "intersectionCrossing"
       }
     }
   }

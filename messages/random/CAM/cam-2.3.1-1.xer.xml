@@ -3,55 +3,87 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageId>2</messageId>
-        <stationId>4110847014</stationId>
+        <stationId>3994941315</stationId>
     </header>
     <cam>
-        <generationDeltaTime>53312</generationDeltaTime>
+        <generationDeltaTime>52987</generationDeltaTime>
         <camParameters>
             <basicContainer>
-                <stationType>225</stationType>
+                <stationType>150</stationType>
                 <referencePosition>
-                    <latitude>-450885590</latitude>
-                    <longitude>1105675839</longitude>
+                    <latitude>-169309488</latitude>
+                    <longitude>-939898903</longitude>
                     <positionConfidenceEllipse>
-                        <semiMajorAxisLength>10</semiMajorAxisLength>
-                        <semiMinorAxisLength>1695</semiMinorAxisLength>
-                        <semiMajorAxisOrientation>383</semiMajorAxisOrientation>
+                        <semiMajorAxisLength>2011</semiMajorAxisLength>
+                        <semiMinorAxisLength>2412</semiMinorAxisLength>
+                        <semiMajorAxisOrientation>740</semiMajorAxisOrientation>
                     </positionConfidenceEllipse>
                     <altitude>
-                        <altitudeValue>645112</altitudeValue>
-                        <altitudeConfidence><alt-100-00/></altitudeConfidence>
+                        <altitudeValue>161397</altitudeValue>
+                        <altitudeConfidence><unavailable/></altitudeConfidence>
                     </altitude>
                 </referencePosition>
             </basicContainer>
             <highFrequencyContainer>
                 <rsuContainerHighFrequency>
-                    <protectedCommunicationZonesRSU>
-                        <ProtectedCommunicationZone>
-                            <protectedZoneType><temporaryCenDsrcTolling/></protectedZoneType>
-                            <expiryTime>2139502710583</expiryTime>
-                            <protectedZoneLatitude>-289093897</protectedZoneLatitude>
-                            <protectedZoneLongitude>-841624176</protectedZoneLongitude>
-                        </ProtectedCommunicationZone>
-                        <ProtectedCommunicationZone>
-                            <protectedZoneType><permanentCenDsrcTolling/></protectedZoneType>
-                            <protectedZoneLatitude>87105492</protectedZoneLatitude>
-                            <protectedZoneLongitude>216941812</protectedZoneLongitude>
-                        </ProtectedCommunicationZone>
-                    </protectedCommunicationZonesRSU>
                 </rsuContainerHighFrequency>
             </highFrequencyContainer>
             <extensionContainers>
-                <vehicleMovementControlContainer>
-                    <vehicleMovementControl>
-                        <accelerationPedalStatus>
-                            <pedalPositionValue>5</pedalPositionValue>
-                        </accelerationPedalStatus>
-                        <brakePedalStatus>
-                            <pedalPositionValue>4</pedalPositionValue>
-                        </brakePedalStatus>
-                    </vehicleMovementControl>
-                </vehicleMovementControlContainer>
+                <pathPredictionContainer>
+                    <pathPredictedList>
+                        <PathPredicted2>
+                            <pathPredicted>
+                                <PathPointPredicted>
+                                    <deltaLatitude>-97617</deltaLatitude>
+                                    <deltaLongitude>49410</deltaLongitude>
+                                    <deltaAltitude>1877</deltaAltitude>
+                                    <altitudeConfidence><alt-002-00/></altitudeConfidence>
+                                    <pathDeltaTime>
+                                        <deltaTimeMidRange>39671</deltaTimeMidRange>
+                                    </pathDeltaTime>
+                                </PathPointPredicted>
+                            </pathPredicted>
+                            <usageIndication><railroad/></usageIndication>
+                            <confidenceLevel>43</confidenceLevel>
+                        </PathPredicted2>
+                    </pathPredictedList>
+                </pathPredictionContainer>
+                <eHorizonLocationSharingContainer>
+                    <segmentAhead>
+                        <deltaPositions>
+                            <DeltaPosition>
+                                <deltaLatitude>-16483</deltaLatitude>
+                                <deltaLongitude>-24882</deltaLongitude>
+                            </DeltaPosition>
+                        </deltaPositions>
+                    </segmentAhead>
+                    <nodeProbabilities>
+                        <ConfidenceLevel>28</ConfidenceLevel>
+                    </nodeProbabilities>
+                    <segmentBehind>
+                        <absolutePositions>
+                            <GeoPositionWoAltitude>
+                                <latitude>177501443</latitude>
+                                <longitude>1628728161</longitude>
+                            </GeoPositionWoAltitude>
+                        </absolutePositions>
+                    </segmentBehind>
+                    <laneLevelDetails>
+                        <BasicLaneInformation>
+                            <laneNumber>14</laneNumber>
+                            <direction>2</direction>
+                        </BasicLaneInformation>
+                        <BasicLaneInformation>
+                            <laneNumber>9</laneNumber>
+                            <direction>2</direction>
+                            <connectingRoadSection>0</connectingRoadSection>
+                        </BasicLaneInformation>
+                        <BasicLaneInformation>
+                            <laneNumber>0</laneNumber>
+                            <direction>0</direction>
+                        </BasicLaneInformation>
+                    </laneLevelDetails>
+                </eHorizonLocationSharingContainer>
             </extensionContainers>
         </camParameters>
     </cam>

@@ -2,202 +2,492 @@
   "header": {
     "protocolVersion": 3,
     "messageId": 16,
-    "stationId": 3403640301
+    "stationId": 674048153
   },
   "vam": {
-    "generationDeltaTime": 50664,
+    "generationDeltaTime": 50151,
     "vamParameters": {
       "basicContainer": {
-        "stationType": 81,
+        "stationType": 169,
         "referencePosition": {
-          "latitude": 690124029,
-          "longitude": -1594909927,
+          "latitude": 589425158,
+          "longitude": 353020145,
           "positionConfidenceEllipse": {
-            "semiMajorAxisLength": 1758,
-            "semiMinorAxisLength": 823,
-            "semiMajorAxisOrientation": 2518
+            "semiMajorAxisLength": 2821,
+            "semiMinorAxisLength": 3745,
+            "semiMajorAxisOrientation": 914
           },
           "altitude": {
-            "altitudeValue": 405141,
-            "altitudeConfidence": "alt-001-00"
+            "altitudeValue": 291567,
+            "altitudeConfidence": "alt-050-00"
           }
         }
       },
       "vruHighFrequencyContainer": {
         "heading": {
-          "value": 3469,
-          "confidence": 18
+          "value": 481,
+          "confidence": 26
         },
         "speed": {
-          "speedValue": 5122,
-          "speedConfidence": 77
+          "speedValue": 13518,
+          "speedConfidence": 114
         },
         "longitudinalAcceleration": {
-          "longitudinalAccelerationValue": 82,
-          "longitudinalAccelerationConfidence": 86
+          "longitudinalAccelerationValue": 128,
+          "longitudinalAccelerationConfidence": 84
         },
         "curvature": {
-          "curvatureValue": 688,
-          "curvatureConfidence": "onePerMeter-0-1"
+          "curvatureValue": 862,
+          "curvatureConfidence": "onePerMeter-0-0005"
         },
-        "curvatureCalculationMode": "yawRateNotUsed",
+        "curvatureCalculationMode": "unavailable",
         "yawRate": {
-          "yawRateValue": 3963,
-          "yawRateConfidence": "outOfRange"
+          "yawRateValue": 10226,
+          "yawRateConfidence": "degSec-100-00"
         },
         "lateralAcceleration": {
-          "lateralAccelerationValue": 44,
-          "lateralAccelerationConfidence": 51
+          "lateralAccelerationValue": -118,
+          "lateralAccelerationConfidence": 9
         },
         "verticalAcceleration": {
-          "verticalAccelerationValue": -14,
-          "verticalAccelerationConfidence": 57
+          "verticalAccelerationValue": -17,
+          "verticalAccelerationConfidence": 22
         },
         "vruLanePosition": {
-          "lanePositionBased": {
-            "lanePositionWithLateralDetails": {
-              "transversalPosition": 5,
-              "laneType": 17,
-              "direction": 3,
-              "distanceToLeftBorder": 275,
-              "distanceToRightBorder": 242
-            }
-          },
-          "mapBased": {
-            "mapReference": {
-              "intersection": {
-                "region": 29616,
-                "id": 31657
-              }
+          "trafficIslandPosition": {
+            "oneSide": {
+              "transversalPosition": 8,
+              "laneType": 3
             },
-            "laneId": 226,
-            "connectionId": 18,
-            "longitudinalLanePosition": {
-              "longitudinalLanePositionValue": 14520,
-              "longitudinalLanePositionConfidence": 695
+            "otherSide": {
+              "transversalPosition": 13,
+              "laneType": 16
             }
-          },
-          "confidence": {
-            "usedDetectionInformation": "6D28",
-            "usedStoredInformation": "14",
-            "confidenceValue": 85
           }
         },
-        "environment": 12,
-        "movementControl": 14,
+        "environment": "intersectionCrossing",
+        "movementControl": "hardBrakingAndStopPedaling",
         "orientation": {
-          "value": 2682,
-          "confidence": 77
+          "value": 2244,
+          "confidence": 1
         },
         "rollAngle": {
-          "value": 2044,
-          "confidence": 103
+          "value": 1250,
+          "confidence": 83
         },
-        "deviceUsage": 2
+        "deviceUsage": "playingGames"
       },
       "vruLowFrequencyContainer": {
         "profileAndSubprofile": {
-          "pedestrian": 14
+          "pedestrian": "unavailable"
         },
-        "sizeClass": 1,
+        "sizeClass": "high",
         "exteriorLights": {
-          "vehicular": "0B",
-          "vruSpecific": "2E"
+          "vehicular": "91",
+          "vruSpecific": "3D"
         }
       },
       "vruClusterInformationContainer": {
         "vruClusterInformation": {
-          "clusterId": 233,
+          "clusterId": 134,
           "clusterBoundingBoxShape": {
             "radialShapes": {
-              "refPointId": 154,
-              "xCoordinate": -1877,
-              "yCoordinate": -235,
-              "zCoordinate": -1657,
+              "refPointId": 90,
+              "xCoordinate": 382,
+              "yCoordinate": 992,
+              "zCoordinate": -912,
               "radialShapesList": [
                 {
-                  "range": 1465,
-                  "horizontalOpeningAngleStart": 3001,
-                  "horizontalOpeningAngleEnd": 2078,
-                  "verticalOpeningAngleStart": 2154,
-                  "verticalOpeningAngleEnd": 258
+                  "range": 1607,
+                  "horizontalOpeningAngleStart": 1544,
+                  "horizontalOpeningAngleEnd": 572,
+                  "verticalOpeningAngleStart": 1151,
+                  "verticalOpeningAngleEnd": 784
                 }
               ]
             }
           },
-          "clusterCardinalitySize": 251,
-          "clusterProfiles": "E0"
+          "clusterCardinalitySize": 21,
+          "clusterProfiles": "50"
         }
       },
       "vruClusterOperationContainer": {
         "clusterJoinInfo": {
-          "clusterId": 76,
-          "joinTime": 6
+          "clusterId": 105,
+          "joinTime": 65
         },
         "clusterLeaveInfo": {
-          "clusterId": 103,
-          "clusterLeaveReason": 6
+          "clusterId": 132,
+          "clusterLeaveReason": "clusterDisbandedByLeader"
         },
         "clusterBreakupInfo": {
-          "clusterBreakupReason": 14,
-          "breakupTime": 94
+          "clusterBreakupReason": "receptionOfCpmContainingCluster",
+          "breakupTime": 246
         },
-        "clusterIdChangeTimeInfo": 83
+        "clusterIdChangeTimeInfo": 159
       },
       "vruMotionPredictionContainer": {
         "pathHistory": [
           {
             "pathPosition": {
-              "deltaLatitude": 48791,
-              "deltaLongitude": -926,
-              "deltaAltitude": -10577
+              "deltaLatitude": 107929,
+              "deltaLongitude": -5501,
+              "deltaAltitude": 6222
             },
-            "pathDeltaTime": 23008
+            "pathDeltaTime": 324
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 66276,
+              "deltaLongitude": -86760,
+              "deltaAltitude": 6476
+            },
+            "pathDeltaTime": 50425
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 26819,
+              "deltaLongitude": 52634,
+              "deltaAltitude": 2602
+            },
+            "pathDeltaTime": 15692
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": -123606,
+              "deltaLongitude": 16728,
+              "deltaAltitude": 7249
+            },
+            "pathDeltaTime": 10316
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 30743,
+              "deltaLongitude": -10261,
+              "deltaAltitude": -3367
+            },
+            "pathDeltaTime": 63118
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 53498,
+              "deltaLongitude": 24529,
+              "deltaAltitude": 9912
+            },
+            "pathDeltaTime": 1291
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 24271,
+              "deltaLongitude": -55071,
+              "deltaAltitude": -10811
+            },
+            "pathDeltaTime": 31499
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": -9822,
+              "deltaLongitude": 83274,
+              "deltaAltitude": -5970
+            },
+            "pathDeltaTime": 42829
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 47144,
+              "deltaLongitude": -5311,
+              "deltaAltitude": -7179
+            },
+            "pathDeltaTime": 47837
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 772,
+              "deltaLongitude": -43945,
+              "deltaAltitude": 210
+            },
+            "pathDeltaTime": 41974
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 23922,
+              "deltaLongitude": -17568,
+              "deltaAltitude": 728
+            },
+            "pathDeltaTime": 9759
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": -120807,
+              "deltaLongitude": 91592,
+              "deltaAltitude": -8339
+            },
+            "pathDeltaTime": 52298
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": -6173,
+              "deltaLongitude": -39319,
+              "deltaAltitude": 12281
+            },
+            "pathDeltaTime": 47677
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 104396,
+              "deltaLongitude": 96969,
+              "deltaAltitude": 8073
+            },
+            "pathDeltaTime": 46439
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": -104585,
+              "deltaLongitude": -78842,
+              "deltaAltitude": 3233
+            },
+            "pathDeltaTime": 3890
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 130772,
+              "deltaLongitude": 78018,
+              "deltaAltitude": 7262
+            },
+            "pathDeltaTime": 62191
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 39574,
+              "deltaLongitude": 89848,
+              "deltaAltitude": -205
+            },
+            "pathDeltaTime": 49822
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 63142,
+              "deltaLongitude": 37425,
+              "deltaAltitude": 11854
+            },
+            "pathDeltaTime": 43366
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 64603,
+              "deltaLongitude": -91147,
+              "deltaAltitude": -1617
+            },
+            "pathDeltaTime": 956
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 82658,
+              "deltaLongitude": 31380,
+              "deltaAltitude": 7677
+            },
+            "pathDeltaTime": 55810
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": -45684,
+              "deltaLongitude": -83645,
+              "deltaAltitude": 6716
+            },
+            "pathDeltaTime": 9129
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 116011,
+              "deltaLongitude": 92177,
+              "deltaAltitude": -2348
+            },
+            "pathDeltaTime": 56831
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": -23299,
+              "deltaLongitude": -98592,
+              "deltaAltitude": -3352
+            },
+            "pathDeltaTime": 14484
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 51112,
+              "deltaLongitude": -127803,
+              "deltaAltitude": 340
+            },
+            "pathDeltaTime": 10683
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": -23668,
+              "deltaLongitude": 62402,
+              "deltaAltitude": 3821
+            },
+            "pathDeltaTime": 55818
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 38784,
+              "deltaLongitude": 116459,
+              "deltaAltitude": -547
+            },
+            "pathDeltaTime": 65092
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 78389,
+              "deltaLongitude": -46575,
+              "deltaAltitude": -220
+            },
+            "pathDeltaTime": 20329
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 40103,
+              "deltaLongitude": 17174,
+              "deltaAltitude": -7064
+            },
+            "pathDeltaTime": 16456
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 94571,
+              "deltaLongitude": 91956,
+              "deltaAltitude": -11115
+            },
+            "pathDeltaTime": 58914
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 33299,
+              "deltaLongitude": -130956,
+              "deltaAltitude": 12435
+            },
+            "pathDeltaTime": 59847
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 67600,
+              "deltaLongitude": 72755,
+              "deltaAltitude": -2768
+            },
+            "pathDeltaTime": 16976
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": -5306,
+              "deltaLongitude": -127882,
+              "deltaAltitude": -8709
+            },
+            "pathDeltaTime": 13215
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 93295,
+              "deltaLongitude": 51493,
+              "deltaAltitude": 4003
+            },
+            "pathDeltaTime": 40750
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 29960,
+              "deltaLongitude": 63824,
+              "deltaAltitude": -8492
+            },
+            "pathDeltaTime": 26609
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 97624,
+              "deltaLongitude": 50760,
+              "deltaAltitude": -8724
+            },
+            "pathDeltaTime": 32830
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 120708,
+              "deltaLongitude": -25109,
+              "deltaAltitude": -5218
+            },
+            "pathDeltaTime": 51453
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 9027,
+              "deltaLongitude": -2105,
+              "deltaAltitude": -151
+            },
+            "pathDeltaTime": 12031
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 92753,
+              "deltaLongitude": 88493,
+              "deltaAltitude": -12424
+            },
+            "pathDeltaTime": 42233
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 121231,
+              "deltaLongitude": -24489,
+              "deltaAltitude": 11774
+            },
+            "pathDeltaTime": 14943
+          },
+          {
+            "pathPosition": {
+              "deltaLatitude": 37406,
+              "deltaLongitude": -8637,
+              "deltaAltitude": -5494
+            },
+            "pathDeltaTime": 51316
           }
         ],
         "pathPrediction": [
           {
-            "deltaLatitude": 79965,
-            "deltaLongitude": 129785,
+            "deltaLatitude": 33797,
+            "deltaLongitude": -74863,
             "horizontalPositionConfidence": {
-              "semiMajorConfidence": 3674,
-              "semiMinorConfidence": 3838,
-              "semiMajorOrientation": 2433
+              "semiMajorConfidence": 2122,
+              "semiMinorConfidence": 811,
+              "semiMajorOrientation": 2825
             },
-            "deltaAltitude": -980,
+            "deltaAltitude": 8387,
             "altitudeConfidence": "alt-000-02",
-            "pathDeltaTime": {
-              "deltaTimeHighPrecision": 52
-            },
-            "symmetricAreaOffset": 477,
-            "asymmetricAreaOffset": 200
+            "pathDeltaTime": 73
           }
         ],
         "safeDistance": [
           {
-            "subjectStation": 294650288,
-            "safeDistanceIndicator": true,
-            "timeToCollision": 18
+            "subjectStation": 2672564045,
+            "safeDistanceIndicator": false,
+            "timeToCollision": 68
           }
         ],
         "trajectoryInterceptionIndication": [
           {
-            "subjectStation": 2475482506,
-            "trajectoryInterceptionProbability": 0,
+            "subjectStation": 4088125740,
+            "trajectoryInterceptionProbability": 16,
             "trajectoryInterceptionConfidence": 2
           }
         ],
         "accelerationChangeIndication": {
           "accelOrDecel": "accelerate",
-          "actionDeltaTime": 71
+          "actionDeltaTime": 106
         },
         "headingChangeIndication": {
           "direction": "right",
-          "actionDeltaTime": 97
+          "actionDeltaTime": 59
         },
         "stabilityChangeIndication": {
-          "lossProbability": 56,
-          "actionDeltaTime": 37
+          "lossProbability": 46,
+          "actionDeltaTime": 63
         }
       }
     }

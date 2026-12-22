@@ -1,0 +1,69 @@
+{
+  "header": {
+    "protocolVersion": 3,
+    "messageId": 16,
+    "stationId": 1662654559
+  },
+  "vam": {
+    "generationDeltaTime": 5075,
+    "vamParameters": {
+      "basicContainer": {
+        "stationType": 19,
+        "referencePosition": {
+          "latitude": 619778644,
+          "longitude": -1118143741,
+          "positionConfidenceEllipse": {
+            "semiMajorAxisLength": 2631,
+            "semiMinorAxisLength": 3673,
+            "semiMajorAxisOrientation": 3125
+          },
+          "altitude": {
+            "altitudeValue": 239529,
+            "altitudeConfidence": "alt-000-05"
+          }
+        }
+      },
+      "vruHighFrequencyContainer": {
+        "heading": {
+          "value": 2204,
+          "confidence": 58
+        },
+        "speed": {
+          "speedValue": 12579,
+          "speedConfidence": 63
+        },
+        "longitudinalAcceleration": {
+          "longitudinalAccelerationValue": -97,
+          "longitudinalAccelerationConfidence": 41
+        },
+        "vruLanePosition": {
+          "lanePositionBased": {
+            "lanePositionWithLateralDetails": {
+              "transversalPosition": 1,
+              "laneType": 13,
+              "direction": 2,
+              "distanceToLeftBorder": 434,
+              "distanceToRightBorder": 161
+            }
+          },
+          "mapBased": {
+            "longitudinalLanePosition": {
+              "longitudinalLanePositionValue": 20918,
+              "longitudinalLanePositionConfidence": 574
+            }
+          },
+          "confidence": {
+            "usedDetectionInformation": "A020",
+            "usedStoredInformation": "32"
+          }
+        },
+        "orientation": {
+          "value": 2930,
+          "confidence": 68
+        },
+        "deviceUsage": 0
+      },
+      "vruMotionPredictionContainer": {}
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "error": "payload too short while decoding VAM.vam.vamParameters.vruLowFrequencyContainer.exteriorLights.vehicular: the payload has 552 bits and the read at bit 552 needs more (the field starts at bit 551)",
+  "failurePath": "VAM.vam.vamParameters.vruLowFrequencyContainer.exteriorLights.vehicular",
+  "failureBit": 552,
+  "payloadBits": 552
+}

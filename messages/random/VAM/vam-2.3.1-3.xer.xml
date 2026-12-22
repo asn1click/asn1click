@@ -3,55 +3,46 @@
     <header>
         <protocolVersion>3</protocolVersion>
         <messageId>16</messageId>
-        <stationId>3473760247</stationId>
+        <stationId>1535646584</stationId>
     </header>
     <vam>
-        <generationDeltaTime>63745</generationDeltaTime>
+        <generationDeltaTime>1749</generationDeltaTime>
         <vamParameters>
             <basicContainer>
-                <stationType>211</stationType>
+                <stationType>219</stationType>
                 <referencePosition>
-                    <latitude>-306012944</latitude>
-                    <longitude>-1602386452</longitude>
+                    <latitude>673401763</latitude>
+                    <longitude>-1291301667</longitude>
                     <positionConfidenceEllipse>
-                        <semiMajorAxisLength>2947</semiMajorAxisLength>
-                        <semiMinorAxisLength>3941</semiMinorAxisLength>
-                        <semiMajorAxisOrientation>3116</semiMajorAxisOrientation>
+                        <semiMajorAxisLength>1938</semiMajorAxisLength>
+                        <semiMinorAxisLength>814</semiMinorAxisLength>
+                        <semiMajorAxisOrientation>2422</semiMajorAxisOrientation>
                     </positionConfidenceEllipse>
                     <altitude>
-                        <altitudeValue>328354</altitudeValue>
-                        <altitudeConfidence><unavailable/></altitudeConfidence>
+                        <altitudeValue>732328</altitudeValue>
+                        <altitudeConfidence><alt-000-05/></altitudeConfidence>
                     </altitude>
                 </referencePosition>
             </basicContainer>
             <vruHighFrequencyContainer>
                 <heading>
-                    <value>2168</value>
-                    <confidence>61</confidence>
+                    <value>2410</value>
+                    <confidence>119</confidence>
                 </heading>
                 <speed>
-                    <speedValue>12301</speedValue>
-                    <speedConfidence>46</speedConfidence>
+                    <speedValue>1094</speedValue>
+                    <speedConfidence>24</speedConfidence>
                 </speed>
                 <longitudinalAcceleration>
-                    <longitudinalAccelerationValue>-45</longitudinalAccelerationValue>
-                    <longitudinalAccelerationConfidence>50</longitudinalAccelerationConfidence>
+                    <longitudinalAccelerationValue>99</longitudinalAccelerationValue>
+                    <longitudinalAccelerationConfidence>1</longitudinalAccelerationConfidence>
                 </longitudinalAcceleration>
                 <curvature>
-                    <curvatureValue>421</curvatureValue>
+                    <curvatureValue>284</curvatureValue>
                     <curvatureConfidence><onePerMeter-0-1/></curvatureConfidence>
                 </curvature>
-                <lateralAcceleration>
-                    <lateralAccelerationValue>-114</lateralAccelerationValue>
-                    <lateralAccelerationConfidence>3</lateralAccelerationConfidence>
-                </lateralAcceleration>
-                <environment>3</environment>
+                <environment><intersectionCrossing/></environment>
             </vruHighFrequencyContainer>
-            <vruLowFrequencyContainer>
-                <profileAndSubprofile>
-                    <animal>9</animal>
-                </profileAndSubprofile>
-            </vruLowFrequencyContainer>
         </vamParameters>
     </vam>
 </VAM>

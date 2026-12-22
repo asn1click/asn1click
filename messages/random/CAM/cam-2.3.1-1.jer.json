@@ -2,55 +2,88 @@
   "header": {
     "protocolVersion": 2,
     "messageId": 2,
-    "stationId": 4110847014
+    "stationId": 3994941315
   },
   "cam": {
-    "generationDeltaTime": 53312,
+    "generationDeltaTime": 52987,
     "camParameters": {
       "basicContainer": {
-        "stationType": 225,
+        "stationType": 150,
         "referencePosition": {
-          "latitude": -450885590,
-          "longitude": 1105675839,
+          "latitude": -169309488,
+          "longitude": -939898903,
           "positionConfidenceEllipse": {
-            "semiMajorAxisLength": 10,
-            "semiMinorAxisLength": 1695,
-            "semiMajorAxisOrientation": 383
+            "semiMajorAxisLength": 2011,
+            "semiMinorAxisLength": 2412,
+            "semiMajorAxisOrientation": 740
           },
           "altitude": {
-            "altitudeValue": 645112,
-            "altitudeConfidence": "alt-100-00"
+            "altitudeValue": 161397,
+            "altitudeConfidence": "unavailable"
           }
         }
       },
       "highFrequencyContainer": {
-        "rsuContainerHighFrequency": {
-          "protectedCommunicationZonesRSU": [
-            {
-              "protectedZoneType": "temporaryCenDsrcTolling",
-              "expiryTime": 2139502710583,
-              "protectedZoneLatitude": -289093897,
-              "protectedZoneLongitude": -841624176
-            },
-            {
-              "protectedZoneType": "permanentCenDsrcTolling",
-              "protectedZoneLatitude": 87105492,
-              "protectedZoneLongitude": 216941812
-            }
-          ]
-        }
+        "rsuContainerHighFrequency": {}
       },
       "extensionContainers": [
         {
-          "vehicleMovementControlContainer": {
-            "vehicleMovementControl": {
-              "accelerationPedalStatus": {
-                "pedalPositionValue": 5
-              },
-              "brakePedalStatus": {
-                "pedalPositionValue": 4
+          "pathPredictionContainer": {
+            "pathPredictedList": [
+              {
+                "pathPredicted": [
+                  {
+                    "deltaLatitude": -97617,
+                    "deltaLongitude": 49410,
+                    "deltaAltitude": 1877,
+                    "altitudeConfidence": "alt-002-00",
+                    "pathDeltaTime": {
+                      "deltaTimeMidRange": 39671
+                    }
+                  }
+                ],
+                "usageIndication": "railroad",
+                "confidenceLevel": 43
               }
-            }
+            ]
+          }
+        },
+        {
+          "eHorizonLocationSharingContainer": {
+            "segmentAhead": {
+              "deltaPositions": [
+                {
+                  "deltaLatitude": -16483,
+                  "deltaLongitude": -24882
+                }
+              ]
+            },
+            "nodeProbabilities": [
+              28
+            ],
+            "segmentBehind": {
+              "absolutePositions": [
+                {
+                  "latitude": 177501443,
+                  "longitude": 1628728161
+                }
+              ]
+            },
+            "laneLevelDetails": [
+              {
+                "laneNumber": 14,
+                "direction": 2
+              },
+              {
+                "laneNumber": 9,
+                "direction": 2,
+                "connectingRoadSection": 0
+              },
+              {
+                "laneNumber": 0,
+                "direction": 0
+              }
+            ]
           }
         }
       ]

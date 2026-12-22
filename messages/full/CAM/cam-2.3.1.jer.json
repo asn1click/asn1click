@@ -2,24 +2,24 @@
   "header": {
     "protocolVersion": 2,
     "messageId": 2,
-    "stationId": 1064885027
+    "stationId": 1477183492
   },
   "cam": {
-    "generationDeltaTime": 14666,
+    "generationDeltaTime": 53613,
     "camParameters": {
       "basicContainer": {
-        "stationType": 40,
+        "stationType": 83,
         "referencePosition": {
-          "latitude": 394307350,
-          "longitude": -389686161,
+          "latitude": 610698841,
+          "longitude": 671090261,
           "positionConfidenceEllipse": {
-            "semiMajorAxisLength": 3925,
-            "semiMinorAxisLength": 2912,
-            "semiMajorAxisOrientation": 3432
+            "semiMajorAxisLength": 3085,
+            "semiMinorAxisLength": 784,
+            "semiMajorAxisOrientation": 1796
           },
           "altitude": {
-            "altitudeValue": 227927,
-            "altitudeConfidence": "alt-000-05"
+            "altitudeValue": 379169,
+            "altitudeConfidence": "alt-000-02"
           }
         }
       },
@@ -27,71 +27,43 @@
         "rsuContainerHighFrequency": {
           "protectedCommunicationZonesRSU": [
             {
-              "protectedZoneType": "temporaryCenDsrcTolling",
-              "expiryTime": 4152749556110,
-              "protectedZoneLatitude": -781882076,
-              "protectedZoneLongitude": -230093317,
-              "protectedZoneRadius": 123,
-              "protectedZoneId": 68853591
+              "protectedZoneType": "permanentCenDsrcTolling",
+              "expiryTime": 1267734586112,
+              "protectedZoneLatitude": -298208997,
+              "protectedZoneLongitude": 794961552,
+              "protectedZoneRadius": 255,
+              "protectedZoneId": 76102877
             }
           ]
         }
       },
       "lowFrequencyContainer": {
         "basicVehicleContainerLowFrequency": {
-          "vehicleRole": "publicTransport",
-          "exteriorLights": "59",
+          "vehicleRole": "rescue",
+          "exteriorLights": "DC",
           "pathHistory": [
             {
               "pathPosition": {
-                "deltaLatitude": 21137,
-                "deltaLongitude": 61090,
-                "deltaAltitude": -11629
+                "deltaLatitude": 70408,
+                "deltaLongitude": 56734,
+                "deltaAltitude": 1563
               },
-              "pathDeltaTime": 36116
+              "pathDeltaTime": 42132
             }
           ]
         }
       },
       "specialVehicleContainer": {
-        "safetyCarContainer": {
-          "lightBarSirenInUse": "40",
-          "incidentIndication": {
-            "ccAndScc": {
-              "reserved86": 116
-            }
-          },
-          "trafficRule": "noPassing",
-          "speedLimit": 37
+        "dangerousGoodsContainer": {
+          "dangerousGoodsBasic": "flammableSolids"
         }
       },
       "extensionContainers": [
         {
-          "pathPredictionContainer": {
-            "pathPredictedList": [
-              {
-                "pathPredicted": [
-                  {
-                    "deltaLatitude": -110649,
-                    "deltaLongitude": -119254,
-                    "horizontalPositionConfidence": {
-                      "semiMajorConfidence": 3462,
-                      "semiMinorConfidence": 1629,
-                      "semiMajorOrientation": 3567
-                    },
-                    "deltaAltitude": -11583,
-                    "altitudeConfidence": "alt-005-00",
-                    "pathDeltaTime": {
-                      "deltaTimeMidRange": 15816
-                    },
-                    "symmetricAreaOffset": 506,
-                    "asymmetricAreaOffset": 211
-                  }
-                ],
-                "usageIndication": "restrictedRoute",
-                "confidenceLevel": 88
-              }
-            ]
+          "veryLowFrequencyContainer": {
+            "vehicleHeight": 35,
+            "wiperStatus": 0,
+            "brakeControl": "20"
           }
         }
       ]

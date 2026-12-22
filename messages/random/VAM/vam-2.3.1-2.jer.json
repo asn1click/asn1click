@@ -2,67 +2,69 @@
   "header": {
     "protocolVersion": 3,
     "messageId": 16,
-    "stationId": 1371931413
+    "stationId": 1925045360
   },
   "vam": {
-    "generationDeltaTime": 44914,
+    "generationDeltaTime": 57297,
     "vamParameters": {
       "basicContainer": {
-        "stationType": 127,
+        "stationType": 94,
         "referencePosition": {
-          "latitude": 843623055,
-          "longitude": 244353893,
+          "latitude": -780965309,
+          "longitude": -739594066,
           "positionConfidenceEllipse": {
-            "semiMajorAxisLength": 1853,
-            "semiMinorAxisLength": 457,
-            "semiMajorAxisOrientation": 1445
+            "semiMajorAxisLength": 302,
+            "semiMinorAxisLength": 856,
+            "semiMajorAxisOrientation": 1015
           },
           "altitude": {
-            "altitudeValue": 686053,
+            "altitudeValue": 498693,
             "altitudeConfidence": "alt-000-10"
           }
         }
       },
       "vruHighFrequencyContainer": {
         "heading": {
-          "value": 1260,
-          "confidence": 93
+          "value": 2465,
+          "confidence": 36
         },
         "speed": {
-          "speedValue": 2498,
-          "speedConfidence": 108
+          "speedValue": 13965,
+          "speedConfidence": 12
         },
         "longitudinalAcceleration": {
-          "longitudinalAccelerationValue": 117,
-          "longitudinalAccelerationConfidence": 89
+          "longitudinalAccelerationValue": 38,
+          "longitudinalAccelerationConfidence": 85
         },
-        "curvature": {
-          "curvatureValue": 519,
-          "curvatureConfidence": "onePerMeter-0-00002"
-        },
-        "curvatureCalculationMode": "yawRateUsed",
         "yawRate": {
-          "yawRateValue": 11545,
-          "yawRateConfidence": "degSec-010-00"
+          "yawRateValue": -3388,
+          "yawRateConfidence": "outOfRange"
         },
-        "vruLanePosition": {
-          "lanePositionBased": {
-            "simplelanePosition": 10
-          },
-          "mapBased": {},
-          "confidence": {
-            "usedDetectionInformation": "5B3E",
-            "usedStoredInformation": "63"
-          }
-        },
-        "orientation": {
-          "value": 708,
-          "confidence": 100
-        }
+        "deviceUsage": "max"
       },
       "vruLowFrequencyContainer": {
         "profileAndSubprofile": {
-          "motorcyclist": 13
+          "motorcyclist": "motorcycle-and-sidecar-right"
+        }
+      },
+      "vruMotionPredictionContainer": {
+        "pathPrediction": [
+          {
+            "deltaLatitude": -37055,
+            "deltaLongitude": -67821,
+            "horizontalPositionConfidence": {
+              "semiMajorConfidence": 3091,
+              "semiMinorConfidence": 778,
+              "semiMajorOrientation": 2105
+            },
+            "deltaAltitude": 191,
+            "altitudeConfidence": "alt-010-00",
+            "pathDeltaTime": 106
+          }
+        ],
+        "headingChangeIndication": {
+          "direction": "right",
+          "actionDeltaTime": 42
         }
       }
     }

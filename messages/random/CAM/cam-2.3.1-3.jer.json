@@ -2,43 +2,99 @@
   "header": {
     "protocolVersion": 2,
     "messageId": 2,
-    "stationId": 512962005
+    "stationId": 2082036874
   },
   "cam": {
-    "generationDeltaTime": 57943,
+    "generationDeltaTime": 49354,
     "camParameters": {
       "basicContainer": {
-        "stationType": 229,
+        "stationType": 95,
         "referencePosition": {
-          "latitude": -737518472,
-          "longitude": -331190267,
+          "latitude": -652271440,
+          "longitude": 1184472559,
           "positionConfidenceEllipse": {
-            "semiMajorAxisLength": 2119,
-            "semiMinorAxisLength": 1406,
-            "semiMajorAxisOrientation": 2844
+            "semiMajorAxisLength": 3145,
+            "semiMinorAxisLength": 1783,
+            "semiMajorAxisOrientation": 2366
           },
           "altitude": {
-            "altitudeValue": 53163,
+            "altitudeValue": 512406,
             "altitudeConfidence": "alt-001-00"
           }
         }
       },
       "highFrequencyContainer": {
-        "rsuContainerHighFrequency": {
-          "protectedCommunicationZonesRSU": [
-            {
-              "protectedZoneType": "temporaryCenDsrcTolling",
-              "expiryTime": 2980035098707,
-              "protectedZoneLatitude": 532793266,
-              "protectedZoneLongitude": -292132169
-            }
-          ]
+        "basicVehicleContainerHighFrequency": {
+          "heading": {
+            "headingValue": 2355,
+            "headingConfidence": 54
+          },
+          "speed": {
+            "speedValue": 7499,
+            "speedConfidence": 8
+          },
+          "driveDirection": "unavailable",
+          "vehicleLength": {
+            "vehicleLengthValue": 557,
+            "vehicleLengthConfidenceIndication": "trailerPresentWithUnknownLength"
+          },
+          "vehicleWidth": 40,
+          "longitudinalAcceleration": {
+            "value": 139,
+            "confidence": 45
+          },
+          "curvature": {
+            "curvatureValue": -649,
+            "curvatureConfidence": "onePerMeter-0-1"
+          },
+          "curvatureCalculationMode": "yawRateUsed",
+          "yawRate": {
+            "yawRateValue": -25291,
+            "yawRateConfidence": "unavailable"
+          },
+          "verticalAcceleration": {
+            "value": 42,
+            "confidence": 19
+          }
         }
       },
       "extensionContainers": [
         {
-          "veryLowFrequencyContainer": {
-            "wiperStatus": 3
+          "eHorizonLocationSharingContainer": {
+            "segmentAhead": {
+              "deltaPositionsWithAltitude": [
+                {
+                  "deltaLatitude": -91630,
+                  "deltaLongitude": -51659,
+                  "deltaAltitude": 6060
+                }
+              ]
+            },
+            "nodeProbabilities": [
+              53,
+              29
+            ],
+            "segmentBehind": {
+              "absolutePositions": [
+                {
+                  "latitude": -268573119,
+                  "longitude": 255488427
+                }
+              ]
+            }
+          }
+        },
+        {
+          "vehicleMovementControlContainer": {
+            "vehicleMovementControl": {
+              "accelerationPedalStatus": {
+                "pedalPositionValue": 6
+              },
+              "brakePedalStatus": {
+                "pedalPositionValue": 2
+              },
+              "saeAutomationLevel": 1
+            }
           }
         }
       ]

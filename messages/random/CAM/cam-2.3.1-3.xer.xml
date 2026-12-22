@@ -3,43 +3,97 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageId>2</messageId>
-        <stationId>512962005</stationId>
+        <stationId>2082036874</stationId>
     </header>
     <cam>
-        <generationDeltaTime>57943</generationDeltaTime>
+        <generationDeltaTime>49354</generationDeltaTime>
         <camParameters>
             <basicContainer>
-                <stationType>229</stationType>
+                <stationType>95</stationType>
                 <referencePosition>
-                    <latitude>-737518472</latitude>
-                    <longitude>-331190267</longitude>
+                    <latitude>-652271440</latitude>
+                    <longitude>1184472559</longitude>
                     <positionConfidenceEllipse>
-                        <semiMajorAxisLength>2119</semiMajorAxisLength>
-                        <semiMinorAxisLength>1406</semiMinorAxisLength>
-                        <semiMajorAxisOrientation>2844</semiMajorAxisOrientation>
+                        <semiMajorAxisLength>3145</semiMajorAxisLength>
+                        <semiMinorAxisLength>1783</semiMinorAxisLength>
+                        <semiMajorAxisOrientation>2366</semiMajorAxisOrientation>
                     </positionConfidenceEllipse>
                     <altitude>
-                        <altitudeValue>53163</altitudeValue>
+                        <altitudeValue>512406</altitudeValue>
                         <altitudeConfidence><alt-001-00/></altitudeConfidence>
                     </altitude>
                 </referencePosition>
             </basicContainer>
             <highFrequencyContainer>
-                <rsuContainerHighFrequency>
-                    <protectedCommunicationZonesRSU>
-                        <ProtectedCommunicationZone>
-                            <protectedZoneType><temporaryCenDsrcTolling/></protectedZoneType>
-                            <expiryTime>2980035098707</expiryTime>
-                            <protectedZoneLatitude>532793266</protectedZoneLatitude>
-                            <protectedZoneLongitude>-292132169</protectedZoneLongitude>
-                        </ProtectedCommunicationZone>
-                    </protectedCommunicationZonesRSU>
-                </rsuContainerHighFrequency>
+                <basicVehicleContainerHighFrequency>
+                    <heading>
+                        <headingValue>2355</headingValue>
+                        <headingConfidence>54</headingConfidence>
+                    </heading>
+                    <speed>
+                        <speedValue>7499</speedValue>
+                        <speedConfidence>8</speedConfidence>
+                    </speed>
+                    <driveDirection><unavailable/></driveDirection>
+                    <vehicleLength>
+                        <vehicleLengthValue>557</vehicleLengthValue>
+                        <vehicleLengthConfidenceIndication><trailerPresentWithUnknownLength/></vehicleLengthConfidenceIndication>
+                    </vehicleLength>
+                    <vehicleWidth>40</vehicleWidth>
+                    <longitudinalAcceleration>
+                        <value>139</value>
+                        <confidence>45</confidence>
+                    </longitudinalAcceleration>
+                    <curvature>
+                        <curvatureValue>-649</curvatureValue>
+                        <curvatureConfidence><onePerMeter-0-1/></curvatureConfidence>
+                    </curvature>
+                    <curvatureCalculationMode><yawRateUsed/></curvatureCalculationMode>
+                    <yawRate>
+                        <yawRateValue>-25291</yawRateValue>
+                        <yawRateConfidence><unavailable/></yawRateConfidence>
+                    </yawRate>
+                    <verticalAcceleration>
+                        <value>42</value>
+                        <confidence>19</confidence>
+                    </verticalAcceleration>
+                </basicVehicleContainerHighFrequency>
             </highFrequencyContainer>
             <extensionContainers>
-                <veryLowFrequencyContainer>
-                    <wiperStatus>3</wiperStatus>
-                </veryLowFrequencyContainer>
+                <eHorizonLocationSharingContainer>
+                    <segmentAhead>
+                        <deltaPositionsWithAltitude>
+                            <DeltaReferencePosition>
+                                <deltaLatitude>-91630</deltaLatitude>
+                                <deltaLongitude>-51659</deltaLongitude>
+                                <deltaAltitude>6060</deltaAltitude>
+                            </DeltaReferencePosition>
+                        </deltaPositionsWithAltitude>
+                    </segmentAhead>
+                    <nodeProbabilities>
+                        <ConfidenceLevel>53</ConfidenceLevel>
+                        <ConfidenceLevel>29</ConfidenceLevel>
+                    </nodeProbabilities>
+                    <segmentBehind>
+                        <absolutePositions>
+                            <GeoPositionWoAltitude>
+                                <latitude>-268573119</latitude>
+                                <longitude>255488427</longitude>
+                            </GeoPositionWoAltitude>
+                        </absolutePositions>
+                    </segmentBehind>
+                </eHorizonLocationSharingContainer>
+                <vehicleMovementControlContainer>
+                    <vehicleMovementControl>
+                        <accelerationPedalStatus>
+                            <pedalPositionValue>6</pedalPositionValue>
+                        </accelerationPedalStatus>
+                        <brakePedalStatus>
+                            <pedalPositionValue>2</pedalPositionValue>
+                        </brakePedalStatus>
+                        <saeAutomationLevel>1</saeAutomationLevel>
+                    </vehicleMovementControl>
+                </vehicleMovementControlContainer>
             </extensionContainers>
         </camParameters>
     </cam>

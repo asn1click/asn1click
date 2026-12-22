@@ -1,6 +1,6 @@
 {
-  "error": "invalid value while decoding VAM.vam.vamParameters.vruLowFrequencyContainer.sizeClass (field starts at bit 551): the encoded index selects no defined value/alternative",
-  "failurePath": "VAM.vam.vamParameters.vruLowFrequencyContainer.sizeClass",
-  "failureBit": 551,
-  "payloadBits": 552
+  "error": "payload too short while decoding VAM.vam.vamParameters.vruMotionPredictionContainer.pathHistory: the payload has 1816 bits and the read at bit 1816 needs more (the field starts at bit 643)",
+  "failurePath": "VAM.vam.vamParameters.vruMotionPredictionContainer.pathHistory",
+  "failureBit": 1816,
+  "payloadBits": 1816
 }

@@ -29,6 +29,6 @@ See the [main README](../README.md) for the file formats and how the samples wer
 | | | | A bus approaching on lane 1 asks the traffic light of intersection 1234 for priority, to go straight to lane 2 in about 30 seconds. | | | |
 | SSEM | SSEM v2 (ETSI TS 103 301) | 28 | [UPER](SSEM/ssem-v2.uper.hex) · [JER](SSEM/ssem-v2.jer.json) · [XER](SSEM/ssem-v2.xer.xml) | – | ok | [decode](https://tools.asn1click.com/?from=UPER&to=APL&payload=020a00000fa167861801f402000813480c1400004e24040820040120) |
 | | | | The traffic light of intersection 1234 answers the bus: priority granted for its request. | | | |
-| VAM | VAM 2.3.1 (ETSI TS 103 300-3) | 34 | [UPER](VAM/vam-2.3.1.uper.hex) · [JER](VAM/vam-2.3.1.jer.json) · [XER](VAM/vam-2.3.1.xer.xml) | ok | ok | [decode](https://tools.asn1click.com/?from=UPER&to=APL&payload=031000000bb900000006a79318039a265000000000000ca260000384000230028000) |
+| VAM | VAM 2.4.1 (ETSI TS 103 300-3) | 34 | [UPER](VAM/vam-2.4.1.uper.hex) · [JER](VAM/vam-2.4.1.jer.json) · [XER](VAM/vam-2.4.1.xer.xml) | ok | – | [decode](https://tools.asn1click.com/?from=UPER&to=APL&payload=031000000bb900000006a79318039a265000000000000ca260000384000230028000) |
 | | | | A pedestrian crossing Unter den Linden at the intersection, walking south at 1.4 m/s. | | | |
 

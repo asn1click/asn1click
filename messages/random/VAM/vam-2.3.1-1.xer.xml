@@ -3,81 +3,52 @@
     <header>
         <protocolVersion>3</protocolVersion>
         <messageId>16</messageId>
-        <stationId>333747532</stationId>
+        <stationId>3692063546</stationId>
     </header>
     <vam>
-        <generationDeltaTime>21725</generationDeltaTime>
+        <generationDeltaTime>45545</generationDeltaTime>
         <vamParameters>
             <basicContainer>
-                <stationType>109</stationType>
+                <stationType>176</stationType>
                 <referencePosition>
-                    <latitude>225982118</latitude>
-                    <longitude>-370423670</longitude>
+                    <latitude>796273720</latitude>
+                    <longitude>-684997449</longitude>
                     <positionConfidenceEllipse>
-                        <semiMajorAxisLength>3089</semiMajorAxisLength>
-                        <semiMinorAxisLength>1516</semiMinorAxisLength>
-                        <semiMajorAxisOrientation>64</semiMajorAxisOrientation>
+                        <semiMajorAxisLength>2922</semiMajorAxisLength>
+                        <semiMinorAxisLength>1945</semiMinorAxisLength>
+                        <semiMajorAxisOrientation>2740</semiMajorAxisOrientation>
                     </positionConfidenceEllipse>
                     <altitude>
-                        <altitudeValue>-70702</altitudeValue>
-                        <altitudeConfidence><alt-000-10/></altitudeConfidence>
+                        <altitudeValue>150897</altitudeValue>
+                        <altitudeConfidence><outOfRange/></altitudeConfidence>
                     </altitude>
                 </referencePosition>
             </basicContainer>
             <vruHighFrequencyContainer>
                 <heading>
-                    <value>3491</value>
-                    <confidence>112</confidence>
+                    <value>348</value>
+                    <confidence>77</confidence>
                 </heading>
                 <speed>
-                    <speedValue>4269</speedValue>
-                    <speedConfidence>84</speedConfidence>
+                    <speedValue>14396</speedValue>
+                    <speedConfidence>74</speedConfidence>
                 </speed>
                 <longitudinalAcceleration>
-                    <longitudinalAccelerationValue>-27</longitudinalAccelerationValue>
-                    <longitudinalAccelerationConfidence>70</longitudinalAccelerationConfidence>
+                    <longitudinalAccelerationValue>150</longitudinalAccelerationValue>
+                    <longitudinalAccelerationConfidence>52</longitudinalAccelerationConfidence>
                 </longitudinalAcceleration>
-                <vruLanePosition>
-                    <lanePositionBased>
-                        <trafficIslandPosition>
-                            <oneSide>
-                                <transversalPosition>1</transversalPosition>
-                                <laneType>21</laneType>
-                                <direction>2</direction>
-                            </oneSide>
-                            <otherSide>
-                                <transversalPosition>8</transversalPosition>
-                                <laneType>25</laneType>
-                                <direction>2</direction>
-                            </otherSide>
-                        </trafficIslandPosition>
-                    </lanePositionBased>
-                    <confidence>
-                        <usedDetectionInformation>1111100010111001</usedDetectionInformation>
-                        <usedStoredInformation>10110100</usedStoredInformation>
-                    </confidence>
-                </vruLanePosition>
-                <orientation>
-                    <value>1358</value>
-                    <confidence>49</confidence>
-                </orientation>
+                <curvatureCalculationMode><yawRateNotUsed/></curvatureCalculationMode>
+                <yawRate>
+                    <yawRateValue>-21392</yawRateValue>
+                    <yawRateConfidence><degSec-001-00/></yawRateConfidence>
+                </yawRate>
+                <rollAngle>
+                    <value>3024</value>
+                    <confidence>94</confidence>
+                </rollAngle>
             </vruHighFrequencyContainer>
-            <vruLowFrequencyContainer>
-                <profileAndSubprofile>
-                    <pedestrian>3</pedestrian>
-                </profileAndSubprofile>
-            </vruLowFrequencyContainer>
-            <vruClusterInformationContainer>
-                <vruClusterInformation>
-                    <clusterCardinalitySize>36</clusterCardinalitySize>
-                </vruClusterInformation>
-            </vruClusterInformationContainer>
-            <vruMotionPredictionContainer>
-                <stabilityChangeIndication>
-                    <lossProbability>41</lossProbability>
-                    <actionDeltaTime>87</actionDeltaTime>
-                </stabilityChangeIndication>
-            </vruMotionPredictionContainer>
+            <vruClusterOperationContainer>
+            </vruClusterOperationContainer>
         </vamParameters>
     </vam>
 </VAM>

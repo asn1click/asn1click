@@ -3,70 +3,71 @@
     <header>
         <protocolVersion>3</protocolVersion>
         <messageId>16</messageId>
-        <stationId>1371931413</stationId>
+        <stationId>1925045360</stationId>
     </header>
     <vam>
-        <generationDeltaTime>44914</generationDeltaTime>
+        <generationDeltaTime>57297</generationDeltaTime>
         <vamParameters>
             <basicContainer>
-                <stationType>127</stationType>
+                <stationType>94</stationType>
                 <referencePosition>
-                    <latitude>843623055</latitude>
-                    <longitude>244353893</longitude>
+                    <latitude>-780965309</latitude>
+                    <longitude>-739594066</longitude>
                     <positionConfidenceEllipse>
-                        <semiMajorAxisLength>1853</semiMajorAxisLength>
-                        <semiMinorAxisLength>457</semiMinorAxisLength>
-                        <semiMajorAxisOrientation>1445</semiMajorAxisOrientation>
+                        <semiMajorAxisLength>302</semiMajorAxisLength>
+                        <semiMinorAxisLength>856</semiMinorAxisLength>
+                        <semiMajorAxisOrientation>1015</semiMajorAxisOrientation>
                     </positionConfidenceEllipse>
                     <altitude>
-                        <altitudeValue>686053</altitudeValue>
+                        <altitudeValue>498693</altitudeValue>
                         <altitudeConfidence><alt-000-10/></altitudeConfidence>
                     </altitude>
                 </referencePosition>
             </basicContainer>
             <vruHighFrequencyContainer>
                 <heading>
-                    <value>1260</value>
-                    <confidence>93</confidence>
+                    <value>2465</value>
+                    <confidence>36</confidence>
                 </heading>
                 <speed>
-                    <speedValue>2498</speedValue>
-                    <speedConfidence>108</speedConfidence>
+                    <speedValue>13965</speedValue>
+                    <speedConfidence>12</speedConfidence>
                 </speed>
                 <longitudinalAcceleration>
-                    <longitudinalAccelerationValue>117</longitudinalAccelerationValue>
-                    <longitudinalAccelerationConfidence>89</longitudinalAccelerationConfidence>
+                    <longitudinalAccelerationValue>38</longitudinalAccelerationValue>
+                    <longitudinalAccelerationConfidence>85</longitudinalAccelerationConfidence>
                 </longitudinalAcceleration>
-                <curvature>
-                    <curvatureValue>519</curvatureValue>
-                    <curvatureConfidence><onePerMeter-0-00002/></curvatureConfidence>
-                </curvature>
-                <curvatureCalculationMode><yawRateUsed/></curvatureCalculationMode>
                 <yawRate>
-                    <yawRateValue>11545</yawRateValue>
-                    <yawRateConfidence><degSec-010-00/></yawRateConfidence>
+                    <yawRateValue>-3388</yawRateValue>
+                    <yawRateConfidence><outOfRange/></yawRateConfidence>
                 </yawRate>
-                <vruLanePosition>
-                    <lanePositionBased>
-                        <simplelanePosition>10</simplelanePosition>
-                    </lanePositionBased>
-                    <mapBased>
-                    </mapBased>
-                    <confidence>
-                        <usedDetectionInformation>0101101100111110</usedDetectionInformation>
-                        <usedStoredInformation>01100011</usedStoredInformation>
-                    </confidence>
-                </vruLanePosition>
-                <orientation>
-                    <value>708</value>
-                    <confidence>100</confidence>
-                </orientation>
+                <deviceUsage><max/></deviceUsage>
             </vruHighFrequencyContainer>
             <vruLowFrequencyContainer>
                 <profileAndSubprofile>
-                    <motorcyclist>13</motorcyclist>
+                    <motorcyclist><motorcycle-and-sidecar-right/></motorcyclist>
                 </profileAndSubprofile>
             </vruLowFrequencyContainer>
+            <vruMotionPredictionContainer>
+                <pathPrediction>
+                    <PathPointPredicted>
+                        <deltaLatitude>-37055</deltaLatitude>
+                        <deltaLongitude>-67821</deltaLongitude>
+                        <horizontalPositionConfidence>
+                            <semiMajorConfidence>3091</semiMajorConfidence>
+                            <semiMinorConfidence>778</semiMinorConfidence>
+                            <semiMajorOrientation>2105</semiMajorOrientation>
+                        </horizontalPositionConfidence>
+                        <deltaAltitude>191</deltaAltitude>
+                        <altitudeConfidence><alt-010-00/></altitudeConfidence>
+                        <pathDeltaTime>106</pathDeltaTime>
+                    </PathPointPredicted>
+                </pathPrediction>
+                <headingChangeIndication>
+                    <direction><right/></direction>
+                    <actionDeltaTime>42</actionDeltaTime>
+                </headingChangeIndication>
+            </vruMotionPredictionContainer>
         </vamParameters>
     </vam>
 </VAM>

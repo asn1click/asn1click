@@ -18,4 +18,5 @@ See the [main README](../README.md) for the file formats and how the samples wer
 | SREM | SREM v2 (ETSI TS 103 301) | 14 | [UPER](SREM/srem-v2.uper.hex) · [JER](SREM/srem-v2.jer.json) · [XER](SREM/srem-v2.xer.xml) | – | ok | [decode](https://tools.asn1click.com/?from=UPER&to=APL&payload=0209000000000000000000000000) |
 | SSEM | SSEM v2 (ETSI TS 103 301) | 16 | [UPER](SSEM/ssem-v2.uper.hex) · [JER](SSEM/ssem-v2.jer.json) · [XER](SSEM/ssem-v2.xer.xml) | – | ok | [decode](https://tools.asn1click.com/?from=UPER&to=APL&payload=020a0000000000000000000000000000) |
 | VAM | VAM 2.3.1 (ETSI TS 103 300-3) | 34 | [UPER](VAM/vam-2.3.1.uper.hex) · [JER](VAM/vam-2.3.1.jer.json) · [XER](VAM/vam-2.3.1.xer.xml) | ok | ok | [decode](https://tools.asn1click.com/?from=UPER&to=APL&payload=03100000000000000001ad2748035a4e9000000000000c3500000000000000028000) |
+| VAM | VAM 2.4.1 (ETSI TS 103 300-3) | 34 | [UPER](VAM/vam-2.4.1.uper.hex) · [JER](VAM/vam-2.4.1.jer.json) · [XER](VAM/vam-2.4.1.xer.xml) | ok | – | [decode](https://tools.asn1click.com/?from=UPER&to=APL&payload=03100000000000000001ad2748035a4e9000000000000c3500000000000000028000) |
 

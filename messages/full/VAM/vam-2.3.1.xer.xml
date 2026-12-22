@@ -3,202 +3,492 @@
     <header>
         <protocolVersion>3</protocolVersion>
         <messageId>16</messageId>
-        <stationId>3403640301</stationId>
+        <stationId>674048153</stationId>
     </header>
     <vam>
-        <generationDeltaTime>50664</generationDeltaTime>
+        <generationDeltaTime>50151</generationDeltaTime>
         <vamParameters>
             <basicContainer>
-                <stationType>81</stationType>
+                <stationType>169</stationType>
                 <referencePosition>
-                    <latitude>690124029</latitude>
-                    <longitude>-1594909927</longitude>
+                    <latitude>589425158</latitude>
+                    <longitude>353020145</longitude>
                     <positionConfidenceEllipse>
-                        <semiMajorAxisLength>1758</semiMajorAxisLength>
-                        <semiMinorAxisLength>823</semiMinorAxisLength>
-                        <semiMajorAxisOrientation>2518</semiMajorAxisOrientation>
+                        <semiMajorAxisLength>2821</semiMajorAxisLength>
+                        <semiMinorAxisLength>3745</semiMinorAxisLength>
+                        <semiMajorAxisOrientation>914</semiMajorAxisOrientation>
                     </positionConfidenceEllipse>
                     <altitude>
-                        <altitudeValue>405141</altitudeValue>
-                        <altitudeConfidence><alt-001-00/></altitudeConfidence>
+                        <altitudeValue>291567</altitudeValue>
+                        <altitudeConfidence><alt-050-00/></altitudeConfidence>
                     </altitude>
                 </referencePosition>
             </basicContainer>
             <vruHighFrequencyContainer>
                 <heading>
-                    <value>3469</value>
-                    <confidence>18</confidence>
+                    <value>481</value>
+                    <confidence>26</confidence>
                 </heading>
                 <speed>
-                    <speedValue>5122</speedValue>
-                    <speedConfidence>77</speedConfidence>
+                    <speedValue>13518</speedValue>
+                    <speedConfidence>114</speedConfidence>
                 </speed>
                 <longitudinalAcceleration>
-                    <longitudinalAccelerationValue>82</longitudinalAccelerationValue>
-                    <longitudinalAccelerationConfidence>86</longitudinalAccelerationConfidence>
+                    <longitudinalAccelerationValue>128</longitudinalAccelerationValue>
+                    <longitudinalAccelerationConfidence>84</longitudinalAccelerationConfidence>
                 </longitudinalAcceleration>
                 <curvature>
-                    <curvatureValue>688</curvatureValue>
-                    <curvatureConfidence><onePerMeter-0-1/></curvatureConfidence>
+                    <curvatureValue>862</curvatureValue>
+                    <curvatureConfidence><onePerMeter-0-0005/></curvatureConfidence>
                 </curvature>
-                <curvatureCalculationMode><yawRateNotUsed/></curvatureCalculationMode>
+                <curvatureCalculationMode><unavailable/></curvatureCalculationMode>
                 <yawRate>
-                    <yawRateValue>3963</yawRateValue>
-                    <yawRateConfidence><outOfRange/></yawRateConfidence>
+                    <yawRateValue>10226</yawRateValue>
+                    <yawRateConfidence><degSec-100-00/></yawRateConfidence>
                 </yawRate>
                 <lateralAcceleration>
-                    <lateralAccelerationValue>44</lateralAccelerationValue>
-                    <lateralAccelerationConfidence>51</lateralAccelerationConfidence>
+                    <lateralAccelerationValue>-118</lateralAccelerationValue>
+                    <lateralAccelerationConfidence>9</lateralAccelerationConfidence>
                 </lateralAcceleration>
                 <verticalAcceleration>
-                    <verticalAccelerationValue>-14</verticalAccelerationValue>
-                    <verticalAccelerationConfidence>57</verticalAccelerationConfidence>
+                    <verticalAccelerationValue>-17</verticalAccelerationValue>
+                    <verticalAccelerationConfidence>22</verticalAccelerationConfidence>
                 </verticalAcceleration>
                 <vruLanePosition>
-                    <lanePositionBased>
-                        <lanePositionWithLateralDetails>
-                            <transversalPosition>5</transversalPosition>
-                            <laneType>17</laneType>
-                            <direction>3</direction>
-                            <distanceToLeftBorder>275</distanceToLeftBorder>
-                            <distanceToRightBorder>242</distanceToRightBorder>
-                        </lanePositionWithLateralDetails>
-                    </lanePositionBased>
-                    <mapBased>
-                        <mapReference>
-                            <intersection>
-                                <region>29616</region>
-                                <id>31657</id>
-                            </intersection>
-                        </mapReference>
-                        <laneId>226</laneId>
-                        <connectionId>18</connectionId>
-                        <longitudinalLanePosition>
-                            <longitudinalLanePositionValue>14520</longitudinalLanePositionValue>
-                            <longitudinalLanePositionConfidence>695</longitudinalLanePositionConfidence>
-                        </longitudinalLanePosition>
-                    </mapBased>
-                    <confidence>
-                        <usedDetectionInformation>0110110100101000</usedDetectionInformation>
-                        <usedStoredInformation>00010100</usedStoredInformation>
-                        <confidenceValue>85</confidenceValue>
-                    </confidence>
+                    <trafficIslandPosition>
+                        <oneSide>
+                            <transversalPosition>8</transversalPosition>
+                            <laneType>3</laneType>
+                        </oneSide>
+                        <otherSide>
+                            <transversalPosition>13</transversalPosition>
+                            <laneType>16</laneType>
+                        </otherSide>
+                    </trafficIslandPosition>
                 </vruLanePosition>
-                <environment>12</environment>
-                <movementControl>14</movementControl>
+                <environment><intersectionCrossing/></environment>
+                <movementControl><hardBrakingAndStopPedaling/></movementControl>
                 <orientation>
-                    <value>2682</value>
-                    <confidence>77</confidence>
+                    <value>2244</value>
+                    <confidence>1</confidence>
                 </orientation>
                 <rollAngle>
-                    <value>2044</value>
-                    <confidence>103</confidence>
+                    <value>1250</value>
+                    <confidence>83</confidence>
                 </rollAngle>
-                <deviceUsage>2</deviceUsage>
+                <deviceUsage><playingGames/></deviceUsage>
             </vruHighFrequencyContainer>
             <vruLowFrequencyContainer>
                 <profileAndSubprofile>
-                    <pedestrian>14</pedestrian>
+                    <pedestrian><unavailable/></pedestrian>
                 </profileAndSubprofile>
-                <sizeClass>1</sizeClass>
+                <sizeClass><high/></sizeClass>
                 <exteriorLights>
-                    <vehicular>00001011</vehicular>
-                    <vruSpecific>00101110</vruSpecific>
+                    <vehicular>10010001</vehicular>
+                    <vruSpecific>00111101</vruSpecific>
                 </exteriorLights>
             </vruLowFrequencyContainer>
             <vruClusterInformationContainer>
                 <vruClusterInformation>
-                    <clusterId>233</clusterId>
+                    <clusterId>134</clusterId>
                     <clusterBoundingBoxShape>
                         <radialShapes>
-                            <refPointId>154</refPointId>
-                            <xCoordinate>-1877</xCoordinate>
-                            <yCoordinate>-235</yCoordinate>
-                            <zCoordinate>-1657</zCoordinate>
+                            <refPointId>90</refPointId>
+                            <xCoordinate>382</xCoordinate>
+                            <yCoordinate>992</yCoordinate>
+                            <zCoordinate>-912</zCoordinate>
                             <radialShapesList>
                                 <RadialShapeDetails>
-                                    <range>1465</range>
-                                    <horizontalOpeningAngleStart>3001</horizontalOpeningAngleStart>
-                                    <horizontalOpeningAngleEnd>2078</horizontalOpeningAngleEnd>
-                                    <verticalOpeningAngleStart>2154</verticalOpeningAngleStart>
-                                    <verticalOpeningAngleEnd>258</verticalOpeningAngleEnd>
+                                    <range>1607</range>
+                                    <horizontalOpeningAngleStart>1544</horizontalOpeningAngleStart>
+                                    <horizontalOpeningAngleEnd>572</horizontalOpeningAngleEnd>
+                                    <verticalOpeningAngleStart>1151</verticalOpeningAngleStart>
+                                    <verticalOpeningAngleEnd>784</verticalOpeningAngleEnd>
                                 </RadialShapeDetails>
                             </radialShapesList>
                         </radialShapes>
                     </clusterBoundingBoxShape>
-                    <clusterCardinalitySize>251</clusterCardinalitySize>
-                    <clusterProfiles>1110</clusterProfiles>
+                    <clusterCardinalitySize>21</clusterCardinalitySize>
+                    <clusterProfiles>0101</clusterProfiles>
                 </vruClusterInformation>
             </vruClusterInformationContainer>
             <vruClusterOperationContainer>
                 <clusterJoinInfo>
-                    <clusterId>76</clusterId>
-                    <joinTime>6</joinTime>
+                    <clusterId>105</clusterId>
+                    <joinTime>65</joinTime>
                 </clusterJoinInfo>
                 <clusterLeaveInfo>
-                    <clusterId>103</clusterId>
-                    <clusterLeaveReason>6</clusterLeaveReason>
+                    <clusterId>132</clusterId>
+                    <clusterLeaveReason><clusterDisbandedByLeader/></clusterLeaveReason>
                 </clusterLeaveInfo>
                 <clusterBreakupInfo>
-                    <clusterBreakupReason>14</clusterBreakupReason>
-                    <breakupTime>94</breakupTime>
+                    <clusterBreakupReason><receptionOfCpmContainingCluster/></clusterBreakupReason>
+                    <breakupTime>246</breakupTime>
                 </clusterBreakupInfo>
-                <clusterIdChangeTimeInfo>83</clusterIdChangeTimeInfo>
+                <clusterIdChangeTimeInfo>159</clusterIdChangeTimeInfo>
             </vruClusterOperationContainer>
             <vruMotionPredictionContainer>
                 <pathHistory>
                     <PathPoint>
                         <pathPosition>
-                            <deltaLatitude>48791</deltaLatitude>
-                            <deltaLongitude>-926</deltaLongitude>
-                            <deltaAltitude>-10577</deltaAltitude>
+                            <deltaLatitude>107929</deltaLatitude>
+                            <deltaLongitude>-5501</deltaLongitude>
+                            <deltaAltitude>6222</deltaAltitude>
                         </pathPosition>
-                        <pathDeltaTime>23008</pathDeltaTime>
+                        <pathDeltaTime>324</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>66276</deltaLatitude>
+                            <deltaLongitude>-86760</deltaLongitude>
+                            <deltaAltitude>6476</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>50425</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>26819</deltaLatitude>
+                            <deltaLongitude>52634</deltaLongitude>
+                            <deltaAltitude>2602</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>15692</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>-123606</deltaLatitude>
+                            <deltaLongitude>16728</deltaLongitude>
+                            <deltaAltitude>7249</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>10316</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>30743</deltaLatitude>
+                            <deltaLongitude>-10261</deltaLongitude>
+                            <deltaAltitude>-3367</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>63118</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>53498</deltaLatitude>
+                            <deltaLongitude>24529</deltaLongitude>
+                            <deltaAltitude>9912</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>1291</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>24271</deltaLatitude>
+                            <deltaLongitude>-55071</deltaLongitude>
+                            <deltaAltitude>-10811</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>31499</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>-9822</deltaLatitude>
+                            <deltaLongitude>83274</deltaLongitude>
+                            <deltaAltitude>-5970</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>42829</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>47144</deltaLatitude>
+                            <deltaLongitude>-5311</deltaLongitude>
+                            <deltaAltitude>-7179</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>47837</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>772</deltaLatitude>
+                            <deltaLongitude>-43945</deltaLongitude>
+                            <deltaAltitude>210</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>41974</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>23922</deltaLatitude>
+                            <deltaLongitude>-17568</deltaLongitude>
+                            <deltaAltitude>728</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>9759</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>-120807</deltaLatitude>
+                            <deltaLongitude>91592</deltaLongitude>
+                            <deltaAltitude>-8339</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>52298</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>-6173</deltaLatitude>
+                            <deltaLongitude>-39319</deltaLongitude>
+                            <deltaAltitude>12281</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>47677</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>104396</deltaLatitude>
+                            <deltaLongitude>96969</deltaLongitude>
+                            <deltaAltitude>8073</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>46439</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>-104585</deltaLatitude>
+                            <deltaLongitude>-78842</deltaLongitude>
+                            <deltaAltitude>3233</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>3890</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>130772</deltaLatitude>
+                            <deltaLongitude>78018</deltaLongitude>
+                            <deltaAltitude>7262</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>62191</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>39574</deltaLatitude>
+                            <deltaLongitude>89848</deltaLongitude>
+                            <deltaAltitude>-205</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>49822</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>63142</deltaLatitude>
+                            <deltaLongitude>37425</deltaLongitude>
+                            <deltaAltitude>11854</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>43366</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>64603</deltaLatitude>
+                            <deltaLongitude>-91147</deltaLongitude>
+                            <deltaAltitude>-1617</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>956</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>82658</deltaLatitude>
+                            <deltaLongitude>31380</deltaLongitude>
+                            <deltaAltitude>7677</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>55810</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>-45684</deltaLatitude>
+                            <deltaLongitude>-83645</deltaLongitude>
+                            <deltaAltitude>6716</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>9129</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>116011</deltaLatitude>
+                            <deltaLongitude>92177</deltaLongitude>
+                            <deltaAltitude>-2348</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>56831</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>-23299</deltaLatitude>
+                            <deltaLongitude>-98592</deltaLongitude>
+                            <deltaAltitude>-3352</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>14484</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>51112</deltaLatitude>
+                            <deltaLongitude>-127803</deltaLongitude>
+                            <deltaAltitude>340</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>10683</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>-23668</deltaLatitude>
+                            <deltaLongitude>62402</deltaLongitude>
+                            <deltaAltitude>3821</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>55818</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>38784</deltaLatitude>
+                            <deltaLongitude>116459</deltaLongitude>
+                            <deltaAltitude>-547</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>65092</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>78389</deltaLatitude>
+                            <deltaLongitude>-46575</deltaLongitude>
+                            <deltaAltitude>-220</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>20329</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>40103</deltaLatitude>
+                            <deltaLongitude>17174</deltaLongitude>
+                            <deltaAltitude>-7064</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>16456</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>94571</deltaLatitude>
+                            <deltaLongitude>91956</deltaLongitude>
+                            <deltaAltitude>-11115</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>58914</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>33299</deltaLatitude>
+                            <deltaLongitude>-130956</deltaLongitude>
+                            <deltaAltitude>12435</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>59847</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>67600</deltaLatitude>
+                            <deltaLongitude>72755</deltaLongitude>
+                            <deltaAltitude>-2768</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>16976</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>-5306</deltaLatitude>
+                            <deltaLongitude>-127882</deltaLongitude>
+                            <deltaAltitude>-8709</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>13215</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>93295</deltaLatitude>
+                            <deltaLongitude>51493</deltaLongitude>
+                            <deltaAltitude>4003</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>40750</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>29960</deltaLatitude>
+                            <deltaLongitude>63824</deltaLongitude>
+                            <deltaAltitude>-8492</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>26609</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>97624</deltaLatitude>
+                            <deltaLongitude>50760</deltaLongitude>
+                            <deltaAltitude>-8724</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>32830</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>120708</deltaLatitude>
+                            <deltaLongitude>-25109</deltaLongitude>
+                            <deltaAltitude>-5218</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>51453</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>9027</deltaLatitude>
+                            <deltaLongitude>-2105</deltaLongitude>
+                            <deltaAltitude>-151</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>12031</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>92753</deltaLatitude>
+                            <deltaLongitude>88493</deltaLongitude>
+                            <deltaAltitude>-12424</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>42233</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>121231</deltaLatitude>
+                            <deltaLongitude>-24489</deltaLongitude>
+                            <deltaAltitude>11774</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>14943</pathDeltaTime>
+                    </PathPoint>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>37406</deltaLatitude>
+                            <deltaLongitude>-8637</deltaLongitude>
+                            <deltaAltitude>-5494</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>51316</pathDeltaTime>
                     </PathPoint>
                 </pathHistory>
                 <pathPrediction>
                     <PathPointPredicted>
-                        <deltaLatitude>79965</deltaLatitude>
-                        <deltaLongitude>129785</deltaLongitude>
+                        <deltaLatitude>33797</deltaLatitude>
+                        <deltaLongitude>-74863</deltaLongitude>
                         <horizontalPositionConfidence>
-                            <semiMajorConfidence>3674</semiMajorConfidence>
-                            <semiMinorConfidence>3838</semiMinorConfidence>
-                            <semiMajorOrientation>2433</semiMajorOrientation>
+                            <semiMajorConfidence>2122</semiMajorConfidence>
+                            <semiMinorConfidence>811</semiMinorConfidence>
+                            <semiMajorOrientation>2825</semiMajorOrientation>
                         </horizontalPositionConfidence>
-                        <deltaAltitude>-980</deltaAltitude>
+                        <deltaAltitude>8387</deltaAltitude>
                         <altitudeConfidence><alt-000-02/></altitudeConfidence>
-                        <pathDeltaTime>
-                            <deltaTimeHighPrecision>52</deltaTimeHighPrecision>
-                        </pathDeltaTime>
-                        <symmetricAreaOffset>477</symmetricAreaOffset>
-                        <asymmetricAreaOffset>200</asymmetricAreaOffset>
+                        <pathDeltaTime>73</pathDeltaTime>
                     </PathPointPredicted>
                 </pathPrediction>
                 <safeDistance>
                     <SafeDistanceIndication>
-                        <subjectStation>294650288</subjectStation>
-                        <safeDistanceIndicator><true/></safeDistanceIndicator>
-                        <timeToCollision>18</timeToCollision>
+                        <subjectStation>2672564045</subjectStation>
+                        <safeDistanceIndicator><false/></safeDistanceIndicator>
+                        <timeToCollision>68</timeToCollision>
                     </SafeDistanceIndication>
                 </safeDistance>
                 <trajectoryInterceptionIndication>
                     <TrajectoryInterceptionIndication>
-                        <subjectStation>2475482506</subjectStation>
-                        <trajectoryInterceptionProbability>0</trajectoryInterceptionProbability>
+                        <subjectStation>4088125740</subjectStation>
+                        <trajectoryInterceptionProbability>16</trajectoryInterceptionProbability>
                         <trajectoryInterceptionConfidence>2</trajectoryInterceptionConfidence>
                     </TrajectoryInterceptionIndication>
                 </trajectoryInterceptionIndication>
                 <accelerationChangeIndication>
                     <accelOrDecel><accelerate/></accelOrDecel>
-                    <actionDeltaTime>71</actionDeltaTime>
+                    <actionDeltaTime>106</actionDeltaTime>
                 </accelerationChangeIndication>
                 <headingChangeIndication>
                     <direction><right/></direction>
-                    <actionDeltaTime>97</actionDeltaTime>
+                    <actionDeltaTime>59</actionDeltaTime>
                 </headingChangeIndication>
                 <stabilityChangeIndication>
-                    <lossProbability>56</lossProbability>
-                    <actionDeltaTime>37</actionDeltaTime>
+                    <lossProbability>46</lossProbability>
+                    <actionDeltaTime>63</actionDeltaTime>
                 </stabilityChangeIndication>
             </vruMotionPredictionContainer>
         </vamParameters>

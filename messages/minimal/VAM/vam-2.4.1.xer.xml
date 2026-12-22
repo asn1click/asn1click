@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VAM>
+    <header>
+        <protocolVersion>3</protocolVersion>
+        <messageId>16</messageId>
+        <stationId>0</stationId>
+    </header>
+    <vam>
+        <generationDeltaTime>0</generationDeltaTime>
+        <vamParameters>
+            <basicContainer>
+                <stationType>0</stationType>
+                <referencePosition>
+                    <latitude>0</latitude>
+                    <longitude>0</longitude>
+                    <positionConfidenceEllipse>
+                        <semiMajorAxisLength>0</semiMajorAxisLength>
+                        <semiMinorAxisLength>0</semiMinorAxisLength>
+                        <semiMajorAxisOrientation>0</semiMajorAxisOrientation>
+                    </positionConfidenceEllipse>
+                    <altitude>
+                        <altitudeValue>0</altitudeValue>
+                        <altitudeConfidence><alt-000-01/></altitudeConfidence>
+                    </altitude>
+                </referencePosition>
+            </basicContainer>
+            <vruHighFrequencyContainer>
+                <heading>
+                    <value>0</value>
+                    <confidence>1</confidence>
+                </heading>
+                <speed>
+                    <speedValue>0</speedValue>
+                    <speedConfidence>1</speedConfidence>
+                </speed>
+                <longitudinalAcceleration>
+                    <longitudinalAccelerationValue>0</longitudinalAccelerationValue>
+                    <longitudinalAccelerationConfidence>0</longitudinalAccelerationConfidence>
+                </longitudinalAcceleration>
+            </vruHighFrequencyContainer>
+        </vamParameters>
+    </vam>
+</VAM>

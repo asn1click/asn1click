@@ -3,54 +3,76 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageId>2</messageId>
-        <stationId>760074910</stationId>
+        <stationId>813155188</stationId>
     </header>
     <cam>
-        <generationDeltaTime>38012</generationDeltaTime>
+        <generationDeltaTime>41601</generationDeltaTime>
         <camParameters>
             <basicContainer>
-                <stationType>145</stationType>
+                <stationType>36</stationType>
                 <referencePosition>
-                    <latitude>599381251</latitude>
-                    <longitude>-543543433</longitude>
+                    <latitude>-660414363</latitude>
+                    <longitude>1508662177</longitude>
                     <positionConfidenceEllipse>
-                        <semiMajorAxisLength>713</semiMajorAxisLength>
-                        <semiMinorAxisLength>2452</semiMinorAxisLength>
-                        <semiMajorAxisOrientation>3140</semiMajorAxisOrientation>
+                        <semiMajorAxisLength>1788</semiMajorAxisLength>
+                        <semiMinorAxisLength>1048</semiMinorAxisLength>
+                        <semiMajorAxisOrientation>2874</semiMajorAxisOrientation>
                     </positionConfidenceEllipse>
                     <altitude>
-                        <altitudeValue>618591</altitudeValue>
-                        <altitudeConfidence><alt-000-20/></altitudeConfidence>
+                        <altitudeValue>289086</altitudeValue>
+                        <altitudeConfidence><outOfRange/></altitudeConfidence>
                     </altitude>
                 </referencePosition>
             </basicContainer>
             <highFrequencyContainer>
                 <rsuContainerHighFrequency>
+                    <protectedCommunicationZonesRSU>
+                        <ProtectedCommunicationZone>
+                            <protectedZoneType><permanentCenDsrcTolling/></protectedZoneType>
+                            <protectedZoneLatitude>184883099</protectedZoneLatitude>
+                            <protectedZoneLongitude>484223319</protectedZoneLongitude>
+                        </ProtectedCommunicationZone>
+                        <ProtectedCommunicationZone>
+                            <protectedZoneType><permanentCenDsrcTolling/></protectedZoneType>
+                            <protectedZoneLatitude>243393750</protectedZoneLatitude>
+                            <protectedZoneLongitude>1648421849</protectedZoneLongitude>
+                        </ProtectedCommunicationZone>
+                        <ProtectedCommunicationZone>
+                            <protectedZoneType><permanentCenDsrcTolling/></protectedZoneType>
+                            <protectedZoneLatitude>-196374204</protectedZoneLatitude>
+                            <protectedZoneLongitude>1088314451</protectedZoneLongitude>
+                        </ProtectedCommunicationZone>
+                    </protectedCommunicationZonesRSU>
                 </rsuContainerHighFrequency>
             </highFrequencyContainer>
+            <lowFrequencyContainer>
+                <basicVehicleContainerLowFrequency>
+                    <vehicleRole><military/></vehicleRole>
+                    <exteriorLights>01110011</exteriorLights>
+                    <pathHistory>
+                        <PathPoint>
+                            <pathPosition>
+                                <deltaLatitude>-23649</deltaLatitude>
+                                <deltaLongitude>27931</deltaLongitude>
+                                <deltaAltitude>9847</deltaAltitude>
+                            </pathPosition>
+                        </PathPoint>
+                        <PathPoint>
+                            <pathPosition>
+                                <deltaLatitude>79071</deltaLatitude>
+                                <deltaLongitude>-3418</deltaLongitude>
+                                <deltaAltitude>-10565</deltaAltitude>
+                            </pathPosition>
+                            <pathDeltaTime>52300</pathDeltaTime>
+                        </PathPoint>
+                    </pathHistory>
+                </basicVehicleContainerLowFrequency>
+            </lowFrequencyContainer>
             <extensionContainers>
-                <pathPredictionContainer>
-                    <pathPredictedList>
-                        <PathPredicted2>
-                            <pathPredicted>
-                                <PathPointPredicted>
-                                    <deltaLatitude>-127418</deltaLatitude>
-                                    <deltaLongitude>-29671</deltaLongitude>
-                                    <deltaAltitude>-1879</deltaAltitude>
-                                    <altitudeConfidence><alt-000-01/></altitudeConfidence>
-                                </PathPointPredicted>
-                                <PathPointPredicted>
-                                    <deltaLatitude>-75799</deltaLatitude>
-                                    <deltaLongitude>-72391</deltaLongitude>
-                                    <deltaAltitude>2912</deltaAltitude>
-                                    <altitudeConfidence><alt-005-00/></altitudeConfidence>
-                                </PathPointPredicted>
-                            </pathPredicted>
-                            <usageIndication><navigation/></usageIndication>
-                            <confidenceLevel>12</confidenceLevel>
-                        </PathPredicted2>
-                    </pathPredictedList>
-                </pathPredictionContainer>
+                <veryLowFrequencyContainer>
+                    <vehicleHeight>59</vehicleHeight>
+                    <brakeControl>111</brakeControl>
+                </veryLowFrequencyContainer>
             </extensionContainers>
         </camParameters>
     </cam>

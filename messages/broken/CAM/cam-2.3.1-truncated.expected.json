@@ -1,6 +1,6 @@
 {
-  "error": "invalid value while decoding CAM.cam.camParameters.highFrequencyContainer.rsuContainerHighFrequency.protectedCommunicationZonesRSU[0].protectedZoneId (field starts at bit 333): the encoded index selects no defined value/alternative",
-  "failurePath": "CAM.cam.camParameters.highFrequencyContainer.rsuContainerHighFrequency.protectedCommunicationZonesRSU[0].protectedZoneId",
-  "failureBit": 333,
-  "payloadBits": 352
+  "error": "payload too short while decoding CAM.cam.camParameters.highFrequencyContainer.rsuContainerHighFrequency.protectedCommunicationZonesRSU[0].protectedZoneLatitude: the payload has 256 bits and the read at bit 254 needs more",
+  "failurePath": "CAM.cam.camParameters.highFrequencyContainer.rsuContainerHighFrequency.protectedCommunicationZonesRSU[0].protectedZoneLatitude",
+  "failureBit": 254,
+  "payloadBits": 256
 }
