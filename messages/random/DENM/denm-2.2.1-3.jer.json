@@ -2,32 +2,48 @@
   "header": {
     "protocolVersion": 2,
     "messageId": 1,
-    "stationId": 3580753258
+    "stationId": 3883455107
   },
   "denm": {
     "management": {
       "actionId": {
-        "originatingStationId": 440014791,
-        "sequenceNumber": 4677
+        "originatingStationId": 3954627445,
+        "sequenceNumber": 48173
       },
-      "detectionTime": 2274298797341,
-      "referenceTime": 1992864766297,
+      "detectionTime": 805525490137,
+      "referenceTime": 1484206645101,
       "eventPosition": {
-        "latitude": -65577925,
-        "longitude": 1397456765,
+        "latitude": 626890514,
+        "longitude": 1779027273,
         "positionConfidenceEllipse": {
-          "semiMajorConfidence": 1886,
-          "semiMinorConfidence": 3152,
-          "semiMajorOrientation": 3482
+          "semiMajorConfidence": 66,
+          "semiMinorConfidence": 3512,
+          "semiMajorOrientation": 3249
         },
         "altitude": {
-          "altitudeValue": 790313,
-          "altitudeConfidence": "alt-200-00"
+          "altitudeValue": 319853,
+          "altitudeConfidence": "alt-001-00"
         }
       },
-      "trafficDirection": "oppositeTraffic",
-      "validityDuration": 7672,
-      "stationType": 202
+      "awarenessDistance": "lessThan1000m",
+      "validityDuration": 17234,
+      "stationType": 250
+    },
+    "location": {
+      "detectionZonesToEventPosition": [
+        []
+      ],
+      "lanePositions": [
+        {
+          "lanePositionBased": {
+            "simpleLaneType": 23
+          },
+          "confidence": {
+            "usedDetectionInformation": "ED42",
+            "usedStoredInformation": "57"
+          }
+        }
+      ]
     }
   }
 }

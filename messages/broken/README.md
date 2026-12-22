@@ -9,8 +9,8 @@ in the same field.
 |---|---|---|---|---|
 | CAM | CAM (ETSI EN 302 637-2 v1.4.1) | 30 | [`.uper.hex`](CAM/cam-truncated.uper.hex) · [expected](CAM/cam-truncated.expected.json) | `CAM.cam.camParameters.highFrequencyContainer.rsuContainerHighFrequency.protectedCommunicationZonesRSU[0].expiryTime` (bit 212) |
 | CAM | CAM 2.3.1 (ETSI TS 103 900) | 44 | [`.uper.hex`](CAM/cam-2.3.1-truncated.uper.hex) · [expected](CAM/cam-2.3.1-truncated.expected.json) | `CAM.cam.camParameters.highFrequencyContainer.rsuContainerHighFrequency.protectedCommunicationZonesRSU[0].protectedZoneId` (bit 333) |
-| CPM | CPM 2.1.1 (ETSI TS 103 324) | 19 | [`.uper.hex`](CPM/cpm-2.1.1-truncated.uper.hex) · [expected](CPM/cpm-2.1.1-truncated.expected.json) | `CollectivePerceptionMessage.payload.managementContainer.referencePosition.longitude` (bit 125) |
-| DENM | DENM 2.2.1 (ETSI TS 103 831) | 188 | [`.uper.hex`](DENM/denm-2.2.1-truncated.uper.hex) · [expected](DENM/denm-2.2.1-truncated.expected.json) | `DENM.denm.alacarte.roadWorks.recommendedPath` (bit 1504) |
+| CPM | CPM 2.1.1 (ETSI TS 103 324) | 24 | [`.uper.hex`](CPM/cpm-2.1.1-truncated.uper.hex) · [expected](CPM/cpm-2.1.1-truncated.expected.json) | `CollectivePerceptionMessage.payload.managementContainer.referencePosition.positionConfidenceEllipse.semiMajorOrientation` (bit 181) |
+| DENM | DENM 2.2.1 (ETSI TS 103 831) | 186 | [`.uper.hex`](DENM/denm-2.2.1-truncated.uper.hex) · [expected](DENM/denm-2.2.1-truncated.expected.json) | `DENM.denm.alacarte.roadWorks.recommendedPath[0].latitude` (bit 1478) |
 | DENM | DENM 2.3.1 (ETSI TS 103 831) | 190 | [`.uper.hex`](DENM/denm-2.3.1-truncated.uper.hex) · [expected](DENM/denm-2.3.1-truncated.expected.json) | `DENM.denm.alacarte.roadWorks.incidentIndication.ccAndScc` (bit 1521) |
 | IVIM | IVIM v2 (ETSI TS 103 301) | 40 | [`.uper.hex`](IVIM/ivim-v2-truncated.uper.hex) · [expected](IVIM/ivim-v2-truncated.expected.json) | `IVIM.ivi.optional` (bit 321) |
 | MAPEM | MAPEM v2 (ETSI TS 103 301) | 99 | [`.uper.hex`](MAPEM/mapem-v2-truncated.uper.hex) · [expected](MAPEM/mapem-v2-truncated.expected.json) | `MAPEM.map.roadSegments[0].name` (bit 793) |

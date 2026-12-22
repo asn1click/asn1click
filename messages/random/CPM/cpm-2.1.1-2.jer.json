@@ -1,77 +1,82 @@
 {
-  "its_header": {
+  "header": {
     "protocolVersion": 2,
     "messageId": 14,
-    "stationId": 865186033
+    "stationId": 2692586158
   },
   "payload": {
     "managementContainer": {
-      "referenceTime": 1188427079131,
+      "referenceTime": 2370395971002,
       "referencePosition": {
-        "latitude": -309855005,
-        "longitude": 246226952,
+        "latitude": -808531705,
+        "longitude": 1634228455,
         "positionConfidenceEllipse": {
-          "semiMajorConfidence": 2780,
-          "semiMinorConfidence": 4000,
-          "semiMajorOrientation": 274
+          "semiMajorConfidence": 3912,
+          "semiMinorConfidence": 963,
+          "semiMajorOrientation": 3013
         },
         "altitude": {
-          "altitudeValue": 332255,
-          "altitudeConfidence": "alt-000-10"
+          "altitudeValue": 396148,
+          "altitudeConfidence": "alt-005-00"
         }
       }
     },
     "cpmContainers": [
       {
-        "perceptionRegionContainer": [
-          {
-            "measurementDeltaTime": -1542,
-            "perceptionRegionConfidence": 80,
-            "perceptionRegionShape": {
-              "elliptical": {
-                "semiMajorAxisLength": 861,
-                "semiMinorAxisLength": 759,
-                "orientation": 2028
-              }
+        "perceivedObjectContainer": {
+          "numberOfPerceivedObjects": 14,
+          "perceivedObjects": [
+            {
+              "measurementDeltaTime": 747,
+              "position": {
+                "xCoordinate": {
+                  "value": 19309,
+                  "confidence": 3177
+                },
+                "yCoordinate": {
+                  "value": 123385,
+                  "confidence": 438
+                }
+              },
+              "objectDimensionZ": {
+                "value": 249,
+                "confidence": 26
+              },
+              "objectPerceptionQuality": 4,
+              "sensorIdList": [
+                51
+              ]
             },
-            "shadowingApplies": true,
-            "sensorIdList": [
-              230
-            ],
-            "numberOfPerceivedObjects": 211,
-            "perceivedObjectIds": []
-          }
-        ]
-      },
-      {
-        "perceptionRegionContainer": [
-          {
-            "measurementDeltaTime": -1888,
-            "perceptionRegionConfidence": 9,
-            "perceptionRegionShape": {
-              "circular": {
-                "radius": 740
-              }
-            },
-            "shadowingApplies": true,
-            "sensorIdList": [
-              9,
-              175
-            ]
-          },
-          {
-            "measurementDeltaTime": -1898,
-            "perceptionRegionConfidence": 101,
-            "perceptionRegionShape": {
-              "circular": {
-                "radius": 1683,
-                "height": 3527
-              }
-            },
-            "shadowingApplies": false,
-            "numberOfPerceivedObjects": 127
-          }
-        ]
+            {
+              "measurementDeltaTime": -1579,
+              "position": {
+                "xCoordinate": {
+                  "value": 22805,
+                  "confidence": 1204
+                },
+                "yCoordinate": {
+                  "value": 23530,
+                  "confidence": 2375
+                },
+                "zCoordinate": {
+                  "value": 95822,
+                  "confidence": 3460
+                }
+              },
+              "angles": {
+                "zAngle": {
+                  "value": 2555,
+                  "confidence": 87
+                },
+                "yAngle": {
+                  "value": 2149,
+                  "confidence": 39
+                }
+              },
+              "objectPerceptionQuality": 10
+            }
+          ]
+        }
       }
     ]
   }

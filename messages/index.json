@@ -211,7 +211,7 @@
     "version": "CPM 2.1.1 (ETSI TS 103 324)",
     "ref": "_Cpm_v1_1",
     "path": "full/CPM/cpm-2.1.1",
-    "bytes": 38,
+    "bytes": 49,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -225,7 +225,7 @@
     "version": "CPM 2.1.1 (ETSI TS 103 324)",
     "ref": "_Cpm_v1_1",
     "path": "random/CPM/cpm-2.1.1-1",
-    "bytes": 33,
+    "bytes": 35,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -239,7 +239,7 @@
     "version": "CPM 2.1.1 (ETSI TS 103 324)",
     "ref": "_Cpm_v1_1",
     "path": "random/CPM/cpm-2.1.1-2",
-    "bytes": 63,
+    "bytes": 67,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -253,7 +253,7 @@
     "version": "CPM 2.1.1 (ETSI TS 103 324)",
     "ref": "_Cpm_v1_1",
     "path": "random/CPM/cpm-2.1.1-3",
-    "bytes": 43,
+    "bytes": 35,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "not checked",
@@ -267,16 +267,16 @@
     "version": "CPM 2.1.1 (ETSI TS 103 324)",
     "ref": "_Cpm_v1_1",
     "path": "realistic/CPM/cpm-2.1.1",
-    "bytes": 68,
+    "bytes": 67,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "not checked",
       "asn1tools-jer": "not checked",
-      "vanetza-asn1c": "differs: CDD 3.1 vs 4.3 (README, difference 4)"
+      "vanetza-asn1c": "ok"
     },
     "description": "The car of the CAM, 20 m before the intersection, sees a car stopped 25 m ahead in its lane and a bus 18 m ahead in the lane to its left.",
     "apl": [
-      "its_header.stationId=1001",
+      "header.stationId=1001",
       "payload.managementContainer.referenceTime=723895205 s",
       "payload.managementContainer.referencePosition.latitude=52.51702 degree",
       "payload.managementContainer.referencePosition.longitude=13.38858 degree",
@@ -307,10 +307,10 @@
     "version": "CPM 2.1.1 (ETSI TS 103 324)",
     "ref": "_Cpm_v1_1",
     "path": "broken/CPM/cpm-2.1.1-truncated",
-    "bytes": 19,
+    "bytes": 24,
     "broken": "truncated",
-    "failurePath": "CollectivePerceptionMessage.payload.managementContainer.referencePosition.longitude",
-    "failureBit": 125
+    "failurePath": "CollectivePerceptionMessage.payload.managementContainer.referencePosition.positionConfidenceEllipse.semiMajorOrientation",
+    "failureBit": 181
   },
   {
     "case": "minimal",
@@ -332,11 +332,11 @@
     "version": "DENM 2.2.1 (ETSI TS 103 831)",
     "ref": "_Denm_v2_2",
     "path": "full/DENM/denm-2.2.1",
-    "bytes": 377,
+    "bytes": 373,
     "asn1cDiffers": true,
     "checks": {
-      "asn1tools-uper": "ok",
-      "asn1tools-jer": "ok",
+      "asn1tools-uper": "cannot decode: DENM.denm.location.ExtensionAddition.predictedPaths.pathPredicted.pathDeltaTime:",
+      "asn1tools-jer": "not checked",
       "vanetza-asn1c": "no asn1c reference for this version"
     }
   },
@@ -346,7 +346,21 @@
     "version": "DENM 2.2.1 (ETSI TS 103 831)",
     "ref": "_Denm_v2_2",
     "path": "random/DENM/denm-2.2.1-1",
-    "bytes": 45,
+    "bytes": 92,
+    "asn1cDiffers": false,
+    "checks": {
+      "asn1tools-uper": "cannot decode: DENM.denm.location.ExtensionAddition.predictedPaths.pathPredicted.deltaLatitude:",
+      "asn1tools-jer": "not checked",
+      "vanetza-asn1c": "no asn1c reference for this version"
+    }
+  },
+  {
+    "case": "random",
+    "type": "DENM",
+    "version": "DENM 2.2.1 (ETSI TS 103 831)",
+    "ref": "_Denm_v2_2",
+    "path": "random/DENM/denm-2.2.1-2",
+    "bytes": 43,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "ok",
@@ -359,22 +373,8 @@
     "type": "DENM",
     "version": "DENM 2.2.1 (ETSI TS 103 831)",
     "ref": "_Denm_v2_2",
-    "path": "random/DENM/denm-2.2.1-2",
-    "bytes": 83,
-    "asn1cDiffers": true,
-    "checks": {
-      "asn1tools-uper": "ok",
-      "asn1tools-jer": "ok",
-      "vanetza-asn1c": "no asn1c reference for this version"
-    }
-  },
-  {
-    "case": "random",
-    "type": "DENM",
-    "version": "DENM 2.2.1 (ETSI TS 103 831)",
-    "ref": "_Denm_v2_2",
     "path": "random/DENM/denm-2.2.1-3",
-    "bytes": 43,
+    "bytes": 53,
     "asn1cDiffers": false,
     "checks": {
       "asn1tools-uper": "ok",
@@ -388,10 +388,10 @@
     "version": "DENM 2.2.1 (ETSI TS 103 831)",
     "ref": "_Denm_v2_2",
     "path": "broken/DENM/denm-2.2.1-truncated",
-    "bytes": 188,
+    "bytes": 186,
     "broken": "truncated",
-    "failurePath": "DENM.denm.alacarte.roadWorks.recommendedPath",
-    "failureBit": 1504
+    "failurePath": "DENM.denm.alacarte.roadWorks.recommendedPath[0].latitude",
+    "failureBit": 1478
   },
   {
     "case": "minimal",

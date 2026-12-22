@@ -1,35 +1,42 @@
 {
-  "its_header": {
+  "header": {
     "protocolVersion": 2,
     "messageId": 14,
-    "stationId": 3834094261
+    "stationId": 909364802
   },
   "payload": {
     "managementContainer": {
-      "referenceTime": 3928777261393,
+      "referenceTime": 3332152443912,
       "referencePosition": {
-        "latitude": -338675037,
-        "longitude": -912122097,
+        "latitude": 713715794,
+        "longitude": 405295398,
         "positionConfidenceEllipse": {
-          "semiMajorConfidence": 1950,
-          "semiMinorConfidence": 4044,
-          "semiMajorOrientation": 1276
+          "semiMajorConfidence": 1805,
+          "semiMinorConfidence": 1101,
+          "semiMajorOrientation": 1607
         },
         "altitude": {
-          "altitudeValue": 505884,
+          "altitudeValue": 773356,
           "altitudeConfidence": "alt-010-00"
+        }
+      },
+      "messageRateRange": {
+        "messageRateMin": {
+          "mantissa": 95,
+          "exponent": -4
+        },
+        "messageRateMax": {
+          "mantissa": 5,
+          "exponent": -2
         }
       }
     },
     "cpmContainers": [
       {
-        "sensorInformationContainer": [
-          {
-            "sensorId": 3,
-            "sensorType": 30,
-            "shadowingApplies": true
-          }
-        ]
+        "perceivedObjectContainer": {
+          "numberOfPerceivedObjects": 219,
+          "perceivedObjects": []
+        }
       }
     ]
   }

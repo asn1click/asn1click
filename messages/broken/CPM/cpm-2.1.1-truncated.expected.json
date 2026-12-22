@@ -1,6 +1,6 @@
 {
-  "error": "invalid value while decoding CollectivePerceptionMessage.payload.managementContainer.referencePosition.longitude (field starts at bit 125): the encoded index selects no defined value/alternative",
-  "failurePath": "CollectivePerceptionMessage.payload.managementContainer.referencePosition.longitude",
-  "failureBit": 125,
-  "payloadBits": 152
+  "error": "payload too short while decoding CollectivePerceptionMessage.payload.managementContainer.referencePosition.positionConfidenceEllipse.semiMajorOrientation: the payload has 192 bits and the read at bit 181 needs more",
+  "failurePath": "CollectivePerceptionMessage.payload.managementContainer.referencePosition.positionConfidenceEllipse.semiMajorOrientation",
+  "failureBit": 181,
+  "payloadBits": 192
 }

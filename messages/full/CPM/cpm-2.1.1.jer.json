@@ -1,49 +1,68 @@
 {
-  "its_header": {
+  "header": {
     "protocolVersion": 2,
     "messageId": 14,
-    "stationId": 2740558919
+    "stationId": 4188851655
   },
   "payload": {
     "managementContainer": {
-      "referenceTime": 735822671828,
+      "referenceTime": 2159987470341,
       "referencePosition": {
-        "latitude": 820649674,
-        "longitude": -1021040982,
+        "latitude": -746773634,
+        "longitude": -1299697583,
         "positionConfidenceEllipse": {
-          "semiMajorConfidence": 3326,
-          "semiMinorConfidence": 185,
-          "semiMajorOrientation": 2194
+          "semiMajorConfidence": 1401,
+          "semiMinorConfidence": 4061,
+          "semiMajorOrientation": 629
         },
         "altitude": {
-          "altitudeValue": -57695,
-          "altitudeConfidence": "alt-002-00"
+          "altitudeValue": 359924,
+          "altitudeConfidence": "alt-020-00"
         }
       },
       "segmentationInfo": {
-        "totalMsgNo": 6,
-        "thisMsgNo": 6
+        "totalMsgNo": 1,
+        "thisMsgNo": 1
       },
       "messageRateRange": {
         "messageRateMin": {
-          "mantissa": 72,
-          "exponent": -2
+          "mantissa": 64,
+          "exponent": 1
         },
         "messageRateMax": {
-          "mantissa": 76,
-          "exponent": -2
+          "mantissa": 3,
+          "exponent": 2
         }
       }
     },
     "cpmContainers": [
       {
-        "originatingRsuContainer": {
-          "mapReference": {
-            "roadsegment": {
-              "region": 7915,
-              "id": 63231
+        "originatingVehicleContainer": {
+          "orientationAngle": {
+            "value": 266,
+            "confidence": 29
+          },
+          "pitchAngle": {
+            "value": 700,
+            "confidence": 65
+          },
+          "rollAngle": {
+            "value": 2400,
+            "confidence": 107
+          },
+          "trailerDataSet": [
+            {
+              "refPointId": 10,
+              "hitchPointOffset": 108,
+              "frontOverhang": 104,
+              "rearOverhang": 226,
+              "trailerWidth": 19,
+              "hitchAngle": {
+                "value": 1458,
+                "confidence": 107
+              }
             }
-          }
+          ]
         }
       }
     ]

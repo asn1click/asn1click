@@ -3,177 +3,175 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageId>1</messageId>
-        <stationId>3324018714</stationId>
+        <stationId>572005400</stationId>
     </header>
     <denm>
         <management>
             <actionId>
-                <originatingStationId>1276340228</originatingStationId>
-                <sequenceNumber>44579</sequenceNumber>
+                <originatingStationId>2735974754</originatingStationId>
+                <sequenceNumber>38463</sequenceNumber>
             </actionId>
-            <detectionTime>635799905332</detectionTime>
-            <referenceTime>3079876951926</referenceTime>
+            <detectionTime>2006313287380</detectionTime>
+            <referenceTime>2844901892713</referenceTime>
             <termination><isNegation/></termination>
             <eventPosition>
-                <latitude>-638857385</latitude>
-                <longitude>-1272809199</longitude>
+                <latitude>-889923701</latitude>
+                <longitude>-1589973198</longitude>
                 <positionConfidenceEllipse>
-                    <semiMajorConfidence>1764</semiMajorConfidence>
-                    <semiMinorConfidence>170</semiMinorConfidence>
-                    <semiMajorOrientation>1463</semiMajorOrientation>
+                    <semiMajorConfidence>2269</semiMajorConfidence>
+                    <semiMinorConfidence>2007</semiMinorConfidence>
+                    <semiMajorOrientation>1981</semiMajorOrientation>
                 </positionConfidenceEllipse>
                 <altitude>
-                    <altitudeValue>703581</altitudeValue>
-                    <altitudeConfidence><alt-010-00/></altitudeConfidence>
+                    <altitudeValue>599372</altitudeValue>
+                    <altitudeConfidence><alt-000-50/></altitudeConfidence>
                 </altitude>
             </eventPosition>
-            <awarenessDistance><lessThan50m/></awarenessDistance>
+            <awarenessDistance><lessThan1000m/></awarenessDistance>
             <trafficDirection><allTrafficDirections/></trafficDirection>
-            <validityDuration>10300</validityDuration>
-            <transmissionInterval>135</transmissionInterval>
-            <stationType>9</stationType>
+            <validityDuration>84222</validityDuration>
+            <transmissionInterval>3313</transmissionInterval>
+            <stationType>188</stationType>
         </management>
         <situation>
-            <informationQuality>1</informationQuality>
+            <informationQuality>2</informationQuality>
             <eventType>
                 <ccAndScc>
-                    <reserved117>176</reserved117>
+                    <reserved117>52</reserved117>
                 </ccAndScc>
             </eventType>
             <linkedCause>
                 <ccAndScc>
-                    <rescueAndRecoveryWorkInProgress15>160</rescueAndRecoveryWorkInProgress15>
+                    <reserved47>92</reserved47>
                 </ccAndScc>
             </linkedCause>
             <eventZone>
                 <EventPoint>
                     <eventPosition>
-                        <deltaLatitude>100260</deltaLatitude>
-                        <deltaLongitude>-94711</deltaLongitude>
-                        <deltaAltitude>-9636</deltaAltitude>
+                        <deltaLatitude>-32918</deltaLatitude>
+                        <deltaLongitude>91085</deltaLongitude>
+                        <deltaAltitude>5172</deltaAltitude>
                     </eventPosition>
-                    <eventDeltaTime>348</eventDeltaTime>
-                    <informationQuality>5</informationQuality>
+                    <eventDeltaTime>38876</eventDeltaTime>
+                    <informationQuality>0</informationQuality>
                 </EventPoint>
             </eventZone>
             <linkedDenms>
                 <ActionId>
-                    <originatingStationId>2063709385</originatingStationId>
-                    <sequenceNumber>61333</sequenceNumber>
+                    <originatingStationId>1659869164</originatingStationId>
+                    <sequenceNumber>18800</sequenceNumber>
                 </ActionId>
             </linkedDenms>
-            <eventEnd>-6049</eventEnd>
+            <eventEnd>-5809</eventEnd>
         </situation>
         <location>
             <eventSpeed>
-                <speedValue>10468</speedValue>
-                <speedConfidence>61</speedConfidence>
+                <speedValue>1565</speedValue>
+                <speedConfidence>21</speedConfidence>
             </eventSpeed>
             <eventPositionHeading>
-                <value>214</value>
-                <confidence>85</confidence>
+                <value>608</value>
+                <confidence>61</confidence>
             </eventPositionHeading>
             <detectionZonesToEventPosition>
                 <Path>
                     <PathPoint>
                         <pathPosition>
-                            <deltaLatitude>84406</deltaLatitude>
-                            <deltaLongitude>8197</deltaLongitude>
-                            <deltaAltitude>1114</deltaAltitude>
+                            <deltaLatitude>9574</deltaLatitude>
+                            <deltaLongitude>-1423</deltaLongitude>
+                            <deltaAltitude>-10659</deltaAltitude>
                         </pathPosition>
-                        <pathDeltaTime>13562</pathDeltaTime>
+                        <pathDeltaTime>10938</pathDeltaTime>
                     </PathPoint>
                 </Path>
             </detectionZonesToEventPosition>
-            <roadType><urban-WithStructuralSeparationToOppositeLanes/></roadType>
+            <roadType><urban-NoStructuralSeparationToOppositeLanes/></roadType>
             <lanePositions>
                 <GeneralizedLanePosition>
                     <lanePositionBased>
                         <detailedlanePosition>
-                            <transversalPosition>10</transversalPosition>
-                            <laneType>20</laneType>
-                            <direction>1</direction>
+                            <transversalPosition>14</transversalPosition>
+                            <laneType>27</laneType>
+                            <direction>2</direction>
                         </detailedlanePosition>
                     </lanePositionBased>
                     <mapBased>
                         <mapReference>
-                            <intersection>
-                                <region>15103</region>
-                                <id>3492</id>
-                            </intersection>
+                            <roadsegment>
+                                <region>18059</region>
+                                <id>9093</id>
+                            </roadsegment>
                         </mapReference>
-                        <laneId>33</laneId>
-                        <connectionId>213</connectionId>
+                        <laneId>124</laneId>
+                        <connectionId>99</connectionId>
                         <longitudinalLanePosition>
-                            <longitudinalLanePositionValue>4570</longitudinalLanePositionValue>
-                            <longitudinalLanePositionConfidence>589</longitudinalLanePositionConfidence>
+                            <longitudinalLanePositionValue>9043</longitudinalLanePositionValue>
+                            <longitudinalLanePositionConfidence>448</longitudinalLanePositionConfidence>
                         </longitudinalLanePosition>
                     </mapBased>
                     <confidence>
-                        <usedDetectionInformation>0100110110110101</usedDetectionInformation>
-                        <usedStoredInformation>00000011</usedStoredInformation>
-                        <confidenceValue>49</confidenceValue>
+                        <usedDetectionInformation>1011011011010001</usedDetectionInformation>
+                        <usedStoredInformation>00010010</usedStoredInformation>
+                        <confidenceValue>77</confidenceValue>
                     </confidence>
                 </GeneralizedLanePosition>
             </lanePositions>
             <occupiedLanes>
                 <lanePositionBased>
-                    <lanePositionWithLateralDetails>
-                        <transversalPosition>11</transversalPosition>
-                        <laneType>25</laneType>
+                    <detailedlanePosition>
+                        <transversalPosition>6</transversalPosition>
+                        <laneType>15</laneType>
                         <direction>0</direction>
-                        <distanceToLeftBorder>111</distanceToLeftBorder>
-                        <distanceToRightBorder>437</distanceToRightBorder>
-                    </lanePositionWithLateralDetails>
+                    </detailedlanePosition>
                 </lanePositionBased>
                 <mapBased>
                     <MapPosition>
                         <mapReference>
-                            <roadsegment>
-                                <region>1571</region>
-                                <id>46446</id>
-                            </roadsegment>
+                            <intersection>
+                                <region>22201</region>
+                                <id>28368</id>
+                            </intersection>
                         </mapReference>
-                        <laneId>139</laneId>
-                        <connectionId>54</connectionId>
+                        <laneId>164</laneId>
+                        <connectionId>176</connectionId>
                         <longitudinalLanePosition>
-                            <longitudinalLanePositionValue>21026</longitudinalLanePositionValue>
-                            <longitudinalLanePositionConfidence>987</longitudinalLanePositionConfidence>
+                            <longitudinalLanePositionValue>23050</longitudinalLanePositionValue>
+                            <longitudinalLanePositionConfidence>771</longitudinalLanePositionConfidence>
                         </longitudinalLanePosition>
                     </MapPosition>
                 </mapBased>
                 <confidence>
-                    <usedDetectionInformation>1111100010010011</usedDetectionInformation>
-                    <usedStoredInformation>00111001</usedStoredInformation>
-                    <confidenceValue>76</confidenceValue>
+                    <usedDetectionInformation>0001011111100011</usedDetectionInformation>
+                    <usedStoredInformation>11111111</usedStoredInformation>
+                    <confidenceValue>32</confidenceValue>
                 </confidence>
             </occupiedLanes>
             <linkedIvims>
                 <IvimReference>
                     <serviceProviderId>
-                        <countryCode>0000010101</countryCode>
-                        <providerIdentifier>15985</providerIdentifier>
+                        <countryCode>1110111101</countryCode>
+                        <providerIdentifier>3808</providerIdentifier>
                     </serviceProviderId>
-                    <iviIdentificationNumber>4358</iviIdentificationNumber>
+                    <iviIdentificationNumber>23874</iviIdentificationNumber>
                 </IvimReference>
             </linkedIvims>
             <linkedMapems>
-                <intersection>
-                    <region>63906</region>
-                    <id>5164</id>
-                </intersection>
+                <roadsegment>
+                    <region>36603</region>
+                    <id>37535</id>
+                </roadsegment>
             </linkedMapems>
             <detectionZonesToSpecifiedEventPoint>
                 <PathExtended>
-                    <pointOfEventZone>3</pointOfEventZone>
+                    <pointOfEventZone>4</pointOfEventZone>
                     <path>
                         <PathPoint>
                             <pathPosition>
-                                <deltaLatitude>-36497</deltaLatitude>
-                                <deltaLongitude>1748</deltaLongitude>
-                                <deltaAltitude>702</deltaAltitude>
+                                <deltaLatitude>32920</deltaLatitude>
+                                <deltaLongitude>109992</deltaLongitude>
+                                <deltaAltitude>11869</deltaAltitude>
                             </pathPosition>
-                            <pathDeltaTime>14005</pathDeltaTime>
+                            <pathDeltaTime>42098</pathDeltaTime>
                         </PathPoint>
                     </path>
                 </PathExtended>
@@ -182,298 +180,298 @@
                 <PathPredicted2>
                     <pathPredicted>
                         <PathPointPredicted>
-                            <deltaLatitude>-50713</deltaLatitude>
-                            <deltaLongitude>128194</deltaLongitude>
+                            <deltaLatitude>23367</deltaLatitude>
+                            <deltaLongitude>-30692</deltaLongitude>
                             <horizontalPositionConfidence>
-                                <semiMajorConfidence>1399</semiMajorConfidence>
-                                <semiMinorConfidence>1696</semiMinorConfidence>
-                                <semiMajorOrientation>2221</semiMajorOrientation>
+                                <semiMajorConfidence>1502</semiMajorConfidence>
+                                <semiMinorConfidence>2841</semiMinorConfidence>
+                                <semiMajorOrientation>2944</semiMajorOrientation>
                             </horizontalPositionConfidence>
-                            <deltaAltitude>-5797</deltaAltitude>
-                            <altitudeConfidence><alt-000-05/></altitudeConfidence>
+                            <deltaAltitude>1958</deltaAltitude>
+                            <altitudeConfidence><alt-200-00/></altitudeConfidence>
                             <pathDeltaTime>
-                                <deltaTimeHighPrecision>26</deltaTimeHighPrecision>
+                                <deltaTimeBigRange>4</deltaTimeBigRange>
                             </pathDeltaTime>
-                            <symmetricAreaOffset>265</symmetricAreaOffset>
-                            <asymmetricAreaOffset>207</asymmetricAreaOffset>
+                            <symmetricAreaOffset>312</symmetricAreaOffset>
+                            <asymmetricAreaOffset>102</asymmetricAreaOffset>
                         </PathPointPredicted>
                     </pathPredicted>
                     <usageIndication><rescueOperation/></usageIndication>
-                    <confidenceLevel>10</confidenceLevel>
+                    <confidenceLevel>91</confidenceLevel>
                 </PathPredicted2>
             </predictedPaths>
         </location>
         <alacarte>
-            <lanePosition>10</lanePosition>
+            <lanePosition>3</lanePosition>
             <impactReduction>
-                <heightLonCarrLeft>74</heightLonCarrLeft>
-                <heightLonCarrRight>22</heightLonCarrRight>
-                <posLonCarrLeft>97</posLonCarrLeft>
-                <posLonCarrRight>34</posLonCarrRight>
+                <heightLonCarrLeft>50</heightLonCarrLeft>
+                <heightLonCarrRight>44</heightLonCarrRight>
+                <posLonCarrLeft>26</posLonCarrLeft>
+                <posLonCarrRight>73</posLonCarrRight>
                 <positionOfPillars>
-                    <PosPillar>25</PosPillar>
+                    <PosPillar>10</PosPillar>
                 </positionOfPillars>
                 <posCentMass>18</posCentMass>
-                <wheelBaseVehicle>78</wheelBaseVehicle>
-                <turningRadius>217</turningRadius>
-                <posFrontAx>9</posFrontAx>
-                <positionOfOccupants>00001010110000010101</positionOfOccupants>
-                <vehicleMass>312</vehicleMass>
-                <requestResponseIndication><request/></requestResponseIndication>
+                <wheelBaseVehicle>6</wheelBaseVehicle>
+                <turningRadius>146</turningRadius>
+                <posFrontAx>19</posFrontAx>
+                <positionOfOccupants>00001010001111110000</positionOfOccupants>
+                <vehicleMass>530</vehicleMass>
+                <requestResponseIndication><response/></requestResponseIndication>
             </impactReduction>
-            <externalTemperature>-31</externalTemperature>
+            <externalTemperature>16</externalTemperature>
             <roadWorks>
-                <lightBarSirenInUse>11</lightBarSirenInUse>
+                <lightBarSirenInUse>10</lightBarSirenInUse>
                 <closedLanes>
-                    <innerhardShoulderStatus><closed/></innerhardShoulderStatus>
-                    <outerhardShoulderStatus><closed/></outerhardShoulderStatus>
-                    <drivingLaneStatus>11110101</drivingLaneStatus>
+                    <innerhardShoulderStatus><availableForDriving/></innerhardShoulderStatus>
+                    <outerhardShoulderStatus><availableForDriving/></outerhardShoulderStatus>
+                    <drivingLaneStatus>11011101</drivingLaneStatus>
                 </closedLanes>
                 <restriction>
-                    <StationType>136</StationType>
+                    <StationType>85</StationType>
                 </restriction>
-                <speedLimit>243</speedLimit>
+                <speedLimit>212</speedLimit>
                 <incidentIndication>
                     <ccAndScc>
-                        <reserved59>196</reserved59>
+                        <reserved104>226</reserved104>
                     </ccAndScc>
                 </incidentIndication>
                 <recommendedPath>
                     <ReferencePosition>
-                        <latitude>101716480</latitude>
-                        <longitude>978940411</longitude>
+                        <latitude>571076000</latitude>
+                        <longitude>1219104533</longitude>
                         <positionConfidenceEllipse>
-                            <semiMajorConfidence>3184</semiMajorConfidence>
-                            <semiMinorConfidence>3569</semiMinorConfidence>
-                            <semiMajorOrientation>2193</semiMajorOrientation>
+                            <semiMajorConfidence>2250</semiMajorConfidence>
+                            <semiMinorConfidence>1588</semiMinorConfidence>
+                            <semiMajorOrientation>3296</semiMajorOrientation>
                         </positionConfidenceEllipse>
                         <altitude>
-                            <altitudeValue>751740</altitudeValue>
-                            <altitudeConfidence><alt-000-05/></altitudeConfidence>
+                            <altitudeValue>647551</altitudeValue>
+                            <altitudeConfidence><alt-000-01/></altitudeConfidence>
                         </altitude>
                     </ReferencePosition>
                 </recommendedPath>
                 <startingPointSpeedLimit>
-                    <deltaLatitude>-84234</deltaLatitude>
-                    <deltaLongitude>110733</deltaLongitude>
-                    <deltaAltitude>-10107</deltaAltitude>
+                    <deltaLatitude>-91522</deltaLatitude>
+                    <deltaLongitude>-88930</deltaLongitude>
+                    <deltaAltitude>-7859</deltaAltitude>
                 </startingPointSpeedLimit>
-                <trafficFlowRule><noPassingForTrucks/></trafficFlowRule>
+                <trafficFlowRule><passToRight/></trafficFlowRule>
                 <referenceDenms>
                     <ActionId>
-                        <originatingStationId>1159447817</originatingStationId>
-                        <sequenceNumber>51859</sequenceNumber>
+                        <originatingStationId>290597787</originatingStationId>
+                        <sequenceNumber>19448</sequenceNumber>
                     </ActionId>
                 </referenceDenms>
             </roadWorks>
-            <positioningSolution><sGNSSplusDR/></positioningSolution>
+            <positioningSolution><sGNSS/></positioningSolution>
             <stationaryVehicle>
-                <stationarySince><lessThan15Minutes/></stationarySince>
+                <stationarySince><equalOrGreater15Minutes/></stationarySince>
                 <stationaryCause>
                     <ccAndScc>
-                        <postCrash92>190</postCrash92>
+                        <reserved116>217</reserved116>
                     </ccAndScc>
                 </stationaryCause>
                 <carryingDangerousGoods>
-                    <dangerousGoodsType><explosives5/></dangerousGoodsType>
-                    <unNumber>5231</unNumber>
-                    <elevatedTemperature><true/></elevatedTemperature>
+                    <dangerousGoodsType><nonFlammableGases/></dangerousGoodsType>
+                    <unNumber>8844</unNumber>
+                    <elevatedTemperature><false/></elevatedTemperature>
                     <tunnelsRestricted><false/></tunnelsRestricted>
-                    <limitedQuantity><false/></limitedQuantity>
+                    <limitedQuantity><true/></limitedQuantity>
                     <emergencyActionCode>Sed ut p</emergencyActionCode>
-                    <phoneNumber>10957881</phoneNumber>
+                    <phoneNumber>10912311</phoneNumber>
                     <companyName>Sed ut p</companyName>
                 </carryingDangerousGoods>
-                <numberOfOccupants>114</numberOfOccupants>
+                <numberOfOccupants>62</numberOfOccupants>
                 <vehicleIdentification>
                     <wMInumber>Sed</wMInumber>
                     <vDS>Sed ut</vDS>
                 </vehicleIdentification>
-                <energyStorageType>1001110</energyStorageType>
+                <energyStorageType>1111101</energyStorageType>
             </stationaryVehicle>
             <roadConfiguration>
                 <roadConfigurationConfidence>
-                    <usedDetectionInformation>0011010001100100</usedDetectionInformation>
-                    <usedStoredInformation>11001101</usedStoredInformation>
-                    <confidenceValue>73</confidenceValue>
+                    <usedDetectionInformation>0100010110101011</usedDetectionInformation>
+                    <usedStoredInformation>01100101</usedStoredInformation>
+                    <confidenceValue>98</confidenceValue>
                 </roadConfigurationConfidence>
                 <roadConfigurationSectionList>
                     <RoadConfigurationSection>
                         <roadSectionDefinition>
                             <startingPointSection>
-                                <latitude>-520332595</latitude>
-                                <longitude>1281242292</longitude>
-                                <altitude>677148</altitude>
+                                <latitude>667778500</latitude>
+                                <longitude>424983683</longitude>
+                                <altitude>22676</altitude>
                             </startingPointSection>
-                            <lengthOfSection>24847</lengthOfSection>
+                            <lengthOfSection>61616</lengthOfSection>
                             <endingPointSection>
-                                <latitude>-850530481</latitude>
-                                <longitude>675893328</longitude>
-                                <altitude>187327</altitude>
+                                <latitude>-841234484</latitude>
+                                <longitude>1496420058</longitude>
+                                <altitude>767246</altitude>
                             </endingPointSection>
                             <connectedPaths>
-                                <PathId>0</PathId>
+                                <PathId>3</PathId>
                             </connectedPaths>
                             <includedPaths>
-                                <PathId>10</PathId>
+                                <PathId>3</PathId>
                             </includedPaths>
-                            <isEventZoneIncluded><false/></isEventZoneIncluded>
+                            <isEventZoneIncluded><true/></isEventZoneIncluded>
                             <isEventZoneConnected><false/></isEventZoneConnected>
                         </roadSectionDefinition>
-                        <roadType><urban-NoStructuralSeparationToOppositeLanes/></roadType>
+                        <roadType><nonUrban-NoStructuralSeparationToOppositeLanes/></roadType>
                         <laneConfiguration>
                             <BasicLaneInformation>
-                                <laneNumber>6</laneNumber>
-                                <direction>0</direction>
-                                <laneWidth>343</laneWidth>
-                                <connectingLane>3</connectingLane>
-                                <connectingRoadSection>4</connectingRoadSection>
+                                <laneNumber>13</laneNumber>
+                                <direction>1</direction>
+                                <laneWidth>529</laneWidth>
+                                <connectingLane>-1</connectingLane>
+                                <connectingRoadSection>5</connectingRoadSection>
                             </BasicLaneInformation>
                         </laneConfiguration>
                         <mapemConfiguration>
                             <MapemElementReference>
                                 <mapReference>
                                     <roadsegment>
-                                        <region>19024</region>
-                                        <id>58561</id>
+                                        <region>55704</region>
+                                        <id>58904</id>
                                     </roadsegment>
                                 </mapReference>
                                 <laneIds>
-                                    <Identifier1B>26</Identifier1B>
+                                    <Identifier1B>45</Identifier1B>
                                 </laneIds>
                                 <connectionIds>
-                                    <Identifier1B>214</Identifier1B>
+                                    <Identifier1B>251</Identifier1B>
                                 </connectionIds>
                             </MapemElementReference>
                         </mapemConfiguration>
                     </RoadConfigurationSection>
                 </roadConfigurationSectionList>
             </roadConfiguration>
-            <precrash>
+            <preCrash>
                 <perceivedPreCrashObject>
-                    <objectId>36344</objectId>
-                    <measurementDeltaTime>-522</measurementDeltaTime>
+                    <objectId>65013</objectId>
+                    <measurementDeltaTime>-1758</measurementDeltaTime>
                     <position>
                         <xCoordinate>
-                            <value>130872</value>
-                            <confidence>1477</confidence>
+                            <value>51005</value>
+                            <confidence>712</confidence>
                         </xCoordinate>
                         <yCoordinate>
-                            <value>76325</value>
-                            <confidence>2288</confidence>
+                            <value>-31021</value>
+                            <confidence>254</confidence>
                         </yCoordinate>
                         <zCoordinate>
-                            <value>80350</value>
-                            <confidence>2053</confidence>
+                            <value>-80667</value>
+                            <confidence>2576</confidence>
                         </zCoordinate>
                     </position>
                     <velocity>
                         <polarVelocity>
                             <velocityMagnitude>
-                                <speedValue>12854</speedValue>
-                                <speedConfidence>32</speedConfidence>
+                                <speedValue>2578</speedValue>
+                                <speedConfidence>66</speedConfidence>
                             </velocityMagnitude>
                             <velocityDirection>
-                                <value>584</value>
-                                <confidence>92</confidence>
+                                <value>2367</value>
+                                <confidence>118</confidence>
                             </velocityDirection>
                             <zVelocity>
-                                <value>6030</value>
-                                <confidence>111</confidence>
+                                <value>15846</value>
+                                <confidence>93</confidence>
                             </zVelocity>
                         </polarVelocity>
                     </velocity>
                     <acceleration>
-                        <cartesianAcceleration>
-                            <xAcceleration>
-                                <value>29</value>
-                                <confidence>30</confidence>
-                            </xAcceleration>
-                            <yAcceleration>
-                                <value>-145</value>
-                                <confidence>95</confidence>
-                            </yAcceleration>
+                        <polarAcceleration>
+                            <accelerationMagnitude>
+                                <accelerationMagnitudeValue>26</accelerationMagnitudeValue>
+                                <accelerationConfidence>81</accelerationConfidence>
+                            </accelerationMagnitude>
+                            <accelerationDirection>
+                                <value>1966</value>
+                                <confidence>15</confidence>
+                            </accelerationDirection>
                             <zAcceleration>
-                                <value>-86</value>
-                                <confidence>32</confidence>
+                                <value>-37</value>
+                                <confidence>25</confidence>
                             </zAcceleration>
-                        </cartesianAcceleration>
+                        </polarAcceleration>
                     </acceleration>
                     <angles>
                         <zAngle>
-                            <value>3083</value>
-                            <confidence>46</confidence>
+                            <value>732</value>
+                            <confidence>21</confidence>
                         </zAngle>
                         <yAngle>
-                            <value>1366</value>
-                            <confidence>13</confidence>
+                            <value>2340</value>
+                            <confidence>89</confidence>
                         </yAngle>
                         <xAngle>
-                            <value>542</value>
-                            <confidence>95</confidence>
+                            <value>932</value>
+                            <confidence>41</confidence>
                         </xAngle>
                     </angles>
                     <zAngularVelocity>
-                        <value>-124</value>
-                        <confidence><degSec-02/></confidence>
+                        <value>220</value>
+                        <confidence><unavailable/></confidence>
                     </zAngularVelocity>
                     <lowerTriangularCorrelationMatrices>
                         <LowerTriangularPositiveSemidefiniteMatrix>
-                            <componentsIncludedIntheMatrix>1110100110010</componentsIncludedIntheMatrix>
+                            <componentsIncludedIntheMatrix>1101000111110</componentsIncludedIntheMatrix>
                             <matrix>
                                 <CorrelationColumn>
-                                    <CorrelationCellValue>-13</CorrelationCellValue>
+                                    <CorrelationCellValue>54</CorrelationCellValue>
                                 </CorrelationColumn>
                             </matrix>
                         </LowerTriangularPositiveSemidefiniteMatrix>
                     </lowerTriangularCorrelationMatrices>
                     <objectDimensionZ>
-                        <value>222</value>
-                        <confidence>15</confidence>
+                        <value>147</value>
+                        <confidence>20</confidence>
                     </objectDimensionZ>
                     <objectDimensionY>
-                        <value>136</value>
-                        <confidence>18</confidence>
+                        <value>78</value>
+                        <confidence>13</confidence>
                     </objectDimensionY>
                     <objectDimensionX>
-                        <value>22</value>
-                        <confidence>4</confidence>
+                        <value>45</value>
+                        <confidence>6</confidence>
                     </objectDimensionX>
-                    <objectAge>1978</objectAge>
-                    <objectPerceptionQuality>4</objectPerceptionQuality>
+                    <objectAge>1392</objectAge>
+                    <objectPerceptionQuality>13</objectPerceptionQuality>
                     <sensorIdList>
-                        <Identifier1B>139</Identifier1B>
+                        <Identifier1B>199</Identifier1B>
                     </sensorIdList>
                     <classification>
                         <ObjectClassWithConfidence>
                             <objectClass>
                                 <vruSubClass>
-                                    <bicyclistAndLightVruVehicle>0</bicyclistAndLightVruVehicle>
+                                    <bicyclistAndLightVruVehicle>13</bicyclistAndLightVruVehicle>
                                 </vruSubClass>
                             </objectClass>
-                            <confidence>35</confidence>
+                            <confidence>67</confidence>
                         </ObjectClassWithConfidence>
                     </classification>
                     <mapPosition>
                         <mapReference>
-                            <roadsegment>
-                                <region>1649</region>
-                                <id>52223</id>
-                            </roadsegment>
+                            <intersection>
+                                <region>11068</region>
+                                <id>40401</id>
+                            </intersection>
                         </mapReference>
-                        <laneId>221</laneId>
-                        <connectionId>205</connectionId>
+                        <laneId>49</laneId>
+                        <connectionId>134</connectionId>
                         <longitudinalLanePosition>
-                            <longitudinalLanePositionValue>6038</longitudinalLanePositionValue>
-                            <longitudinalLanePositionConfidence>240</longitudinalLanePositionConfidence>
+                            <longitudinalLanePositionValue>2271</longitudinalLanePositionValue>
+                            <longitudinalLanePositionConfidence>241</longitudinalLanePositionConfidence>
                         </longitudinalLanePosition>
                     </mapPosition>
                 </perceivedPreCrashObject>
-                <objectStationId>3430107632</objectStationId>
-                <timeToCollision>1563</timeToCollision>
-                <impactSection><sideRightBack/></impactSection>
-                <estimatedBrakingDistance>3171</estimatedBrakingDistance>
-            </precrash>
+                <objectStationId>1420832502</objectStationId>
+                <timeToCollision>2338</timeToCollision>
+                <impactSection><sideRightFront/></impactSection>
+                <estimatedBrakingDistance>2399</estimatedBrakingDistance>
+            </preCrash>
         </alacarte>
     </denm>
 </DENM>

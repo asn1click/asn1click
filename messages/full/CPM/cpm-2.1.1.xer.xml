@@ -1,50 +1,69 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CollectivePerceptionMessage>
-    <its_header>
+    <header>
         <protocolVersion>2</protocolVersion>
         <messageId>14</messageId>
-        <stationId>2740558919</stationId>
-    </its_header>
+        <stationId>4188851655</stationId>
+    </header>
     <payload>
         <managementContainer>
-            <referenceTime>735822671828</referenceTime>
+            <referenceTime>2159987470341</referenceTime>
             <referencePosition>
-                <latitude>820649674</latitude>
-                <longitude>-1021040982</longitude>
+                <latitude>-746773634</latitude>
+                <longitude>-1299697583</longitude>
                 <positionConfidenceEllipse>
-                    <semiMajorConfidence>3326</semiMajorConfidence>
-                    <semiMinorConfidence>185</semiMinorConfidence>
-                    <semiMajorOrientation>2194</semiMajorOrientation>
+                    <semiMajorConfidence>1401</semiMajorConfidence>
+                    <semiMinorConfidence>4061</semiMinorConfidence>
+                    <semiMajorOrientation>629</semiMajorOrientation>
                 </positionConfidenceEllipse>
                 <altitude>
-                    <altitudeValue>-57695</altitudeValue>
-                    <altitudeConfidence><alt-002-00/></altitudeConfidence>
+                    <altitudeValue>359924</altitudeValue>
+                    <altitudeConfidence><alt-020-00/></altitudeConfidence>
                 </altitude>
             </referencePosition>
             <segmentationInfo>
-                <totalMsgNo>6</totalMsgNo>
-                <thisMsgNo>6</thisMsgNo>
+                <totalMsgNo>1</totalMsgNo>
+                <thisMsgNo>1</thisMsgNo>
             </segmentationInfo>
             <messageRateRange>
                 <messageRateMin>
-                    <mantissa>72</mantissa>
-                    <exponent>-2</exponent>
+                    <mantissa>64</mantissa>
+                    <exponent>1</exponent>
                 </messageRateMin>
                 <messageRateMax>
-                    <mantissa>76</mantissa>
-                    <exponent>-2</exponent>
+                    <mantissa>3</mantissa>
+                    <exponent>2</exponent>
                 </messageRateMax>
             </messageRateRange>
         </managementContainer>
         <cpmContainers>
-            <originatingRsuContainer>
-                <mapReference>
-                    <roadsegment>
-                        <region>7915</region>
-                        <id>63231</id>
-                    </roadsegment>
-                </mapReference>
-            </originatingRsuContainer>
+            <originatingVehicleContainer>
+                <orientationAngle>
+                    <value>266</value>
+                    <confidence>29</confidence>
+                </orientationAngle>
+                <pitchAngle>
+                    <value>700</value>
+                    <confidence>65</confidence>
+                </pitchAngle>
+                <rollAngle>
+                    <value>2400</value>
+                    <confidence>107</confidence>
+                </rollAngle>
+                <trailerDataSet>
+                    <TrailerData>
+                        <refPointId>10</refPointId>
+                        <hitchPointOffset>108</hitchPointOffset>
+                        <frontOverhang>104</frontOverhang>
+                        <rearOverhang>226</rearOverhang>
+                        <trailerWidth>19</trailerWidth>
+                        <hitchAngle>
+                            <value>1458</value>
+                            <confidence>107</confidence>
+                        </hitchAngle>
+                    </TrailerData>
+                </trailerDataSet>
+            </originatingVehicleContainer>
         </cpmContainers>
     </payload>
 </CollectivePerceptionMessage>

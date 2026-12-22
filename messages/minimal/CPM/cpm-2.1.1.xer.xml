@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CollectivePerceptionMessage>
-    <its_header>
+    <header>
         <protocolVersion>2</protocolVersion>
         <messageId>14</messageId>
         <stationId>0</stationId>
-    </its_header>
+    </header>
     <payload>
         <managementContainer>
             <referenceTime>0</referenceTime>

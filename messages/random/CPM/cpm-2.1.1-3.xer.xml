@@ -1,47 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CollectivePerceptionMessage>
-    <its_header>
+    <header>
         <protocolVersion>2</protocolVersion>
         <messageId>14</messageId>
-        <stationId>2392212300</stationId>
-    </its_header>
+        <stationId>2088966617</stationId>
+    </header>
     <payload>
         <managementContainer>
-            <referenceTime>1619935656308</referenceTime>
+            <referenceTime>776416519540</referenceTime>
             <referencePosition>
-                <latitude>-892228337</latitude>
-                <longitude>-1021289900</longitude>
+                <latitude>210830096</latitude>
+                <longitude>-437704824</longitude>
                 <positionConfidenceEllipse>
-                    <semiMajorConfidence>1070</semiMajorConfidence>
-                    <semiMinorConfidence>2473</semiMinorConfidence>
-                    <semiMajorOrientation>2939</semiMajorOrientation>
+                    <semiMajorConfidence>859</semiMajorConfidence>
+                    <semiMinorConfidence>3432</semiMinorConfidence>
+                    <semiMajorOrientation>3122</semiMajorOrientation>
                 </positionConfidenceEllipse>
                 <altitude>
-                    <altitudeValue>699091</altitudeValue>
-                    <altitudeConfidence><alt-000-20/></altitudeConfidence>
+                    <altitudeValue>389086</altitudeValue>
+                    <altitudeConfidence><alt-005-00/></altitudeConfidence>
                 </altitude>
             </referencePosition>
+            <messageRateRange>
+                <messageRateMin>
+                    <mantissa>17</mantissa>
+                    <exponent>2</exponent>
+                </messageRateMin>
+                <messageRateMax>
+                    <mantissa>56</mantissa>
+                    <exponent>2</exponent>
+                </messageRateMax>
+            </messageRateRange>
         </managementContainer>
         <cpmContainers>
-            <perceivedObjectContainer>
-                <numberOfPerceivedObjects>77</numberOfPerceivedObjects>
-                <perceivedObjects>
-                    <PerceivedObject>
-                        <measurementDeltaTime>-2033</measurementDeltaTime>
-                        <position>
-                            <xCoordinate>
-                                <value>-24879</value>
-                                <confidence>1943</confidence>
-                            </xCoordinate>
-                            <yCoordinate>
-                                <value>124908</value>
-                                <confidence>1300</confidence>
-                            </yCoordinate>
-                        </position>
-                        <objectPerceptionQuality>12</objectPerceptionQuality>
-                    </PerceivedObject>
-                </perceivedObjects>
-            </perceivedObjectContainer>
+            <originatingVehicleContainer>
+                <orientationAngle>
+                    <value>854</value>
+                    <confidence>72</confidence>
+                </orientationAngle>
+            </originatingVehicleContainer>
         </cpmContainers>
     </payload>
 </CollectivePerceptionMessage>

@@ -1,75 +1,82 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CollectivePerceptionMessage>
-    <its_header>
+    <header>
         <protocolVersion>2</protocolVersion>
         <messageId>14</messageId>
-        <stationId>865186033</stationId>
-    </its_header>
+        <stationId>2692586158</stationId>
+    </header>
     <payload>
         <managementContainer>
-            <referenceTime>1188427079131</referenceTime>
+            <referenceTime>2370395971002</referenceTime>
             <referencePosition>
-                <latitude>-309855005</latitude>
-                <longitude>246226952</longitude>
+                <latitude>-808531705</latitude>
+                <longitude>1634228455</longitude>
                 <positionConfidenceEllipse>
-                    <semiMajorConfidence>2780</semiMajorConfidence>
-                    <semiMinorConfidence>4000</semiMinorConfidence>
-                    <semiMajorOrientation>274</semiMajorOrientation>
+                    <semiMajorConfidence>3912</semiMajorConfidence>
+                    <semiMinorConfidence>963</semiMinorConfidence>
+                    <semiMajorOrientation>3013</semiMajorOrientation>
                 </positionConfidenceEllipse>
                 <altitude>
-                    <altitudeValue>332255</altitudeValue>
-                    <altitudeConfidence><alt-000-10/></altitudeConfidence>
+                    <altitudeValue>396148</altitudeValue>
+                    <altitudeConfidence><alt-005-00/></altitudeConfidence>
                 </altitude>
             </referencePosition>
         </managementContainer>
         <cpmContainers>
-            <perceptionRegionContainer>
-                <PerceptionRegion>
-                    <measurementDeltaTime>-1542</measurementDeltaTime>
-                    <perceptionRegionConfidence>80</perceptionRegionConfidence>
-                    <perceptionRegionShape>
-                        <elliptical>
-                            <semiMajorAxisLength>861</semiMajorAxisLength>
-                            <semiMinorAxisLength>759</semiMinorAxisLength>
-                            <orientation>2028</orientation>
-                        </elliptical>
-                    </perceptionRegionShape>
-                    <shadowingApplies><true/></shadowingApplies>
-                    <sensorIdList>
-                        <Identifier1B>230</Identifier1B>
-                    </sensorIdList>
-                    <numberOfPerceivedObjects>211</numberOfPerceivedObjects>
-                    <perceivedObjectIds></perceivedObjectIds>
-                </PerceptionRegion>
-            </perceptionRegionContainer>
-            <perceptionRegionContainer>
-                <PerceptionRegion>
-                    <measurementDeltaTime>-1888</measurementDeltaTime>
-                    <perceptionRegionConfidence>9</perceptionRegionConfidence>
-                    <perceptionRegionShape>
-                        <circular>
-                            <radius>740</radius>
-                        </circular>
-                    </perceptionRegionShape>
-                    <shadowingApplies><true/></shadowingApplies>
-                    <sensorIdList>
-                        <Identifier1B>9</Identifier1B>
-                        <Identifier1B>175</Identifier1B>
-                    </sensorIdList>
-                </PerceptionRegion>
-                <PerceptionRegion>
-                    <measurementDeltaTime>-1898</measurementDeltaTime>
-                    <perceptionRegionConfidence>101</perceptionRegionConfidence>
-                    <perceptionRegionShape>
-                        <circular>
-                            <radius>1683</radius>
-                            <height>3527</height>
-                        </circular>
-                    </perceptionRegionShape>
-                    <shadowingApplies><false/></shadowingApplies>
-                    <numberOfPerceivedObjects>127</numberOfPerceivedObjects>
-                </PerceptionRegion>
-            </perceptionRegionContainer>
+            <perceivedObjectContainer>
+                <numberOfPerceivedObjects>14</numberOfPerceivedObjects>
+                <perceivedObjects>
+                    <PerceivedObject>
+                        <measurementDeltaTime>747</measurementDeltaTime>
+                        <position>
+                            <xCoordinate>
+                                <value>19309</value>
+                                <confidence>3177</confidence>
+                            </xCoordinate>
+                            <yCoordinate>
+                                <value>123385</value>
+                                <confidence>438</confidence>
+                            </yCoordinate>
+                        </position>
+                        <objectDimensionZ>
+                            <value>249</value>
+                            <confidence>26</confidence>
+                        </objectDimensionZ>
+                        <objectPerceptionQuality>4</objectPerceptionQuality>
+                        <sensorIdList>
+                            <Identifier1B>51</Identifier1B>
+                        </sensorIdList>
+                    </PerceivedObject>
+                    <PerceivedObject>
+                        <measurementDeltaTime>-1579</measurementDeltaTime>
+                        <position>
+                            <xCoordinate>
+                                <value>22805</value>
+                                <confidence>1204</confidence>
+                            </xCoordinate>
+                            <yCoordinate>
+                                <value>23530</value>
+                                <confidence>2375</confidence>
+                            </yCoordinate>
+                            <zCoordinate>
+                                <value>95822</value>
+                                <confidence>3460</confidence>
+                            </zCoordinate>
+                        </position>
+                        <angles>
+                            <zAngle>
+                                <value>2555</value>
+                                <confidence>87</confidence>
+                            </zAngle>
+                            <yAngle>
+                                <value>2149</value>
+                                <confidence>39</confidence>
+                            </yAngle>
+                        </angles>
+                        <objectPerceptionQuality>10</objectPerceptionQuality>
+                    </PerceivedObject>
+                </perceivedObjects>
+            </perceivedObjectContainer>
         </cpmContainers>
     </payload>
 </CollectivePerceptionMessage>

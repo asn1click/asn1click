@@ -2,90 +2,33 @@
   "header": {
     "protocolVersion": 2,
     "messageId": 1,
-    "stationId": 1922642981
+    "stationId": 2229108332
   },
   "denm": {
     "management": {
       "actionId": {
-        "originatingStationId": 2493812334,
-        "sequenceNumber": 17197
+        "originatingStationId": 178329926,
+        "sequenceNumber": 55957
       },
-      "detectionTime": 1585347985211,
-      "referenceTime": 2366737392197,
+      "detectionTime": 615123070015,
+      "referenceTime": 3097388135412,
+      "termination": "isCancellation",
       "eventPosition": {
-        "latitude": -402210426,
-        "longitude": -53803787,
+        "latitude": -507616550,
+        "longitude": -1761464589,
         "positionConfidenceEllipse": {
-          "semiMajorConfidence": 2074,
-          "semiMinorConfidence": 3533,
-          "semiMajorOrientation": 2495
+          "semiMajorConfidence": 3746,
+          "semiMinorConfidence": 805,
+          "semiMajorOrientation": 1332
         },
         "altitude": {
-          "altitudeValue": -79562,
-          "altitudeConfidence": "alt-000-10"
+          "altitudeValue": -41415,
+          "altitudeConfidence": "alt-000-50"
         }
       },
-      "trafficDirection": "upstreamTraffic",
-      "validityDuration": 60338,
-      "stationType": 151
-    },
-    "location": {
-      "eventSpeed": {
-        "speedValue": 7369,
-        "speedConfidence": 45
-      },
-      "eventPositionHeading": {
-        "value": 3153,
-        "confidence": 121
-      },
-      "detectionZonesToEventPosition": [
-        [
-          {
-            "pathPosition": {
-              "deltaLatitude": -31761,
-              "deltaLongitude": 108071,
-              "deltaAltitude": 2453
-            }
-          }
-        ],
-        [],
-        [
-          {
-            "pathPosition": {
-              "deltaLatitude": -107875,
-              "deltaLongitude": 80693,
-              "deltaAltitude": -3308
-            },
-            "pathDeltaTime": 31792
-          }
-        ]
-      ],
-      "linkedIvims": [
-        {
-          "serviceProviderId": {
-            "countryCode": "CEC0",
-            "providerIdentifier": 8471
-          },
-          "iviIdentificationNumber": 12446
-        },
-        {
-          "serviceProviderId": {
-            "countryCode": "D2C0",
-            "providerIdentifier": 16301
-          },
-          "iviIdentificationNumber": 7667
-        }
-      ],
-      "detectionZonesToSpecifiedEventPoint": [
-        {
-          "pointOfEventZone": 16,
-          "path": []
-        },
-        {
-          "pointOfEventZone": 18,
-          "path": []
-        }
-      ]
+      "trafficDirection": "oppositeToReferenceDirection",
+      "validityDuration": 35072,
+      "stationType": 76
     }
   }
 }

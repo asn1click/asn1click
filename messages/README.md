@@ -48,11 +48,12 @@ These are not errors in the samples, but places where correct implementations ma
 3. **Where asn1c departs from X.691.** asn1c merges extension additions into the root
    (`SIZE(1..16,...,17..40)` becomes `(1..40,...)`), and writes the extensible id of CAM 2.3.1 extension containers
    without its extension bit. Those samples come with an `.asn1c.uper.hex` file: use it to test against Vanetza.
-4. **CPM 2.1.1 and the CDD.** The ETSI CPM 2.1.1 modules import CDD 3.1. Vanetza changed the import to CDD 4.3,
-   where some types are encoded differently: `ObjectClass.vehicleSubClass` takes 8 bits in 3.1 (0..255) and 4 bits
-   in 4.3 (0..14), and `VruSubProfileMotorcyclist` is an ENUMERATED in 3.1 and an INTEGER in 4.3. A CPM that
-   classifies a vehicle or a motorcyclist therefore reads differently in Vanetza; those show "difference 4". The
-   random CPM samples avoid them, so they decode in both.
+4. **CPM 2.1.1 and the CDD.** The ETSI CPM 2.1.1 modules import CDD 3.1 (ETSI TS 102 894-2 v2.1.1). Vanetza changed
+   the import to CDD 4.3, where some types are encoded differently: `VruSubProfileMotorcyclist` is an ENUMERATED in
+   3.1 and an INTEGER in 4.3, and the correlation matrix columns (`LowerTriangularPositiveSemidefiniteMatrixColumns`)
+   are `SIZE(1..13)` in 3.1 and `SIZE(1..13,...)` in 4.3, one bit more. A CPM with a motorcyclist or a correlation
+   matrix therefore reads differently in Vanetza; those show "difference 4". The random CPM samples avoid them, so
+   they decode in both.
 5. **JSON and XML of open types.** The containers chosen by an id (CPM containers, CAM 2.3.1 extension containers)
    are written by name, `{"perceivedObjectContainer": {...}}`, not as standard JER `{"containerId": 5,
    "containerData": {...}}`. The same applies to XER. UPER is unaffected.

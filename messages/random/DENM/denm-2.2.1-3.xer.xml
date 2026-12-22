@@ -3,32 +3,48 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageId>1</messageId>
-        <stationId>3580753258</stationId>
+        <stationId>3883455107</stationId>
     </header>
     <denm>
         <management>
             <actionId>
-                <originatingStationId>440014791</originatingStationId>
-                <sequenceNumber>4677</sequenceNumber>
+                <originatingStationId>3954627445</originatingStationId>
+                <sequenceNumber>48173</sequenceNumber>
             </actionId>
-            <detectionTime>2274298797341</detectionTime>
-            <referenceTime>1992864766297</referenceTime>
+            <detectionTime>805525490137</detectionTime>
+            <referenceTime>1484206645101</referenceTime>
             <eventPosition>
-                <latitude>-65577925</latitude>
-                <longitude>1397456765</longitude>
+                <latitude>626890514</latitude>
+                <longitude>1779027273</longitude>
                 <positionConfidenceEllipse>
-                    <semiMajorConfidence>1886</semiMajorConfidence>
-                    <semiMinorConfidence>3152</semiMinorConfidence>
-                    <semiMajorOrientation>3482</semiMajorOrientation>
+                    <semiMajorConfidence>66</semiMajorConfidence>
+                    <semiMinorConfidence>3512</semiMinorConfidence>
+                    <semiMajorOrientation>3249</semiMajorOrientation>
                 </positionConfidenceEllipse>
                 <altitude>
-                    <altitudeValue>790313</altitudeValue>
-                    <altitudeConfidence><alt-200-00/></altitudeConfidence>
+                    <altitudeValue>319853</altitudeValue>
+                    <altitudeConfidence><alt-001-00/></altitudeConfidence>
                 </altitude>
             </eventPosition>
-            <trafficDirection><oppositeTraffic/></trafficDirection>
-            <validityDuration>7672</validityDuration>
-            <stationType>202</stationType>
+            <awarenessDistance><lessThan1000m/></awarenessDistance>
+            <validityDuration>17234</validityDuration>
+            <stationType>250</stationType>
         </management>
+        <location>
+            <detectionZonesToEventPosition>
+                <Path></Path>
+            </detectionZonesToEventPosition>
+            <lanePositions>
+                <GeneralizedLanePosition>
+                    <lanePositionBased>
+                        <simpleLaneType>23</simpleLaneType>
+                    </lanePositionBased>
+                    <confidence>
+                        <usedDetectionInformation>1110110101000010</usedDetectionInformation>
+                        <usedStoredInformation>01010111</usedStoredInformation>
+                    </confidence>
+                </GeneralizedLanePosition>
+            </lanePositions>
+        </location>
     </denm>
 </DENM>

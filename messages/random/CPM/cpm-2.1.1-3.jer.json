@@ -1,46 +1,43 @@
 {
-  "its_header": {
+  "header": {
     "protocolVersion": 2,
     "messageId": 14,
-    "stationId": 2392212300
+    "stationId": 2088966617
   },
   "payload": {
     "managementContainer": {
-      "referenceTime": 1619935656308,
+      "referenceTime": 776416519540,
       "referencePosition": {
-        "latitude": -892228337,
-        "longitude": -1021289900,
+        "latitude": 210830096,
+        "longitude": -437704824,
         "positionConfidenceEllipse": {
-          "semiMajorConfidence": 1070,
-          "semiMinorConfidence": 2473,
-          "semiMajorOrientation": 2939
+          "semiMajorConfidence": 859,
+          "semiMinorConfidence": 3432,
+          "semiMajorOrientation": 3122
         },
         "altitude": {
-          "altitudeValue": 699091,
-          "altitudeConfidence": "alt-000-20"
+          "altitudeValue": 389086,
+          "altitudeConfidence": "alt-005-00"
+        }
+      },
+      "messageRateRange": {
+        "messageRateMin": {
+          "mantissa": 17,
+          "exponent": 2
+        },
+        "messageRateMax": {
+          "mantissa": 56,
+          "exponent": 2
         }
       }
     },
     "cpmContainers": [
       {
-        "perceivedObjectContainer": {
-          "numberOfPerceivedObjects": 77,
-          "perceivedObjects": [
-            {
-              "measurementDeltaTime": -2033,
-              "position": {
-                "xCoordinate": {
-                  "value": -24879,
-                  "confidence": 1943
-                },
-                "yCoordinate": {
-                  "value": 124908,
-                  "confidence": 1300
-                }
-              },
-              "objectPerceptionQuality": 12
-            }
-          ]
+        "originatingVehicleContainer": {
+          "orientationAngle": {
+            "value": 854,
+            "confidence": 72
+          }
         }
       }
     ]

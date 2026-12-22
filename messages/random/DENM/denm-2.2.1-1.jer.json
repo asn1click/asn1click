@@ -2,39 +2,92 @@
   "header": {
     "protocolVersion": 2,
     "messageId": 1,
-    "stationId": 2369472739
+    "stationId": 235399915
   },
   "denm": {
     "management": {
       "actionId": {
-        "originatingStationId": 995605057,
-        "sequenceNumber": 63093
+        "originatingStationId": 406746862,
+        "sequenceNumber": 51391
       },
-      "detectionTime": 3287144097231,
-      "referenceTime": 3360679074124,
+      "detectionTime": 3704472597916,
+      "referenceTime": 1181935022758,
+      "termination": "isNegation",
       "eventPosition": {
-        "latitude": -67264354,
-        "longitude": 1776361663,
+        "latitude": 137597347,
+        "longitude": 104321397,
         "positionConfidenceEllipse": {
-          "semiMajorConfidence": 3749,
-          "semiMinorConfidence": 1759,
-          "semiMajorOrientation": 141
+          "semiMajorConfidence": 2095,
+          "semiMinorConfidence": 205,
+          "semiMajorOrientation": 769
         },
         "altitude": {
-          "altitudeValue": 150522,
-          "altitudeConfidence": "alt-005-00"
+          "altitudeValue": 504770,
+          "altitudeConfidence": "outOfRange"
         }
       },
-      "validityDuration": 3977,
-      "stationType": 74
+      "validityDuration": 11206,
+      "stationType": 60
     },
     "situation": {
-      "informationQuality": 1,
+      "informationQuality": 4,
       "eventType": {
         "ccAndScc": {
-          "hazardousLocation-DangerousCurve96": 95
+          "reserved105": 203
         }
       }
+    },
+    "location": {
+      "detectionZonesToEventPosition": [
+        [
+          {
+            "pathPosition": {
+              "deltaLatitude": -8563,
+              "deltaLongitude": 54700,
+              "deltaAltitude": 4190
+            },
+            "pathDeltaTime": 20117
+          }
+        ]
+      ],
+      "linkedMapems": [
+        {
+          "roadsegment": {
+            "region": 34157,
+            "id": 42485
+          }
+        }
+      ],
+      "predictedPaths": [
+        {
+          "pathPredicted": [
+            {
+              "deltaLatitude": 107783,
+              "deltaLongitude": -105106,
+              "deltaAltitude": 8834,
+              "altitudeConfidence": "alt-000-01"
+            },
+            {
+              "deltaLatitude": 7378,
+              "deltaLongitude": -50353,
+              "deltaAltitude": 12515,
+              "altitudeConfidence": "alt-000-01",
+              "pathDeltaTime": {
+                "deltaTimeHighPrecision": 71
+              }
+            },
+            {
+              "deltaLatitude": 7914,
+              "deltaLongitude": 84527,
+              "deltaAltitude": -6252,
+              "altitudeConfidence": "alt-000-02",
+              "symmetricAreaOffset": 376
+            }
+          ],
+          "usageIndication": "noIndication",
+          "confidenceLevel": 3
+        }
+      ]
     }
   }
 }

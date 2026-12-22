@@ -3,39 +3,90 @@
     <header>
         <protocolVersion>2</protocolVersion>
         <messageId>1</messageId>
-        <stationId>2369472739</stationId>
+        <stationId>235399915</stationId>
     </header>
     <denm>
         <management>
             <actionId>
-                <originatingStationId>995605057</originatingStationId>
-                <sequenceNumber>63093</sequenceNumber>
+                <originatingStationId>406746862</originatingStationId>
+                <sequenceNumber>51391</sequenceNumber>
             </actionId>
-            <detectionTime>3287144097231</detectionTime>
-            <referenceTime>3360679074124</referenceTime>
+            <detectionTime>3704472597916</detectionTime>
+            <referenceTime>1181935022758</referenceTime>
+            <termination><isNegation/></termination>
             <eventPosition>
-                <latitude>-67264354</latitude>
-                <longitude>1776361663</longitude>
+                <latitude>137597347</latitude>
+                <longitude>104321397</longitude>
                 <positionConfidenceEllipse>
-                    <semiMajorConfidence>3749</semiMajorConfidence>
-                    <semiMinorConfidence>1759</semiMinorConfidence>
-                    <semiMajorOrientation>141</semiMajorOrientation>
+                    <semiMajorConfidence>2095</semiMajorConfidence>
+                    <semiMinorConfidence>205</semiMinorConfidence>
+                    <semiMajorOrientation>769</semiMajorOrientation>
                 </positionConfidenceEllipse>
                 <altitude>
-                    <altitudeValue>150522</altitudeValue>
-                    <altitudeConfidence><alt-005-00/></altitudeConfidence>
+                    <altitudeValue>504770</altitudeValue>
+                    <altitudeConfidence><outOfRange/></altitudeConfidence>
                 </altitude>
             </eventPosition>
-            <validityDuration>3977</validityDuration>
-            <stationType>74</stationType>
+            <validityDuration>11206</validityDuration>
+            <stationType>60</stationType>
         </management>
         <situation>
-            <informationQuality>1</informationQuality>
+            <informationQuality>4</informationQuality>
             <eventType>
                 <ccAndScc>
-                    <hazardousLocation-DangerousCurve96>95</hazardousLocation-DangerousCurve96>
+                    <reserved105>203</reserved105>
                 </ccAndScc>
             </eventType>
         </situation>
+        <location>
+            <detectionZonesToEventPosition>
+                <Path>
+                    <PathPoint>
+                        <pathPosition>
+                            <deltaLatitude>-8563</deltaLatitude>
+                            <deltaLongitude>54700</deltaLongitude>
+                            <deltaAltitude>4190</deltaAltitude>
+                        </pathPosition>
+                        <pathDeltaTime>20117</pathDeltaTime>
+                    </PathPoint>
+                </Path>
+            </detectionZonesToEventPosition>
+            <linkedMapems>
+                <roadsegment>
+                    <region>34157</region>
+                    <id>42485</id>
+                </roadsegment>
+            </linkedMapems>
+            <predictedPaths>
+                <PathPredicted2>
+                    <pathPredicted>
+                        <PathPointPredicted>
+                            <deltaLatitude>107783</deltaLatitude>
+                            <deltaLongitude>-105106</deltaLongitude>
+                            <deltaAltitude>8834</deltaAltitude>
+                            <altitudeConfidence><alt-000-01/></altitudeConfidence>
+                        </PathPointPredicted>
+                        <PathPointPredicted>
+                            <deltaLatitude>7378</deltaLatitude>
+                            <deltaLongitude>-50353</deltaLongitude>
+                            <deltaAltitude>12515</deltaAltitude>
+                            <altitudeConfidence><alt-000-01/></altitudeConfidence>
+                            <pathDeltaTime>
+                                <deltaTimeHighPrecision>71</deltaTimeHighPrecision>
+                            </pathDeltaTime>
+                        </PathPointPredicted>
+                        <PathPointPredicted>
+                            <deltaLatitude>7914</deltaLatitude>
+                            <deltaLongitude>84527</deltaLongitude>
+                            <deltaAltitude>-6252</deltaAltitude>
+                            <altitudeConfidence><alt-000-02/></altitudeConfidence>
+                            <symmetricAreaOffset>376</symmetricAreaOffset>
+                        </PathPointPredicted>
+                    </pathPredicted>
+                    <usageIndication><noIndication/></usageIndication>
+                    <confidenceLevel>3</confidenceLevel>
+                </PathPredicted2>
+            </predictedPaths>
+        </location>
     </denm>
 </DENM>

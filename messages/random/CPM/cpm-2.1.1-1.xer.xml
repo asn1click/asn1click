@@ -1,35 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CollectivePerceptionMessage>
-    <its_header>
+    <header>
         <protocolVersion>2</protocolVersion>
         <messageId>14</messageId>
-        <stationId>3834094261</stationId>
-    </its_header>
+        <stationId>909364802</stationId>
+    </header>
     <payload>
         <managementContainer>
-            <referenceTime>3928777261393</referenceTime>
+            <referenceTime>3332152443912</referenceTime>
             <referencePosition>
-                <latitude>-338675037</latitude>
-                <longitude>-912122097</longitude>
+                <latitude>713715794</latitude>
+                <longitude>405295398</longitude>
                 <positionConfidenceEllipse>
-                    <semiMajorConfidence>1950</semiMajorConfidence>
-                    <semiMinorConfidence>4044</semiMinorConfidence>
-                    <semiMajorOrientation>1276</semiMajorOrientation>
+                    <semiMajorConfidence>1805</semiMajorConfidence>
+                    <semiMinorConfidence>1101</semiMinorConfidence>
+                    <semiMajorOrientation>1607</semiMajorOrientation>
                 </positionConfidenceEllipse>
                 <altitude>
-                    <altitudeValue>505884</altitudeValue>
+                    <altitudeValue>773356</altitudeValue>
                     <altitudeConfidence><alt-010-00/></altitudeConfidence>
                 </altitude>
             </referencePosition>
+            <messageRateRange>
+                <messageRateMin>
+                    <mantissa>95</mantissa>
+                    <exponent>-4</exponent>
+                </messageRateMin>
+                <messageRateMax>
+                    <mantissa>5</mantissa>
+                    <exponent>-2</exponent>
+                </messageRateMax>
+            </messageRateRange>
         </managementContainer>
         <cpmContainers>
-            <sensorInformationContainer>
-                <SensorInformation>
-                    <sensorId>3</sensorId>
-                    <sensorType>30</sensorType>
-                    <shadowingApplies><true/></shadowingApplies>
-                </SensorInformation>
-            </sensorInformationContainer>
+            <perceivedObjectContainer>
+                <numberOfPerceivedObjects>219</numberOfPerceivedObjects>
+                <perceivedObjects></perceivedObjects>
+            </perceivedObjectContainer>
         </cpmContainers>
     </payload>
 </CollectivePerceptionMessage>
