@@ -23,7 +23,8 @@
     },
     "cpmContainers": [
       {
-        "originatingVehicleContainer": {
+        "containerId": 1,
+        "containerData": {
           "orientationAngle": {
             "value": 900,
             "confidence": 1
@@ -31,7 +32,8 @@
         }
       },
       {
-        "perceivedObjectContainer": {
+        "containerId": 5,
+        "containerData": {
           "numberOfPerceivedObjects": 2,
           "perceivedObjects": [
             {

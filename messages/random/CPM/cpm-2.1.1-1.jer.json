@@ -33,7 +33,8 @@
     },
     "cpmContainers": [
       {
-        "perceivedObjectContainer": {
+        "containerId": 5,
+        "containerData": {
           "numberOfPerceivedObjects": 219,
           "perceivedObjects": []
         }

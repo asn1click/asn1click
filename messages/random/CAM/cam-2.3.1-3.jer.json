@@ -60,7 +60,8 @@
       },
       "extensionContainers": [
         {
-          "eHorizonLocationSharingContainer": {
+          "containerId": 2,
+          "containerData": {
             "segmentAhead": {
               "deltaPositionsWithAltitude": [
                 {
@@ -85,7 +86,8 @@
           }
         },
         {
-          "vehicleMovementControlContainer": {
+          "containerId": 6,
+          "containerData": {
             "vehicleMovementControl": {
               "accelerationPedalStatus": {
                 "pedalPositionValue": 6

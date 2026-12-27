@@ -28,7 +28,8 @@
       },
       "extensionContainers": [
         {
-          "pathPredictionContainer": {
+          "containerId": 4,
+          "containerData": {
             "pathPredictedList": [
               {
                 "pathPredicted": [
@@ -49,7 +50,8 @@
           }
         },
         {
-          "eHorizonLocationSharingContainer": {
+          "containerId": 2,
+          "containerData": {
             "segmentAhead": {
               "deltaPositions": [
                 {

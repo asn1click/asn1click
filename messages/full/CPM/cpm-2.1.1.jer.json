@@ -37,7 +37,8 @@
     },
     "cpmContainers": [
       {
-        "originatingVehicleContainer": {
+        "containerId": 1,
+        "containerData": {
           "orientationAngle": {
             "value": 266,
             "confidence": 29

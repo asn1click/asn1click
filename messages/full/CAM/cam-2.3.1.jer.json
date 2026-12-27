@@ -60,7 +60,8 @@
       },
       "extensionContainers": [
         {
-          "veryLowFrequencyContainer": {
+          "containerId": 3,
+          "containerData": {
             "vehicleHeight": 35,
             "wiperStatus": 0,
             "brakeControl": "20"

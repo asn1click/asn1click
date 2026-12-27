@@ -55,9 +55,9 @@ These are not errors in the samples, but places where correct implementations ma
    and `GeneralizedLanePosition`, `ClusterBreakupReason` and others changed. A CPM with a motorcyclist or a correlation
    matrix, and most VAM 2.3.1 messages, therefore read differently in Vanetza; those show "difference 4" and are
    checked with asn1tools against the ETSI texts. The random CPM samples avoid the difference, so they decode in both.
-5. **JSON and XML of open types.** The containers chosen by an id (CPM containers, CAM 2.3.1 extension containers)
-   are written by name, `{"perceivedObjectContainer": {...}}`, not as standard JER `{"containerId": 5,
-   "containerData": {...}}`. The same applies to XER. UPER is unaffected.
+5. **XML of open types.** In XER the containers chosen by an id (CPM containers, CAM 2.3.1 extension containers)
+   are written by name, `<perceivedObjectContainer>...`. JER writes them as X.697 says, `{"containerId": 5,
+   "containerData": {...}}` (since December 2026; before, JER also used the name). UPER is unaffected.
 
 ## License
 
